@@ -1,0 +1,60 @@
+{
+  "_説明": "敵の一覧です。物語の「@battle 敵のid」と id が対応します。",
+  "_項目": {
+    "name": "画面に出る名前",
+    "look": "見た目（uro＝虚喰い、shade＝影）",
+    "hp": "体力",
+    "atk": "攻撃力（防御で外したときのダメージのもと）",
+    "weak": "弱点の系統（eng・math・sci・soc・jpn）。random にすると毎回ちがう",
+    "part": "出す問題の部（0＝小学校の復習、4＝第四部…）",
+    "boss": "true ならボス戦（戦う前に看破を宣告し、1問ごとに制限時間がある）",
+    "timeLimit": "ボス戦の制限時間（秒）。書かなければ balance.json の bossTime",
+    "taunts": "煽りセリフのファイル名（data/taunts/○○.json）",
+    "deadId": "負けたときのDEAD END（data/endings.json の id）",
+    "intro": "戦いのはじめの文",
+    "bgm": "戦闘中のBGM"
+  },
+  "enemies": [
+    {
+      "id": "uro_awaken",
+      "name": "虚喰い",
+      "look": "uro",
+      "hp": 36,
+      "atk": 12,
+      "weak": "jpn",
+      "part": 0,
+      "boss": false,
+      "taunts": "uro",
+      "deadId": "dead_ch00_05",
+      "intro": "影が、ふたたび形を成した。",
+      "bgm": "tension"
+    },
+    {
+      "id": "training_shade",
+      "name": "修練の影",
+      "look": "shade",
+      "hp": 90,
+      "atk": 10,
+      "weak": "random",
+      "part": 4,
+      "boss": false,
+      "taunts": "shade",
+      "intro": "刻印院の修練場に、黒い人影が立ちあがった。",
+      "bgm": "tension"
+    },
+    {
+      "id": "training_shade_boss",
+      "name": "試練の影",
+      "look": "shade",
+      "hp": 160,
+      "atk": 16,
+      "weak": "random",
+      "part": 4,
+      "boss": true,
+      "timeLimit": 30,
+      "taunts": "shade",
+      "intro": "修練場の空気が凍りつく。ひときわ濃い影が、こちらを見下ろしていた。",
+      "bgm": "tension"
+    }
+  ]
+}

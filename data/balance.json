@@ -20,5 +20,24 @@
     "_説明": "修行モード。counts は選べる問題数。cursePriority は、呪いの問題を優先して混ぜる割合（0〜1）。",
     "counts": [5, 10, 20],
     "cursePriority": 0.3
+  },
+
+  "battle": {
+    "_説明": "バトル。最大HP ＝ hpBase ＋ hpPerLevel × 基礎力。防御 ＝ 基礎力 × defPerLevel。攻撃 ＝ atkBase ＋ atkPerLevel × 選んだ系統のLv。",
+    "hpBase": 60,
+    "hpPerLevel": 10,
+    "defPerLevel": 1,
+    "atkBase": 8,
+    "atkPerLevel": 2,
+    "_倍率の説明": "weakRate＝敵の弱点を突いたとき、tokuiRate＝特異系統、ougiRate＝奥義、wrongDefenseRate＝防御で外したときの被ダメージ、counterRate＝防御で正解したときの反撃（攻撃の何倍か）",
+    "weakRate": 2,
+    "tokuiRate": 1.5,
+    "ougiRate": 3,
+    "wrongDefenseRate": 2,
+    "counterRate": 0.3,
+    "comboMax": 5,
+    "_時間の説明": "ボス戦の1問あたりの制限時間（秒）。敵ごとに enemies.json の timeLimit で変えられる。",
+    "bossTime": 30,
+    "minDamage": 1
   }
 }

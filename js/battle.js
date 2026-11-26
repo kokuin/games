@@ -1,0 +1,234 @@
+// バトル：攻撃は好きな系統を選んで答える。防御は敵の「看破」で、いちばん弱い系統から出題され、煽られる。
+// 敵は data/enemies.json、煽りセリフは data/taunts/、数値は data/balance.json。
+import { S, SYSTEMS, SYSTEM_KEYS } from './state.js';
+import { fetchJson } from './scenario.js';
+import * as sound from './sound.js';
+import * as effects from './effects.js';
+import * as growth from './growth.js';
+import * as Q from './questions.js';
+import * as answer from './answer.js';
+import * as view from './battle-view.js';
+import { ask } from './quiz.js';
+import { openOverlay, closeOverlay, showScreen, sleep } from './ui.js';
+
+const enemies = {};
+const taunts = {};
+
+export async function loadAll() {
+  const data = await fetchJson('data/enemies.json');
+  for (const e of data.enemies) enemies[e.id] = e;
+  const names = [...new Set(data.enemies.map((e) => e.taunts).filter(Boolean))];
+  await Promise.all(names.map(async (n) => {
+    try {
+      taunts[n] = await fetchJson(`data/taunts/${n}.json`);
+    } catch (e) {
+      console.error('煽りセリフが読めません:', n, e);
+      taunts[n] = {};
+    }
+  }));
+}
+
+export function has(id) {
+  return !!enemies[id];
+}
+export function get(id) {
+  return enemies[id];
+}
+
+const B = () => growth.balance.battle;
+
+// ----- 数値 -----
+export function maxHp(g) {
+  return B().hpBase + B().hpPerLevel * growth.baseLevel(g);
+}
+function defense(g) {
+  return Math.floor(B().defPerLevel * growth.baseLevel(g));
+}
+function attackPower(g, s) {
+  return B().atkBase + B().atkPerLevel * g.stats[s].lv;
+}
+
+// ----- 問題の選び方 -----
+// 本編には確認済みの問題だけを出す。ただし「小学校の復習」（part 0）だけは、
+// 確認済みがないときに未確認の問題で補う（序章を遊べなくならないように。適性診断と同じ扱い）。
+function makePools(enemy) {
+  const pools = {};
+  for (const k of SYSTEM_KEYS) {
+    let list = Q.filter({ subject: k, part: enemy.part });
+    if (!list.length && enemy.part === 0) list = Q.filter({ subject: k, part: 0, checkedOnly: false });
+    pools[k] = { list, used: [] };
+  }
+  return pools;
+}
+function pickQuestion(pool) {
+  let rest = pool.list.filter((q) => !pool.used.includes(q.id));
+  if (!rest.length) { pool.used = []; rest = pool.list; }
+  const q = Q.shuffle([...rest])[0];
+  pool.used.push(q.id);
+  return q;
+}
+
+// ----- 煽りセリフ -----
+function line(set, key, vars, index = null) {
+  const t = taunts[set] || {};
+  let list = t[key];
+  if (list && !Array.isArray(list)) list = list[vars.s] || list.any;
+  if (!list || !list.length) return '';
+  const s = index == null ? list[Math.floor(Math.random() * list.length)] : list[Math.min(index, list.length - 1)];
+  const g = S.game;
+  return s.replaceAll('{主人公}', g.names.hero || '')
+    .replaceAll('{ライバル}', g.names.rival || '')
+    .replaceAll('{系統}', vars.s ? SYSTEMS[vars.s].name : '')
+    .replaceAll('{Lv}', vars.s ? String(g.stats[vars.s].lv) : '');
+}
+
+/**
+ * バトルをする。'win' か 'lose' を返す。
+ * opts.mock：修行の模擬戦（負けても死なない。呼び出し側が扱う）
+ */
+export async function run(id, opts = {}) {
+  const enemy = enemies[id];
+  const g = S.game;
+  const pools = makePools(enemy);
+  const usable = SYSTEM_KEYS.filter((k) => pools[k].list.length);
+  const tally = answer.newTally();
+
+  // 出せる問題がひとつもないときは戦闘を省略する
+  if (!usable.length) {
+    return 'skip';
+  }
+
+  const st = {
+    enemy,
+    weak: enemy.weak === 'random' ? usable[Math.floor(Math.random() * usable.length)] : enemy.weak,
+    weakKnown: false,
+    ehp: enemy.hp,
+    php: maxHp(g),
+    pmax: maxHp(g),
+    combo: 0,
+    streak: 0, // 防御で続けて外した回数（煽りのエスカレート用）
+    comboMax: B().comboMax,
+  };
+  const time = enemy.boss ? (enemy.timeLimit || B().bossTime) : 0;
+  const say = (text, speaker = enemy.name) => view.say(text, speaker);
+
+  if (enemy.bgm) sound.bgm(enemy.bgm);
+  view.setup(enemy, st, g);
+  showScreen('battle');
+  sound.se('ghoul');
+  await say(enemy.intro || `${enemy.name}が現れた。`, '');
+  const intro = line(enemy.taunts, 'intro', {});
+  if (intro) await say(intro);
+
+  // ボスは戦う前に弱点を宣告する
+  if (enemy.boss) {
+    const target = weakestUsable(g, usable);
+    await view.kanpa(target);
+    await say(line(enemy.taunts, 'declare', { s: target }) || `お前の弱点は……${SYSTEMS[target].name}だな。`);
+  }
+
+  const ask1 = (q, label, cls) => {
+    openOverlay('quiz');
+    return ask(q, {
+      label, cls, progress: enemy.name, timeLimit: time,
+      onAnswer: (ok) => answer.process(g, q, ok, tally),
+    }).finally(() => closeOverlay('quiz'));
+  };
+
+  for (;;) {
+    // ===== 攻撃ターン =====
+    view.update(st, g);
+    const choice = await view.command(st, g, usable, B().comboMax);
+    const ougi = choice === 'ougi';
+    const s = ougi ? (g.tokui && pools[g.tokui].list.length ? g.tokui : strongest(g, usable)) : choice;
+    const q = pickQuestion(pools[s]);
+    const ok = await ask1(q, (ougi ? '奥義：' : '攻撃：') + SYSTEMS[s].name, 'c-' + s);
+    if (ok) {
+      let dmg = attackPower(g, s);
+      const weakHit = s === st.weak;
+      if (weakHit) dmg *= B().weakRate;
+      if (s === g.tokui) dmg *= B().tokuiRate;
+      if (ougi) dmg *= B().ougiRate;
+      dmg = Math.max(B().minDamage, Math.round(dmg));
+      st.ehp = Math.max(0, st.ehp - dmg);
+      st.combo = ougi ? 0 : Math.min(B().comboMax, st.combo + 1);
+      if (ougi) { effects.fx('kokuin'); sound.se('awaken'); await sleep(500); }
+      sound.se('impact');
+      view.hitEnemy(dmg, weakHit);
+      view.update(st, g);
+      if (weakHit) st.weakKnown = true;
+      await say(`${ougi ? '領域奥義・' : ''}${SYSTEMS[s].name}が命中！　${dmg}のダメージ${weakHit ? '　――弱点を突いた！' : ''}`, '');
+    } else {
+      st.combo = 0;
+      view.update(st, g);
+      await say('術は不発に終わった……', '');
+    }
+    if (st.ehp <= 0) return finish('win');
+
+    // ===== 防御ターン（看破） =====
+    const target = weakestUsable(g, usable);
+    await view.kanpa(target);
+    // 前の戦いと狙う系統が変わっていたら「以前とは違うな」（その戦いの最初の看破だけ）
+    if (!st.kanpaDone && g.lastWeak && g.lastWeak !== target) {
+      const ch = line(enemy.taunts, 'changed', { s: target });
+      if (ch) await say(ch);
+    }
+    g.lastWeak = target;
+    st.kanpaDone = true;
+    await say(st.streak > 0
+      ? line(enemy.taunts, 'wrong', { s: target }, st.streak - 1) || line(enemy.taunts, 'kanpa', { s: target })
+      : line(enemy.taunts, 'kanpa', { s: target }) || `${SYSTEMS[target].name}が狙われている！`);
+    const dq = pickQuestion(pools[target]);
+    const dok = await ask1(dq, '防御：' + SYSTEMS[target].name, 'c-' + target);
+    view.clearKanpa();
+    if (dok) {
+      st.streak = 0;
+      st.combo = Math.min(B().comboMax, st.combo + 1);
+      const counter = Math.max(B().minDamage, Math.round(attackPower(g, target) * B().counterRate));
+      st.ehp = Math.max(0, st.ehp - counter);
+      sound.se('impact');
+      view.hitEnemy(counter, false);
+      view.update(st, g);
+      await say(line(enemy.taunts, 'correct', { s: target }) || 'な……何だと！？');
+      await say(`攻撃を防いだ！　反撃で ${counter} のダメージ`, '');
+      if (st.ehp <= 0) return finish('win');
+    } else {
+      st.combo = 0;
+      const dmg = Math.max(B().minDamage, enemy.atk - defense(g)) * B().wrongDefenseRate;
+      st.php = Math.max(0, st.php - dmg);
+      sound.se('impact');
+      effects.fx('redflash');
+      effects.fx('shake');
+      view.hitPlayer(dmg);
+      view.update(st, g);
+      st.streak++;
+      await say(`${SYSTEMS[target].name}の紋が砕かれた！　${dmg}のダメージ`, '');
+      if (st.php <= 0) return finish('lose');
+    }
+  }
+
+  async function finish(result) {
+    view.update(st, g);
+    if (result === 'win') {
+      view.defeatEnemy();
+      sound.se('awaken');
+      const w = line(enemy.taunts, 'win', {});
+      if (w) await say(w);
+      await say(`${enemy.name}を祓った！`, '');
+    } else {
+      const l = line(enemy.taunts, 'lose', {});
+      if (l) await say(l);
+      await say('……意識が、遠のいていく。', '');
+    }
+    await view.result(result, tally, g);
+    return result;
+  }
+}
+
+/** いちばん弱い系統（出せる問題があるものの中で）。看破で狙われる */
+function weakestUsable(g, usable) {
+  return [...usable].sort((a, b) => g.stats[a].lv - g.stats[b].lv || g.stats[a].exp - g.stats[b].exp)[0];
+}
+function strongest(g, usable) {
+  return [...usable].sort((a, b) => g.stats[b].lv - g.stats[a].lv)[0];
+}

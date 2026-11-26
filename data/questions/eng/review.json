@@ -37,5 +37,59 @@
     ],
     "explanation": "英語は「だれが（I）→ どうする（like）→ 何を（soccer）」の順に並べます。",
     "checked": false
+  },
+  {
+    "id": "eng-r-003",
+    "subject": "eng",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "choice",
+    "question": "What's your name?\n― (　) is Ken.",
+    "choices": [
+      "My name",
+      "I",
+      "Me",
+      "Your name"
+    ],
+    "answer": "My name",
+    "explanation": "名前を聞かれたら My name is 〜. で答えます。I'm Ken. でも同じ意味です。",
+    "checked": false
+  },
+  {
+    "id": "eng-r-004",
+    "subject": "eng",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "choice",
+    "question": "数字の「12」を英語で書くとどれ？",
+    "choices": [
+      "twelve",
+      "twenty",
+      "eleven",
+      "two"
+    ],
+    "answer": "twelve",
+    "explanation": "12 は twelve。11 は eleven、20 は twenty です。",
+    "checked": false
+  },
+  {
+    "id": "eng-r-005",
+    "subject": "eng",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "choice",
+    "question": "「あなたは何のスポーツが好きですか。」\nWhat (　) do you like?",
+    "choices": [
+      "sport",
+      "color",
+      "food",
+      "animal"
+    ],
+    "answer": "sport",
+    "explanation": "What ＋ 名詞 で「何の〜」。What sport で「何のスポーツ」です。",
+    "checked": false
   }
 ]

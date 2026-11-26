@@ -112,26 +112,34 @@ function setHead(label, cls, progress) {
  * onAnswer(ok) を渡すと、答えた直後に呼ぶ（修行・バトルで経験値や演出を入れるため）。
  *   戻り値 { html: 結果欄に足す文, silent: 正解・不正解の音を鳴らさない, wait: 「次へ」を押せるまでのミリ秒 }
  */
-export function ask(q, { label, cls, progress, onAnswer }) {
+export function ask(q, { label, cls, progress, onAnswer, timeLimit = 0 }) {
   setHead(label, cls, progress);
   const body = $('#quiz-body');
   body.scrollTop = 0;
-  body.innerHTML = `<p class="q-text">${escapeHtml(q.question)}</p><div id="q-area"></div>`;
+  body.innerHTML = (timeLimit ? `<div class="q-timer"><i style="animation-duration:${timeLimit}s"></i></div>` : '') +
+    `<p class="q-text">${escapeHtml(q.question)}</p><div id="q-area"></div>`;
   const area = body.querySelector('#q-area');
 
   return new Promise((resolve) => {
     // 前の問題の「次へ」を連打しても、答えを押したことにならないようにする
     const ready = armAfter(600);
     let answered = false;
-    const judge = (given) => {
-      if (answered || !ready()) return;
+    let timer = null;
+    // ボス戦などの制限時間。時間切れは不正解として扱う
+    if (timeLimit) timer = setTimeout(() => judge(null, true), timeLimit * 1000);
+    const judge = (given, timeout = false) => {
+      if (answered || (!timeout && !ready())) return;
       answered = true;
-      const ok = isCorrect(q, given);
+      clearTimeout(timer);
+      const tbar = body.querySelector('.q-timer');
+      if (tbar) tbar.classList.add('stop');
+      const ok = !timeout && isCorrect(q, given);
       const extra = (onAnswer && onAnswer(ok)) || {};
       if (!extra.silent) sound.se(ok ? 'correct' : 'wrong');
       const shown = answerText(q);
       area.innerHTML =
         `<div class="q-feedback"><div class="q-mark ${ok ? 'ok' : 'ng'}">${ok ? '○' : '×'}</div>` +
+        (timeout ? '<p class="q-timeout">時間切れ！</p>' : '') +
         `<p class="q-answer">正解：<b>${escapeHtml(shown)}</b></p>` +
         (extra.html || '') +
         (q.explanation ? `<p class="q-expl">${escapeHtml(q.explanation)}</p>` : '') +

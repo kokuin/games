@@ -271,6 +271,26 @@ const SE = {
     n.connect(lp).connect(g).connect(seBus);
     tone('sine', 70, t, 0.005, 0.8, 0.45);
   },
+  // 看破：弱点を見抜かれる、鋭い金属音
+  kanpa(t) {
+    [1760, 1864.7].forEach((f) => {
+      const o = osc('square', f, t);
+      const bp = filter('bandpass', f, 8);
+      const g = gain();
+      env(g, t, 0.002, 0.18, 0.9);
+      o.connect(bp).connect(g);
+      g.connect(seBus);
+      g.connect(delayIn);
+      o.start(t); o.stop(t + 1);
+    });
+    const o2 = osc('sawtooth', 110, t);
+    o2.frequency.exponentialRampToValueAtTime(55, t + 0.6);
+    const lp = filter('lowpass', 500);
+    const g2 = gain();
+    env(g2, t, 0.01, 0.25, 0.6);
+    o2.connect(lp).connect(g2).connect(seBus);
+    o2.start(t); o2.stop(t + 0.7);
+  },
   // 刻印Lvアップ：上がっていく鐘の音
   levelup(t) {
     [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {

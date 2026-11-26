@@ -5,6 +5,8 @@ import * as sound from './sound.js';
 import * as effects from './effects.js';
 import * as growth from './growth.js';
 import * as Q from './questions.js';
+import * as answer from './answer.js';
+import * as battle from './battle.js';
 import { ask } from './quiz.js';
 import { $, showScreen, openOverlay, closeOverlay, escapeHtml, toast, armAfter } from './ui.js';
 
@@ -57,6 +59,8 @@ function home() {
     `<div class="tr-list">${rows}</div>` +
     `<button class="btn tr-curse" data-k="curse" ${curses.length ? '' : 'disabled'}>` +
     `忘却の呪いを解く（${curses.length}）</button>` +
+    `<div class="row-btns tr-mock"><button class="btn" data-k="mock">模擬戦</button>` +
+    `<button class="btn" data-k="mockboss">試練（制限時間）</button></div>` +
     `<p class="tr-hint">★は特異系統（経験値1.5倍）。系統を選ぶと単元を選べます。</p>` +
     `<button class="btn" data-k="back">${ctx.autosave ? 'タイトルへ' : '物語へ戻る'}</button>`;
   view().querySelectorAll('.tr-sys').forEach((b) =>
@@ -65,7 +69,23 @@ function home() {
     sound.se('select');
     run(cursedPool(), { title: '忘却の呪いを解く', subject: null, curseMode: true });
   };
+  view().querySelector('[data-k="mock"]').onclick = () => { sound.se('select'); mock('training_shade'); };
+  view().querySelector('[data-k="mockboss"]').onclick = () => { sound.se('select'); mock('training_shade_boss'); };
   bindBack(() => ctx.onExit());
+}
+
+// ----- 模擬戦：第四部の確認済み問題でバトルする。負けても死なない -----
+async function mock(enemyId) {
+  const result = await battle.run(enemyId, { mock: true });
+  showScreen('training');
+  effects.setBg('title', true);
+  sound.bgm('calm');
+  if (result === 'skip') {
+    toast('確認済みの問題がまだありません');
+  } else if (ctx.autosave && ctx.autosave()) {
+    toast('戦いの成果を記録しました');
+  }
+  home();
 }
 
 /** 呪いになっている問題のうち、いま出せるもの（確認済み） */
@@ -135,7 +155,7 @@ async function run(pool, { title, subject, curseMode = false }) {
   const g = S.game;
   const list = pick(pool, count, curseMode);
   if (!list.length) return;
-  const res = { ok: 0, total: list.length, exp: {}, ups: [], cursed: 0, lifted: 0, forgot: 0 };
+  const res = answer.newTally();
 
   openOverlay('quiz');
   for (let i = 0; i < list.length; i++) {
@@ -145,7 +165,7 @@ async function run(pool, { title, subject, curseMode = false }) {
       label: sysName(q.subject) + '（' + SYSTEMS[q.subject].subject + '）' + (wasCursed ? '　呪' : ''),
       cls: 'c-' + q.subject,
       progress: `${i + 1} / ${list.length}`,
-      onAnswer: (ok) => onAnswer(g, q, ok, res),
+      onAnswer: (ok) => answer.process(g, q, ok, res),
     });
   }
   closeOverlay('quiz');
@@ -157,57 +177,14 @@ async function run(pool, { title, subject, curseMode = false }) {
   result(res, { title, subject, curseMode, pool });
 }
 
-function onAnswer(g, q, ok, res) {
-  const r = growth.record(g, q, ok);
-  let html = '';
-  let silent = false;
-  let wait = 500;
-  if (ok) {
-    res.ok++;
-    const e = growth.expFor(g, q);
-    const lv = growth.addExp(g, q.subject, e);
-    res.exp[q.subject] = (res.exp[q.subject] || 0) + e;
-    html += `<p class="q-gain c-${q.subject}">＋${e} 経験値${g.tokui === q.subject ? '（特異）' : ''}</p>`;
-    if (lv.after > lv.before) {
-      res.ups.push({ s: q.subject, lv: lv.after });
-      html += `<p class="q-levelup c-${q.subject}">刻印Lv UP！　${sysName(q.subject)} Lv ${lv.after}</p>`;
-      setTimeout(() => sound.se('levelup'), 250);
-    }
-    if (r.lifted) {
-      res.lifted++;
-      html += `<p class="q-lift">忘却の呪いが解けた</p>`;
-    }
-  } else if (r.forgotten) {
-    // 以前は正解していた問題を間違えた：強めの演出
-    res.forgot++;
-    if (r.cursed) res.cursed++;
-    effects.forget();
-    sound.se('forget');
-    silent = true;
-    wait = 2300;
-    html += `<p class="q-forgot">……覚えていたはずの知識が、喰われた。<br>忘却の呪いが刻まれた。</p>`;
-  } else if (r.cursed) {
-    res.cursed++;
-    html += `<p class="q-curse">忘却の呪いが刻まれた<small>修行で正解すると解ける</small></p>`;
-  }
-  return { html, silent, wait };
-}
-
 function result(res, again) {
   const g = S.game;
-  const expRows = Object.entries(res.exp).map(([k, e]) =>
-    `<p class="c-${k}">${sysName(k)}　＋${e}　（Lv ${g.stats[k].lv}）</p>`).join('');
-  const ups = res.ups.length
-    ? `<p class="tr-up">刻印Lv UP：${res.ups.map((u) => `${sysName(u.s)} Lv${u.lv}`).join('、')}</p>` : '';
   view().innerHTML =
     `<h2 class="screen-head">修行の成果</h2>` +
     `<p class="tr-sub">${escapeHtml(again.title)}</p>` +
     `<div class="tr-result">` +
     `<p class="tr-score">${res.ok} <small>/ ${res.total} 問正解</small></p>` +
-    (expRows || '<p class="tr-dim">経験値は得られなかった……</p>') + ups +
-    (res.forgot ? `<p class="tr-bad">忘れていた問題：${res.forgot}問</p>` : '') +
-    (res.cursed ? `<p class="tr-bad">新たな忘却の呪い：${res.cursed}</p>` : '') +
-    (res.lifted ? `<p class="tr-good">解けた呪い：${res.lifted}</p>` : '') +
+    answer.summaryHtml(g, res) +
     `<p class="tr-dim">残りの呪い：${(g.curses || []).length}</p>` +
     `</div>` +
     `<div class="tr-btns"><button class="btn primary" data-k="again">もう一度</button>` +

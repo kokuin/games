@@ -13,6 +13,7 @@ import * as novel from './novel.js';
 import * as title from './title.js';
 import * as growth from './growth.js';
 import * as training from './training.js';
+import * as battle from './battle.js';
 import { S } from './state.js';
 import { $, closeOverlay, openOverlay, confirm, toast } from './ui.js';
 
@@ -34,7 +35,7 @@ async function boot() {
     return;
   }
   try {
-    await Promise.all([sc.loadAll(), questions.loadAll(), dead.loadAll(), growth.loadBalance()]);
+    await Promise.all([sc.loadAll(), questions.loadAll(), dead.loadAll(), growth.loadBalance(), battle.loadAll()]);
   } catch (e) {
     console.error(e);
     title.loadFailed('データの読み込みに失敗しました：' + e.message);
@@ -43,6 +44,7 @@ async function boot() {
   sc.validate({
     deadIds: dead.ids(),
     quizNames: quiz.exists,
+    enemyExists: battle.has,
     bgNames: effects.BG_NAMES,
     bgmNames: sound.BGM_NAMES,
     seNames: sound.SE_NAMES,

@@ -33,5 +33,50 @@
     ],
     "explanation": "三角形の面積は「底辺 × 高さ ÷ 2」。6 × 5 ÷ 2 ＝ 15 なので、15cm² です。",
     "checked": false
+  },
+  {
+    "id": "math-r-003",
+    "subject": "math",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "input",
+    "question": "次の計算をしよう。\n0.6 × 0.5",
+    "answer": [
+      "0.3"
+    ],
+    "explanation": "6 × 5 ＝ 30。かける数とかけられる数の小数点以下のけた数を合わせて2けたなので、0.30 ＝ 0.3。",
+    "checked": false
+  },
+  {
+    "id": "math-r-004",
+    "subject": "math",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "input",
+    "question": "時速60kmで2時間進むと、何km進む？（数字だけ）",
+    "answer": [
+      "120",
+      "120km"
+    ],
+    "explanation": "道のり ＝ 速さ × 時間。60 × 2 ＝ 120km。",
+    "checked": false
+  },
+  {
+    "id": "math-r-005",
+    "subject": "math",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 2,
+    "type": "input",
+    "question": "半径3cmの円の面積は何cm²？（円周率は3.14。数字だけ）",
+    "answer": [
+      "28.26",
+      "28.26cm2",
+      "28.26cm²"
+    ],
+    "explanation": "円の面積 ＝ 半径 × 半径 × 円周率。3 × 3 × 3.14 ＝ 28.26。",
+    "checked": false
   }
 ]

@@ -34,5 +34,59 @@
     "answer": "小・中学校",
     "explanation": "「文」の字の形で小・中学校を表します。高等学校は「文」を○で囲んだ記号です。",
     "checked": false
+  },
+  {
+    "id": "soc-r-003",
+    "subject": "soc",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "choice",
+    "question": "日本でいちばん長い川はどれ？",
+    "choices": [
+      "信濃川",
+      "利根川",
+      "石狩川",
+      "北上川"
+    ],
+    "answer": "信濃川",
+    "explanation": "信濃川は長野県・新潟県を流れる、日本でいちばん長い川です。流域面積がいちばん広いのは利根川です。",
+    "checked": false
+  },
+  {
+    "id": "soc-r-004",
+    "subject": "soc",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 2,
+    "type": "choice",
+    "question": "日本の国土のおよそ4分の3をしめているのはどれ？",
+    "choices": [
+      "山地",
+      "平野",
+      "湖",
+      "都市"
+    ],
+    "answer": "山地",
+    "explanation": "日本は山がちな国で、国土のおよそ4分の3が山地です。",
+    "checked": false
+  },
+  {
+    "id": "soc-r-005",
+    "subject": "soc",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 2,
+    "type": "choice",
+    "question": "日本の北のはしにある島はどれ？",
+    "choices": [
+      "択捉島",
+      "与那国島",
+      "沖ノ鳥島",
+      "南鳥島"
+    ],
+    "answer": "択捉島",
+    "explanation": "北のはしは択捉島、西のはしは与那国島、南のはしは沖ノ鳥島、東のはしは南鳥島です。",
+    "checked": false
   }
 ]

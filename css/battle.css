@@ -1,0 +1,180 @@
+/* ===== バトル ===== */
+#screen-battle { gap: 8px; padding-left: 12px; padding-right: 12px; }
+
+.bt-top { display: flex; flex-direction: column; gap: 4px; }
+.bt-ename { font-family: var(--serif); font-size: 19px; letter-spacing: 0.15em; text-align: center; color: #f3dfe4; }
+.bt-ename small { margin-left: 8px; padding: 0 6px; border: 1px solid var(--accent); font-size: 11px; letter-spacing: 0.1em; color: var(--accent-hi); vertical-align: middle; }
+.bt-hp { height: 10px; border-radius: 5px; background: rgba(255, 255, 255, 0.08); overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.08); }
+.bt-hp i { display: block; height: 100%; transition: width 0.6s ease; }
+.bt-hp.enemy i { background: linear-gradient(90deg, #6b0a22, #e0284f); box-shadow: 0 0 10px #e0284f; }
+.bt-hp.me i { background: linear-gradient(90deg, #1d6b52, #4fd1a5); box-shadow: 0 0 10px #4fd1a5; }
+.bt-hp.me i.low { background: linear-gradient(90deg, #7a4a00, #ffb02e); box-shadow: 0 0 10px #ffb02e; }
+
+/* 敵の姿 */
+.bt-stage { position: relative; flex: 1; min-height: 140px; display: flex; align-items: center; justify-content: center; }
+.bt-sprite { position: relative; width: 170px; height: 170px; transition: opacity 1.2s, transform 1.2s, filter 1.2s; }
+.bt-sprite.uro {
+  border-radius: 48% 52% 45% 55% / 55% 45% 55% 45%;
+  background: radial-gradient(circle at 50% 45%, #000 0 45%, #2a0414 62%, rgba(150, 10, 45, 0.6) 72%, transparent 76%);
+  filter: drop-shadow(0 0 20px rgba(200, 20, 60, 0.6));
+  animation: blobMorph 4s ease-in-out infinite;
+}
+@keyframes blobMorph {
+  0%, 100% { border-radius: 48% 52% 45% 55% / 55% 45% 55% 45%; transform: scale(1); }
+  33% { border-radius: 60% 40% 55% 45% / 45% 60% 40% 55%; transform: scale(1.05, 0.96); }
+  66% { border-radius: 42% 58% 50% 50% / 50% 42% 58% 50%; transform: scale(0.96, 1.05); }
+}
+.bt-sprite.shade {
+  width: 120px;
+  height: 180px;
+  border-radius: 50% 50% 30% 30% / 35% 35% 65% 65%;
+  background: radial-gradient(ellipse at 50% 22%, #05030a 0 16%, transparent 17%),
+              radial-gradient(ellipse at 50% 70%, #05030a 0 40%, rgba(70, 40, 140, 0.6) 55%, transparent 62%);
+  filter: drop-shadow(0 0 18px rgba(110, 80, 220, 0.6));
+  animation: shadeSway 5s ease-in-out infinite;
+}
+@keyframes shadeSway { 50% { transform: translateY(-6px) skewX(2deg); } }
+.bt-sprite .eye {
+  position: absolute;
+  top: 34%;
+  width: 18px;
+  height: 5px;
+  border-radius: 50%;
+  background: #ff2a55;
+  box-shadow: 0 0 8px #ff2a55;
+  opacity: 0.7;
+  transition: all 0.25s;
+}
+.bt-sprite .eye.l { left: 30%; transform: rotate(12deg); }
+.bt-sprite .eye.r { right: 30%; transform: rotate(-12deg); }
+.bt-sprite.shade .eye { top: 18%; width: 12px; height: 4px; background: #c9b6ff; box-shadow: 0 0 8px #c9b6ff; }
+.bt-sprite.shade .eye.l { left: 32%; }
+.bt-sprite.shade .eye.r { right: 32%; }
+.bt-sprite.glare .eye { opacity: 1; height: 7px; background: #fff; box-shadow: 0 0 6px #fff, 0 0 18px #ff1744, 0 0 34px #ff1744; }
+.bt-sprite .mouth {
+  position: absolute;
+  left: 30%;
+  right: 30%;
+  top: 52%;
+  height: 22%;
+  border-radius: 50%;
+  background: repeating-linear-gradient(0deg, #f2eee6 0 3px, #bdb6aa 3px 5px);
+  box-shadow: inset 0 0 10px #000;
+  animation: chew 1.2s ease-in-out infinite;
+}
+.bt-sprite.shade .mouth { display: none; }
+@keyframes chew { 50% { transform: scaleY(0.25); } }
+.bt-sprite.hurt { animation: hurt 0.45s; }
+@keyframes hurt {
+  0%, 100% { transform: translateX(0); filter: brightness(1); }
+  20% { transform: translateX(-10px); filter: brightness(3) saturate(0); }
+  50% { transform: translateX(8px); }
+  75% { transform: translateX(-4px); }
+}
+.bt-sprite.dying { opacity: 0; transform: scale(1.4) translateY(-20px); filter: blur(12px); animation: none; }
+
+/* 看破 */
+.bt-kanpa {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--serif);
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: 0.4em;
+  text-indent: 0.4em;
+  color: #fff;
+  text-shadow: 0 0 10px #ff1744, 0 0 40px #ff1744;
+  opacity: 0;
+  pointer-events: none;
+}
+.bt-kanpa.show { animation: kanpaIn 1.4s ease-out forwards; }
+@keyframes kanpaIn {
+  0% { opacity: 0; transform: scale(2.2); filter: blur(10px); }
+  18% { opacity: 1; transform: scale(1); filter: blur(0); }
+  75% { opacity: 1; }
+  100% { opacity: 0; transform: scale(0.9); }
+}
+
+/* ダメージの数字 */
+.bt-float { position: absolute; inset: 0; pointer-events: none; }
+.bt-pop {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  transform: translate(-50%, 0);
+  font-family: var(--serif);
+  font-size: 34px;
+  font-weight: 700;
+  white-space: nowrap;
+  animation: popUp 1.2s ease-out forwards;
+}
+.bt-pop.hit { color: #fff; text-shadow: 0 0 10px #ff4d6a; }
+.bt-pop.weak { color: #ffe08a; text-shadow: 0 0 12px #ff9a1a; font-size: 38px; }
+.bt-pop.me { top: 85%; color: #ff5a72; text-shadow: 0 0 10px #ff1744; }
+@keyframes popUp { from { opacity: 1; transform: translate(-50%, 10px) scale(1.3); } to { opacity: 0; transform: translate(-50%, -40px) scale(1); } }
+
+/* 文 */
+.bt-msg {
+  position: relative;
+  min-height: 74px;
+  padding: 10px 14px 16px;
+  border: 1px solid rgba(205, 185, 235, 0.18);
+  border-radius: 6px;
+  background: rgba(8, 5, 12, 0.9);
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.7;
+}
+.bt-msg.show { animation: fadeIn 0.25s; }
+.bt-speaker { font-size: 13px; color: var(--accent-hi); letter-spacing: 0.1em; }
+.bt-speaker:empty { display: none; }
+.bt-msg.narr .bt-text { color: #dcd5e6; }
+.bt-next { position: absolute; right: 10px; bottom: 4px; font-size: 11px; color: var(--accent-hi); animation: nextBob 1s ease-in-out infinite; }
+
+/* 自分 */
+.bt-me { display: flex; flex-direction: column; gap: 4px; }
+.bt-me-head { display: flex; justify-content: space-between; font-size: 14px; color: var(--muted); }
+.bt-combo { display: flex; align-items: center; gap: 4px; font-size: 12px; color: var(--dim); }
+.bt-combo i { width: 18px; height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.08); }
+.bt-combo i.on { background: var(--gold); box-shadow: 0 0 6px var(--gold); }
+.bt-combo em { margin-left: 6px; font-style: normal; color: var(--gold); animation: blink 1s infinite; }
+.bt-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.bt-chip { padding: 1px 6px; border: 1px solid currentColor; border-radius: 3px; font-size: 12px; opacity: 0.85; }
+.bt-chip.tokui { box-shadow: 0 0 6px currentColor inset; }
+.bt-chip.cracked {
+  color: #ff2a4f;
+  background: rgba(255, 20, 60, 0.15) linear-gradient(115deg, transparent 45%, #ff2a4f 46%, transparent 48%, transparent 60%, #ff2a4f 61%, transparent 63%);
+  animation: chipBlink 0.35s steps(2) infinite;
+}
+@keyframes chipBlink { 50% { opacity: 0.35; } }
+
+/* コマンド */
+.bt-cmd { min-height: 120px; display: flex; flex-direction: column; gap: 8px; }
+.bt-sys { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.bt-sys .btn { flex-direction: column; min-height: 52px; padding: 4px 6px; letter-spacing: 0.08em; border-left: 3px solid currentColor; }
+.bt-sys .btn span { font-family: var(--serif); font-size: 16px; }
+.bt-sys .btn small { font-size: 11px; color: var(--muted); letter-spacing: 0; }
+.bt-sys .btn:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.bt-ougi { animation: ougiGlow 1.2s ease-in-out infinite; color: #ffe8b0; }
+@keyframes ougiGlow { 50% { box-shadow: 0 0 20px rgba(255, 190, 80, 0.7); } }
+
+.bt-result { padding: 10px; border: 1px solid rgba(205, 185, 235, 0.18); border-radius: 6px; background: rgba(8, 5, 12, 0.92); text-align: center; line-height: 1.7; max-height: 30vh; overflow-y: auto; }
+.bt-result-title { font-family: var(--serif); font-size: 26px; letter-spacing: 0.4em; text-indent: 0.4em; }
+.bt-result.win .bt-result-title { color: var(--gold); text-shadow: 0 0 12px rgba(230, 170, 80, 0.7); }
+.bt-result.lose .bt-result-title { color: #ff5a72; }
+
+/* 制限時間（クイズ画面） */
+.q-timer { height: 6px; margin-top: 8px; border-radius: 3px; background: rgba(255, 255, 255, 0.08); overflow: hidden; }
+.q-timer i { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #ff1744, #ffb02e); transform-origin: left; animation-name: timerRun; animation-timing-function: linear; animation-fill-mode: forwards; }
+.q-timer.stop i { animation-play-state: paused; }
+@keyframes timerRun { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+.q-timeout { color: #ffb02e; font-weight: bold; }
+
+@media (max-height: 680px) {
+  .bt-sprite { width: 130px; height: 130px; }
+  .bt-sprite.shade { width: 96px; height: 140px; }
+  .bt-stage { min-height: 110px; }
+}

@@ -5,6 +5,7 @@ import * as sound from './sound.js';
 import * as effects from './effects.js';
 import * as quiz from './quiz.js';
 import * as dead from './dead.js';
+import * as battle from './battle.js';
 import { charDelay } from './settings.js';
 import { $, showScreen, sleep, anyOverlayOpen, openOverlay, toast, escapeHtml, armAfter } from './ui.js';
 
@@ -197,9 +198,28 @@ async function exec(c, g, my) {
       if (c.ng && result === false) return { goto: c.ng };
       return;
     }
-    case 'battle':
-      await showText({ speaker: '', text: '（ここで戦闘：段階2で実装）', system: true }, my);
-      return;
+    case 'battle': {
+      setSkip(false);
+      if (!battle.has(c.name)) {
+        await showText({ speaker: '', text: `（敵「${c.name}」がいないため、戦闘は省略されました）`, system: true }, my);
+        return;
+      }
+      const result = await battle.run(c.name);
+      if (my !== token) return 'stop';
+      // 物語の画面に戻す
+      showScreen('novel');
+      effects.setBg(g.view.bg, true);
+      sound.bgm(g.view.bgm);
+      if (result === 'skip') {
+        await showText({ speaker: '', text: '（確認済みの問題がないため、戦闘は省略されました）', system: true }, my);
+        return c.win ? { goto: c.win } : undefined;
+      }
+      if (result === 'win') return c.win ? { goto: c.win } : undefined;
+      if (c.lose) return { goto: c.lose };
+      const e = battle.get(c.name);
+      await doDead(e.deadId || 'dead_battle', my);
+      return 'stop';
+    }
     case 'end':
       await showEnd(c.arg || '（つづく）', my);
       return 'stop';

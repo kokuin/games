@@ -28,7 +28,7 @@ export async function fetchJson(path) {
   return res.json();
 }
 
-const SIMPLE = ['bg', 'bgm', 'se', 'jump', 'save', 'dead', 'battle', 'end', 'wait', 'fx'];
+const SIMPLE = ['bg', 'bgm', 'se', 'jump', 'save', 'dead', 'end', 'wait', 'fx'];
 
 export function parse(text, file) {
   const lines = text.replace(/^﻿/, '').replace(/\r/g, '').split('\n');
@@ -69,7 +69,7 @@ export function parse(text, file) {
       if (!cur) { err(ln, '@scene より前に命令があります'); continue; }
 
       if (SIMPLE.includes(cmd)) {
-        if (!arg && !['battle', 'end'].includes(cmd)) err(ln, `@${cmd} のあとに名前や数字が必要です`);
+        if (!arg && cmd !== 'end') err(ln, `@${cmd} のあとに名前や数字が必要です`);
         cur.cmds.push({ type: cmd, arg, ln });
       } else if (cmd === 'flag') {
         const ops = parseFlagOps(arg);
@@ -86,6 +86,11 @@ export function parse(text, file) {
         const mm = arg.match(/^(\S+)(?:\s*(?:->|→)\s*(\S+)\s*[\/／]\s*(\S+))?$/);
         if (!mm) { err(ln, '@quiz の書き方が読めません'); continue; }
         cur.cmds.push({ type: 'quiz', name: mm[1], ok: mm[2] || null, ng: mm[3] || null, ln });
+      } else if (cmd === 'battle') {
+        // @battle 敵のid　または　@battle 敵のid -> 勝ったとき / 負けたとき
+        const mm = arg.match(/^(\S+)(?:\s*(?:->|→)\s*(\S+)(?:\s*[\/／]\s*(\S+))?)?$/);
+        if (!mm) { err(ln, '@battle の書き方が読めません'); continue; }
+        cur.cmds.push({ type: 'battle', name: mm[1], win: mm[2] || null, lose: mm[3] || null, ln });
       } else {
         err(ln, `知らない命令です：@${cmd}`);
       }
@@ -141,7 +146,7 @@ export function isNum(s) {
 }
 
 /** 読み込んだあとで、飛び先などが正しいかを確かめる */
-export function validate({ deadIds, quizNames, bgNames, bgmNames, seNames, fxNames }) {
+export function validate({ deadIds, quizNames, enemyExists, bgNames, bgmNames, seNames, fxNames }) {
   const has = (t) => !!data.scenes[t] || deadIds.includes(t);
   for (const sc of Object.values(data.scenes)) {
     const where = (c) => `${sc.file} ${c.ln}行目：`;
@@ -156,6 +161,11 @@ export function validate({ deadIds, quizNames, bgNames, bgmNames, seNames, fxNam
       if (c.type === 'se' && !seNames.includes(c.arg)) bad(`効果音「${c.arg}」はありません`);
       if (c.type === 'fx' && !fxNames.includes(c.arg)) bad(`演出「${c.arg}」はありません`);
       if (c.type === 'wait' && !isNum(c.arg)) bad('@wait のあとはミリ秒の数字です');
+      if (c.type === 'battle') {
+        if (!enemyExists(c.name)) bad(`敵「${c.name}」が data/enemies.json にありません`);
+        if (c.win && !has(c.win)) bad(`飛び先「${c.win}」がありません`);
+        if (c.lose && !has(c.lose)) bad(`飛び先「${c.lose}」がありません`);
+      }
       if (c.type === 'quiz') {
         if (!quizNames(c.name)) bad(`クイズ「${c.name}」がありません`);
         if (c.ok && !has(c.ok)) bad(`飛び先「${c.ok}」がありません`);
