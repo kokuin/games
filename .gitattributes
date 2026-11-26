@@ -1,0 +1,3 @@
+# Windowsの起動ファイルは改行をWindows形式で保つ
+*.bat text eol=crlf
+*.ps1 text eol=crlf

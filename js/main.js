@@ -1,0 +1,85 @@
+// 起動：データを読み込み、各画面をつなぐ。
+import * as atmosphere from './atmosphere.js';
+import * as effects from './effects.js';
+import * as sound from './sound.js';
+import * as settings from './settings.js';
+import * as sc from './scenario.js';
+import * as quiz from './quiz.js';
+import * as dead from './dead.js';
+import * as names from './names.js';
+import * as save from './save.js';
+import * as novel from './novel.js';
+import * as title from './title.js';
+import { $, closeOverlay, openOverlay, confirm } from './ui.js';
+
+async function boot() {
+  atmosphere.init();
+  settings.init();
+  names.init();
+  title.init();
+  novel.init({ onTitle: () => title.show() });
+  save.init({ onLoad: () => novel.resume() });
+  bindOverlays();
+
+  if (location.protocol === 'file:') {
+    title.loadFailed('ファイルを直接開くとデータが読めません。\npy -m http.server 8000 で起動してください。');
+    return;
+  }
+  try {
+    await Promise.all([sc.loadAll(), quiz.loadAll(), dead.loadAll()]);
+  } catch (e) {
+    console.error(e);
+    title.loadFailed('データの読み込みに失敗しました：' + e.message);
+    return;
+  }
+  sc.validate({
+    deadIds: dead.ids(),
+    quizNames: quiz.exists,
+    bgNames: effects.BG_NAMES,
+    bgmNames: sound.BGM_NAMES,
+    seNames: sound.SE_NAMES,
+    fxNames: effects.FX_NAMES,
+  });
+  if (sc.data.errors.length) {
+    console.error('物語データの書き間違い:\n' + sc.data.errors.join('\n'));
+  }
+  title.showDataErrors(sc.data.errors);
+  title.ready();
+}
+
+function bindOverlays() {
+  // 「閉じる」ボタン
+  document.querySelectorAll('.overlay [data-act="close"]').forEach((b) =>
+    b.addEventListener('click', () => {
+      sound.se('select');
+      closeOverlay(b.closest('.overlay').id.replace('ov-', ''));
+    }));
+
+  // ノベル画面の上のボタン
+  document.querySelector('[data-act="log"]').addEventListener('click', () => {
+    sound.se('select');
+    novel.openLog();
+  });
+  document.querySelector('[data-act="menu"]').addEventListener('click', () => {
+    sound.se('select');
+    openOverlay('menu');
+  });
+
+  // メニューの中身
+  const on = (act, fn) => document.querySelector(`[data-act="${act}"]`).addEventListener('click', () => {
+    sound.se('select');
+    fn();
+  });
+  on('m-save', () => save.openSlots('save'));
+  on('m-load', () => save.openSlots('load'));
+  on('m-deathbook', () => dead.openBook());
+  on('m-settings', () => settings.open());
+  on('m-title', async () => {
+    if (!(await confirm('タイトルに戻りますか？\nセーブしていない進み具合は消えます。'))) return;
+    closeOverlay('menu');
+    novel.stop();
+    title.show();
+  });
+}
+
+boot();

@@ -1,0 +1,127 @@
+/* ===== 背景（すべてCSSで描いています。画像ファイルは使っていません）=====
+   物語ファイルの「@bg 名前」の名前と、下の .bg-名前 が対応します。 */
+
+.bg { position: absolute; inset: 0; overflow: hidden; background: #000; }
+.bg::before, .bg::after { content: ""; position: absolute; pointer-events: none; }
+
+/* 真っ暗 */
+.bg-black { background: #000; }
+
+/* タイトル */
+.bg-title {
+  background: radial-gradient(ellipse 90% 70% at 50% 36%, #2c0c19 0%, #10060f 45%, #030205 100%);
+}
+
+/* 夜の校舎（外） */
+.bg-school_night {
+  background:
+    radial-gradient(circle at 76% 15%, #f2f0ff 0 22px, rgba(170, 180, 240, 0.28) 26px, transparent 90px),
+    linear-gradient(180deg, #070a1f 0%, #121838 45%, #221a34 62%, #0a0810 62.2%);
+}
+.bg-school_night::before { /* 校舎のシルエットと窓 */
+  left: -4%; right: -4%; bottom: 0; height: 38%;
+  background:
+    repeating-linear-gradient(0deg, #07060b 0 20px, transparent 20px 40px),
+    repeating-linear-gradient(90deg, rgba(50, 60, 110, 0.32) 0 16px, #07060b 16px 34px);
+  border-top: 10px solid #07060b;
+}
+.bg-school_night::after { /* 地面 */
+  left: 0; right: 0; bottom: 0; height: 9%;
+  background: linear-gradient(180deg, #09080d, #020203);
+}
+
+/* 夜の廊下 */
+.bg-night_corridor {
+  background:
+    radial-gradient(ellipse 30% 22% at 50% 46%, rgba(130, 150, 210, 0.16), transparent 70%),
+    linear-gradient(180deg, #05060c 0%, #0e1122 38%, #0a0b15 50%, #12142a 100%);
+}
+.bg-night_corridor::before { /* 床に落ちる窓の光 */
+  left: -20%; right: -20%; top: 52%; bottom: 0;
+  background: repeating-linear-gradient(104deg, transparent 0 46px, rgba(150, 170, 240, 0.08) 46px 80px);
+  transform: perspective(300px) rotateX(48deg);
+  transform-origin: top;
+}
+.bg-night_corridor::after { /* 奥へ続く壁の線 */
+  inset: 0;
+  background:
+    linear-gradient(115deg, transparent 49.6%, rgba(160, 170, 220, 0.08) 50%, transparent 50.4%),
+    linear-gradient(65deg, transparent 49.6%, rgba(160, 170, 220, 0.08) 50%, transparent 50.4%);
+}
+
+/* 夜の教室 */
+.bg-classroom_night {
+  background: linear-gradient(180deg, #080a12 0%, #0d1020 55%, #07070c 100%);
+}
+.bg-classroom_night::before { /* 黒板 */
+  top: 16%; left: 7%; right: 7%; height: 24%;
+  background: linear-gradient(180deg, #0d1a15, #08120e);
+  border: 7px solid #19130e;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.8), inset 0 0 30px rgba(0, 0, 0, 0.6);
+}
+.bg-classroom_night::after { /* 机の列 */
+  left: -10%; right: -10%; bottom: 0; height: 40%;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 34px, rgba(40, 36, 50, 0.85) 34px 42px),
+    repeating-linear-gradient(90deg, transparent 0 30px, rgba(20, 18, 28, 0.9) 30px 70px);
+  transform: perspective(260px) rotateX(35deg);
+  transform-origin: bottom;
+  opacity: 0.8;
+}
+
+/* 階段 */
+.bg-stairs {
+  background:
+    repeating-linear-gradient(160deg, #0a0b14 0 26px, #12142200 26px 30px, #161929 30px 56px),
+    linear-gradient(180deg, #04050a, #0e1020);
+}
+.bg-stairs::after {
+  inset: 0;
+  background: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(150, 160, 220, 0.12), transparent 70%);
+}
+
+/* 屋上（満月） */
+.bg-rooftop {
+  background:
+    radial-gradient(circle at 50% 22%, #fbfaff 0 40px, rgba(190, 200, 255, 0.35) 46px, rgba(120, 130, 200, 0.1) 120px, transparent 200px),
+    linear-gradient(180deg, #060818 0%, #141a3c 55%, #1b1830 66%, #0b0a12 66.2%, #050408 100%);
+}
+.bg-rooftop::before { /* フェンス */
+  left: 0; right: 0; top: 50%; height: 17%;
+  background:
+    repeating-linear-gradient(90deg, rgba(5, 5, 10, 0.95) 0 3px, transparent 3px 26px),
+    linear-gradient(180deg, rgba(5, 5, 10, 0.95) 0 4px, transparent 4px);
+}
+
+/* 虚喰いの領域 */
+.bg-void {
+  background: radial-gradient(circle at 50% 45%, #000 0 14%, #2a0518 36%, #12030d 64%, #000 100%);
+}
+.bg-void::before {
+  inset: -40%;
+  background: conic-gradient(from 0deg, transparent, rgba(110, 10, 45, 0.35), transparent 30%, rgba(60, 0, 40, 0.3), transparent 60%, rgba(120, 10, 40, 0.3), transparent);
+  animation: voidSpin 24s linear infinite;
+}
+@keyframes voidSpin { to { transform: rotate(360deg); } }
+
+/* 刻印の覚醒 */
+.bg-awaken {
+  background: radial-gradient(circle at 50% 46%, #ffe7b0 0%, #e06a3a 12%, #8c0f2c 34%, #2a0414 64%, #050104 100%);
+  animation: awakenPulse 2.4s ease-in-out infinite;
+}
+@keyframes awakenPulse { 50% { filter: brightness(1.18) saturate(1.2); } }
+
+/* 夜明け */
+.bg-dawn {
+  background: linear-gradient(180deg, #0d1330 0%, #2b2a52 40%, #6a4a6a 58%, #c0785c 66%, #18131c 66.3%, #08070b 100%);
+}
+.bg-dawn::before { /* フェンス */
+  left: 0; right: 0; top: 52%; height: 14%;
+  background:
+    repeating-linear-gradient(90deg, rgba(8, 6, 12, 0.92) 0 3px, transparent 3px 26px),
+    linear-gradient(180deg, rgba(8, 6, 12, 0.92) 0 4px, transparent 4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-void::before, .bg-awaken { animation: none; }
+}

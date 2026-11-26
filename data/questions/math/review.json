@@ -1,0 +1,27 @@
+[
+  {
+    "id": "math-r-001",
+    "subject": "math",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "choice",
+    "question": "次の計算をしよう。\n3/4 ＋ 1/8",
+    "choices": ["7/8", "4/12", "1/2", "5/8"],
+    "answer": "7/8",
+    "explanation": "分母をそろえる（通分する）と 3/4 は 6/8。6/8 ＋ 1/8 ＝ 7/8 です。分母どうし・分子どうしをそのまま足すのはまちがい。",
+    "checked": false
+  },
+  {
+    "id": "math-r-002",
+    "subject": "math",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "input",
+    "question": "底辺が6cm、高さが5cmの三角形の面積は何cm²？\n（数字で答えよう）",
+    "answer": ["15", "15cm2", "15cm²", "15平方センチメートル"],
+    "explanation": "三角形の面積は「底辺 × 高さ ÷ 2」。6 × 5 ÷ 2 ＝ 15 なので、15cm² です。",
+    "checked": false
+  }
+]

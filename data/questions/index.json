@@ -1,0 +1,10 @@
+{
+  "_説明": "読み込む問題ファイルの一覧です。問題ファイルを足したらここに追加します。",
+  "files": [
+    "eng/review.json",
+    "math/review.json",
+    "sci/review.json",
+    "soc/review.json",
+    "jpn/review.json"
+  ]
+}

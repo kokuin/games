@@ -1,0 +1,28 @@
+[
+  {
+    "id": "soc-r-001",
+    "subject": "soc",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "choice",
+    "question": "日本の都道府県で、面積がいちばん大きいのはどこ？",
+    "choices": ["北海道", "岩手県", "長野県", "新潟県"],
+    "answer": "北海道",
+    "explanation": "北海道は日本の面積のおよそ5分の1をしめる、いちばん大きな都道府県です。2番目は岩手県です。",
+    "checked": false
+  },
+  {
+    "id": "soc-r-002",
+    "subject": "soc",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "choice",
+    "question": "地図記号「文」が表しているものはどれ？",
+    "choices": ["小・中学校", "郵便局", "図書館", "市役所"],
+    "answer": "小・中学校",
+    "explanation": "「文」の字の形で小・中学校を表します。高等学校は「文」を○で囲んだ記号です。",
+    "checked": false
+  }
+]

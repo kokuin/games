@@ -1,0 +1,6 @@
+# Claude Code の作業用設定（ゲームには不要）
+.claude/
+# OS が作るファイル
+Thumbs.db
+desktop.ini
+.DS_Store

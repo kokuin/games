@@ -1,0 +1,28 @@
+[
+  {
+    "id": "eng-r-001",
+    "subject": "eng",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入る語はどれ？\nI (　) a student.",
+    "choices": ["am", "is", "are", "be"],
+    "answer": "am",
+    "explanation": "主語が I（わたしは）のとき、be動詞は am を使います。I am a student. で「わたしは生徒です」。",
+    "checked": false
+  },
+  {
+    "id": "eng-r-002",
+    "subject": "eng",
+    "unit": "小学校の復習",
+    "part": 0,
+    "level": 1,
+    "type": "order",
+    "question": "「わたしはサッカーが好きです。」となるように、語を正しい順に並べよう。",
+    "choices": ["I", "like", "soccer"],
+    "answer": ["I", "like", "soccer"],
+    "explanation": "英語は「だれが（I）→ どうする（like）→ 何を（soccer）」の順に並べます。",
+    "checked": false
+  }
+]

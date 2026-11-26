@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#050407">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<title>刻印術師</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/bg.css">
+<link rel="stylesheet" href="css/screens.css">
+<link rel="stylesheet" href="css/novel.css">
+</head>
+<body>
+<div id="app">
+  <!-- 背景（CSS）・霧と粒子と紋様（canvas）・一瞬の演出 -->
+  <div id="bg" class="bg bg-title"></div>
+  <canvas id="atmo"></canvas>
+  <div id="fx"></div>
+
+  <!-- タップしてスタート -->
+  <section id="screen-start" class="screen active">
+    <div class="logo-wrap">
+      <h1 class="logo">刻印術師</h1>
+      <p class="logo-sub">KOKUIN&nbsp;JUTSUSHI</p>
+    </div>
+    <p id="start-msg" class="tap-start">読み込み中……</p>
+  </section>
+
+  <!-- タイトル -->
+  <section id="screen-title" class="screen">
+    <div class="logo-wrap">
+      <h1 class="logo">刻印術師</h1>
+      <p class="logo-sub">KOKUIN&nbsp;JUTSUSHI</p>
+    </div>
+    <nav class="title-menu">
+      <button class="btn primary" data-act="new">はじめから</button>
+      <button class="btn" data-act="continue">つづきから</button>
+      <button class="btn" data-act="settings">設定</button>
+    </nav>
+    <p id="data-warn" class="data-warn" hidden></p>
+    <p class="version">段階1 試作版</p>
+  </section>
+
+  <!-- 名前入力 -->
+  <section id="screen-names" class="screen">
+    <h2 class="screen-head">刻まれし名</h2>
+    <p class="lead">物語に登場する二人の名前を決めてください。<br>どちらも1〜8文字です。</p>
+    <label class="field">
+      <span class="field-label">主人公の名前</span>
+      <input id="in-hero" type="text" maxlength="16" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="あなたの名前">
+    </label>
+    <label class="field">
+      <span class="field-label">ライバルの名前</span>
+      <input id="in-rival" type="text" maxlength="16" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+    </label>
+    <p id="names-error" class="error" aria-live="polite"></p>
+    <div class="row-btns">
+      <button class="btn" data-act="names-back">もどる</button>
+      <button class="btn primary" data-act="names-ok">決定</button>
+    </div>
+  </section>
+
+  <!-- ノベル -->
+  <section id="screen-novel" class="screen">
+    <div class="topbar">
+      <button class="btn small" data-act="skip" id="btn-skip">既読スキップ</button>
+      <button class="btn small" data-act="log">ログ</button>
+      <button class="btn small" data-act="menu">メニュー</button>
+    </div>
+    <div id="notice" class="notice"></div>
+    <div id="choices" class="choices"></div>
+    <div id="msgbox" class="msgbox">
+      <div id="msg-name" class="msg-name"></div>
+      <div id="msg-text" class="msg-text"></div>
+      <div id="msg-next" class="msg-next">▼</div>
+    </div>
+  </section>
+
+  <!-- DEAD END -->
+  <section id="screen-dead" class="screen">
+    <div class="dead-wrap">
+      <p class="dead-title">DEAD END</p>
+      <p id="dead-name" class="dead-name"></p>
+      <p id="dead-cause" class="dead-cause"></p>
+      <p id="dead-book" class="dead-book"></p>
+    </div>
+    <div class="dead-btns">
+      <button class="btn primary" data-act="dead-retry">結界からやり直す</button>
+      <button class="btn" data-act="dead-title">タイトルへ</button>
+    </div>
+  </section>
+
+  <!-- 章の終わり -->
+  <section id="screen-end" class="screen">
+    <div class="end-wrap">
+      <p id="end-text" class="end-text"></p>
+    </div>
+    <div class="end-btns">
+      <button class="btn" data-act="end-title">タイトルへ</button>
+    </div>
+  </section>
+
+  <!-- ===== 重ねて出す画面 ===== -->
+  <div id="ov-menu" class="overlay">
+    <h2 class="ov-head">メニュー</h2>
+    <div class="ov-body menu-list">
+      <button class="btn" data-act="m-save">セーブ</button>
+      <button class="btn" data-act="m-load">ロード</button>
+      <button class="btn" data-act="m-deathbook">死亡図鑑</button>
+      <button class="btn" data-act="m-settings">設定</button>
+      <button class="btn" data-act="m-title">タイトルへ戻る</button>
+    </div>
+    <button class="btn ov-close" data-act="close">閉じる</button>
+  </div>
+
+  <div id="ov-slots" class="overlay">
+    <h2 class="ov-head" id="slots-head">セーブ</h2>
+    <div class="ov-body" id="slots-list"></div>
+    <div class="slots-transfer" id="slots-transfer">
+      <button class="btn small" data-act="export">書き出し</button>
+      <button class="btn small" data-act="import">読み込み</button>
+    </div>
+    <button class="btn ov-close" data-act="close">閉じる</button>
+  </div>
+
+  <div id="ov-transfer" class="overlay">
+    <h2 class="ov-head" id="transfer-head">書き出し</h2>
+    <div class="ov-body">
+      <p class="lead" id="transfer-lead"></p>
+      <textarea id="transfer-text" class="transfer-text" spellcheck="false"></textarea>
+      <p id="transfer-msg" class="error" aria-live="polite"></p>
+      <button class="btn primary" id="transfer-go"></button>
+    </div>
+    <button class="btn ov-close" data-act="close">閉じる</button>
+  </div>
+
+  <div id="ov-settings" class="overlay">
+    <h2 class="ov-head">設定</h2>
+    <div class="ov-body settings">
+      <div class="set-row">
+        <span class="set-label">文字の速さ</span>
+        <div class="seg" id="set-speed">
+          <button data-v="slow">遅い</button>
+          <button data-v="normal">普通</button>
+          <button data-v="fast">速い</button>
+          <button data-v="instant">一瞬</button>
+        </div>
+      </div>
+      <label class="set-row">
+        <span class="set-label">BGMの音量 <b id="set-bgm-v"></b></span>
+        <input type="range" id="set-bgm" min="0" max="100" step="5">
+      </label>
+      <label class="set-row">
+        <span class="set-label">効果音の音量 <b id="set-se-v"></b></span>
+        <input type="range" id="set-se" min="0" max="100" step="5">
+      </label>
+      <div class="set-row">
+        <span class="set-label">音</span>
+        <div class="seg" id="set-mute">
+          <button data-v="on">鳴らす</button>
+          <button data-v="off">消す</button>
+        </div>
+      </div>
+      <p class="note">iPhoneはマナーモードだと音が出ないことがあります。</p>
+    </div>
+    <button class="btn ov-close" data-act="close">閉じる</button>
+  </div>
+
+  <div id="ov-log" class="overlay">
+    <h2 class="ov-head">ログ</h2>
+    <div class="ov-body log-list" id="log-list"></div>
+    <button class="btn ov-close" data-act="close">閉じる</button>
+  </div>
+
+  <div id="ov-deathbook" class="overlay">
+    <h2 class="ov-head">死亡図鑑</h2>
+    <div class="ov-body" id="deathbook-list"></div>
+    <button class="btn ov-close" data-act="close">閉じる</button>
+  </div>
+
+  <div id="ov-quiz" class="overlay quiz">
+    <div class="quiz-head">
+      <span id="quiz-badge" class="quiz-badge"></span>
+      <span id="quiz-progress" class="quiz-progress"></span>
+    </div>
+    <div class="ov-body" id="quiz-body"></div>
+  </div>
+
+  <div id="ov-dialog" class="overlay dialog">
+    <div class="dialog-box">
+      <p id="dialog-msg" class="dialog-msg"></p>
+      <div id="dialog-btns" class="dialog-btns"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
