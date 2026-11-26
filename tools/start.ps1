@@ -1,9 +1,10 @@
 ﻿# 刻印術師をパソコンで起動する
 #   「ゲームを始める.bat」 … このパソコンのブラウザで遊ぶ
 #   「iPhoneで遊ぶ.bat」   … 家のWi-Fiにつないだ iPhone から遊ぶ（-Lan）
+#   「問題チェック.bat」   … 親が問題を確認する画面を開く（-Check）
 # ゲームのフォルダで小さなサーバーを動かします。この画面を閉じると止まります。
 
-param([switch]$Lan)
+param([switch]$Lan, [switch]$Check)
 
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
@@ -24,6 +25,39 @@ if (-not (Get-Command py -ErrorAction SilentlyContinue)) {
   Write-Host '  Python が見つかりませんでした。Python を入れてから、もう一度試してください。' -ForegroundColor Yellow
   Wait-Close
   exit 1
+}
+
+# 準備ができたらブラウザを開く（最大2分ほど待つ）
+function Open-WhenReady($u, $ping) {
+  Start-Job -ScriptBlock {
+    param($u, $ping)
+    for ($i = 0; $i -lt 60; $i++) {
+      try {
+        Invoke-WebRequest -UseBasicParsing $ping -TimeoutSec 2 | Out-Null
+        Start-Process $u
+        return
+      } catch { Start-Sleep -Milliseconds 500 }
+    }
+  } -ArgumentList $u, $ping | Out-Null
+}
+
+# ----- 問題チェック画面 -----
+if ($Check) {
+  $cport = 8001
+  $curl = "http://localhost:$cport/tools/check.html"
+  if (Get-NetTCPConnection -LocalPort $cport -State Listen -ErrorAction SilentlyContinue) {
+    Write-Host '  問題チェック画面はすでに起動しています。ブラウザで開きます。'
+    Start-Process $curl
+    Start-Sleep -Seconds 3
+    exit 0
+  }
+  Write-Host '  問題チェック画面を開きます（30秒ほどかかることがあります）。'
+  Write-Host '  チェックしている間は、この画面を閉じないでください。'
+  Write-Host '  終わったら、この画面を閉じれば終了です。'
+  Write-Host ''
+  Open-WhenReady $curl "http://127.0.0.1:$cport/api/ping"
+  & py tools/check_server.py $cport
+  exit 0
 }
 
 # すでに動いているか
@@ -77,17 +111,7 @@ Write-Host '  遊んでいる間は、この画面を閉じないでください
 Write-Host '  遊び終わったら、この画面を閉じれば終了です。'
 Write-Host ''
 
-# サーバーの準備ができたらブラウザを開く（最大2分ほど待つ）
-Start-Job -ScriptBlock {
-  param($u)
-  for ($i = 0; $i -lt 60; $i++) {
-    try {
-      Invoke-WebRequest -UseBasicParsing $u -TimeoutSec 2 | Out-Null
-      Start-Process $u
-      return
-    } catch { Start-Sleep -Milliseconds 500 }
-  }
-} -ArgumentList $url | Out-Null
+Open-WhenReady $url $url
 
 # サーバーを動かす（この画面を閉じると止まる）
 & py -m http.server $port --bind 127.0.0.1

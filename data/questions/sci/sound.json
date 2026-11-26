@@ -1,0 +1,194 @@
+[
+  {
+    "id": "sci-sound-001",
+    "subject": "sci",
+    "unit": "音の性質",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "音を出している物体を何という？",
+    "choices": [
+      "音源（発音体）",
+      "光源",
+      "焦点",
+      "振幅"
+    ],
+    "answer": "音源（発音体）",
+    "explanation": "たいこやギターの弦のように、振動して音を出しているものを音源（発音体）といいます。",
+    "checked": false
+  },
+  {
+    "id": "sci-sound-002",
+    "subject": "sci",
+    "unit": "音の性質",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "音が伝わらないところはどれ？",
+    "choices": [
+      "真空中",
+      "水中",
+      "鉄の中",
+      "空気中"
+    ],
+    "answer": "真空中",
+    "explanation": "音は、物体の振動が空気・水・金属などを伝わって届きます。何もない真空中では伝わりません。",
+    "checked": false
+  },
+  {
+    "id": "sci-sound-003",
+    "subject": "sci",
+    "unit": "音の性質",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "空気中を伝わる音の速さは、およそどれくらい？",
+    "choices": [
+      "約340 m/s",
+      "約34 m/s",
+      "約3400 m/s",
+      "約30万 km/s"
+    ],
+    "answer": "約340 m/s",
+    "explanation": "空気中の音の速さは秒速約340m。約30万km/sは光の速さです。",
+    "checked": false
+  },
+  {
+    "id": "sci-sound-004",
+    "subject": "sci",
+    "unit": "音の性質",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "いなずまが光ってから4秒後に、かみなりの音が聞こえた。音の速さを340m/sとすると、かみなりまでの距離は何m？（数字だけ）",
+    "answer": [
+      "1360",
+      "1360m"
+    ],
+    "explanation": "光はほとんど一瞬で届くので、音が4秒かかったと考えます。340 × 4 ＝ 1360m。",
+    "checked": false
+  },
+  {
+    "id": "sci-sound-005",
+    "subject": "sci",
+    "unit": "音の性質",
+    "part": 4,
+    "level": 3,
+    "type": "input",
+    "question": "壁に向かって手をたたくと、2秒後にはね返った音が聞こえた。音の速さを340m/sとすると、壁までの距離は何m？（数字だけ）",
+    "answer": [
+      "340",
+      "340m"
+    ],
+    "explanation": "音は壁まで行って帰ってくるので、2秒で 340 × 2 ＝ 680m 進んでいます。壁までは半分の 340m。",
+    "checked": false
+  },
+  {
+    "id": "sci-sound-006",
+    "subject": "sci",
+    "unit": "音の性質",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "音源の振動の振れはば（ゆれの大きさ）を何という？",
+    "choices": [
+      "振幅",
+      "振動数",
+      "音源",
+      "周期"
+    ],
+    "answer": "振幅",
+    "explanation": "振れはばが振幅。1秒間に振動する回数は振動数です。",
+    "checked": false
+  },
+  {
+    "id": "sci-sound-007",
+    "subject": "sci",
+    "unit": "音の性質",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "音の大きさ（大きい音・小さい音）は、何によって決まる？",
+    "choices": [
+      "振幅",
+      "振動数",
+      "音の速さ",
+      "音源の色"
+    ],
+    "answer": "振幅",
+    "explanation": "振幅が大きいほど大きな音になります。",
+    "checked": false
+  },
+  {
+    "id": "sci-sound-008",
+    "subject": "sci",
+    "unit": "音の性質",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "音の高さ（高い音・低い音）は、何によって決まる？",
+    "choices": [
+      "振動数",
+      "振幅",
+      "音の速さ",
+      "音源の重さだけ"
+    ],
+    "answer": "振動数",
+    "explanation": "振動数が多いほど高い音になります。",
+    "checked": false
+  },
+  {
+    "id": "sci-sound-009",
+    "subject": "sci",
+    "unit": "音の性質",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "弦をはじいて、より高い音を出すにはどうすればよい？",
+    "choices": [
+      "弦を短くする",
+      "弦を長くする",
+      "弦をゆるめる",
+      "弦を太くする"
+    ],
+    "answer": "弦を短くする",
+    "explanation": "弦を短く・細く・強くはると、振動数が多くなって高い音が出ます。",
+    "checked": false
+  },
+  {
+    "id": "sci-sound-010",
+    "subject": "sci",
+    "unit": "音の性質",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "振動数の単位はどれ？",
+    "choices": [
+      "Hz（ヘルツ）",
+      "N（ニュートン）",
+      "m/s",
+      "g（グラム）"
+    ],
+    "answer": "Hz（ヘルツ）",
+    "explanation": "1秒間に振動する回数を振動数といい、単位はヘルツ（Hz）です。",
+    "checked": false
+  },
+  {
+    "id": "sci-sound-011",
+    "subject": "sci",
+    "unit": "音の性質",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "音の波形を見くらべた。山の高さ（振幅）は同じで、同じ時間内の波の数が多い音は、どんな音？",
+    "choices": [
+      "高い音",
+      "低い音",
+      "大きい音",
+      "小さい音"
+    ],
+    "answer": "高い音",
+    "explanation": "波の数が多い ＝ 振動数が多い ＝ 高い音。振幅が同じなので大きさは同じです。",
+    "checked": false
+  }
+]

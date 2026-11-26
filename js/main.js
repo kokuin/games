@@ -5,6 +5,7 @@ import * as sound from './sound.js';
 import * as settings from './settings.js';
 import * as sc from './scenario.js';
 import * as quiz from './quiz.js';
+import * as questions from './questions.js';
 import * as dead from './dead.js';
 import * as names from './names.js';
 import * as save from './save.js';
@@ -26,7 +27,7 @@ async function boot() {
     return;
   }
   try {
-    await Promise.all([sc.loadAll(), quiz.loadAll(), dead.loadAll()]);
+    await Promise.all([sc.loadAll(), questions.loadAll(), dead.loadAll()]);
   } catch (e) {
     console.error(e);
     title.loadFailed('データの読み込みに失敗しました：' + e.message);

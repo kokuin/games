@@ -1,0 +1,227 @@
+[
+  {
+    "id": "sci-force-001",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "力のはたらきに当てはまらないものはどれ？",
+    "choices": [
+      "物体の温度を上げる",
+      "物体の形を変える",
+      "物体を支える",
+      "物体の動きを変える"
+    ],
+    "answer": "物体の温度を上げる",
+    "explanation": "力のはたらきは「形を変える」「動きを変える」「支える」の3つです。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-002",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "力の大きさの単位はどれ？",
+    "choices": [
+      "N（ニュートン）",
+      "g（グラム）",
+      "m（メートル）",
+      "Hz（ヘルツ）"
+    ],
+    "answer": "N（ニュートン）",
+    "explanation": "力の大きさはニュートン（N）で表します。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-003",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "質量が約100gの物体にはたらく重力の大きさは、およそどれくらい？",
+    "choices": [
+      "約1N",
+      "約10N",
+      "約100N",
+      "約0.1N"
+    ],
+    "answer": "約1N",
+    "explanation": "質量約100gの物体にはたらく重力の大きさが、約1Nです。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-004",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "力を矢印で表すとき、表す3つの要素に含まれないものはどれ？",
+    "choices": [
+      "力の速さ",
+      "作用点",
+      "力の向き",
+      "力の大きさ"
+    ],
+    "answer": "力の速さ",
+    "explanation": "力の3要素は「作用点（力がはたらく点）」「向き」「大きさ」。矢印の始点・向き・長さで表します。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-005",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "物体どうしがふれ合う面で、物体の動きをさまたげる向きにはたらく力を何という？",
+    "choices": [
+      "摩擦力",
+      "弾性力",
+      "磁力",
+      "電気の力"
+    ],
+    "answer": "摩擦力",
+    "explanation": "床の上で物体をすべらせると、動きと反対向きに摩擦力がはたらきます。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-006",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "地球が物体を、地球の中心に向かって引く力を何という？",
+    "choices": [
+      "重力",
+      "摩擦力",
+      "弾性力",
+      "垂直抗力"
+    ],
+    "answer": "重力",
+    "explanation": "重力は、物体にふれていなくてもはたらく力です。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-007",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "「ばねののびは、ばねを引く力の大きさに比例する」という関係を何という？",
+    "choices": [
+      "フックの法則",
+      "反射の法則",
+      "オームの法則",
+      "作用・反作用の法則"
+    ],
+    "answer": "フックの法則",
+    "explanation": "ばねののびと力の大きさが比例する関係を、フックの法則といいます。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-008",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "1Nの力で2cmのびるばねに、3Nの力を加えると、何cmのびる？（数字だけ）",
+    "answer": [
+      "6",
+      "6cm"
+    ],
+    "explanation": "のびは力の大きさに比例するので、3Nなら 2cm × 3 ＝ 6cm。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-009",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "0.5Nの力で1cmのびるばねが、4cmのびた。加えた力は何N？（数字だけ）",
+    "answer": [
+      "2",
+      "2N"
+    ],
+    "explanation": "1cmのばすのに0.5N。4cmなら 0.5 × 4 ＝ 2N。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-010",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "重さと質量について、正しいものはどれ？",
+    "choices": [
+      "月面では重さは地球上の約1/6になるが、質量は変わらない",
+      "月面では質量が地球上の約1/6になるが、重さは変わらない",
+      "月面でも重さと質量は両方とも変わらない",
+      "月面では重さと質量が両方とも約1/6になる"
+    ],
+    "answer": "月面では重さは地球上の約1/6になるが、質量は変わらない",
+    "explanation": "重さは物体にはたらく重力の大きさ（ばねばかりではかる）、質量は物体そのものの量（上皿てんびんではかる）。月の重力は地球の約1/6です。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-011",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "1つの物体にはたらく2つの力がつり合う条件として、まちがっているものはどれ？",
+    "choices": [
+      "2つの力の向きが同じ",
+      "2つの力の大きさが等しい",
+      "2つの力が一直線上にある",
+      "2つの力の向きが反対"
+    ],
+    "answer": "2つの力の向きが同じ",
+    "explanation": "つり合う条件は「大きさが等しい」「向きが反対」「一直線上にある」の3つです。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-012",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "机の上に置いた本が静止している。本にはたらく重力とつり合っている力はどれ？",
+    "choices": [
+      "机が本を押し上げる力（垂直抗力）",
+      "本が机を押す力",
+      "本と机の間の摩擦力",
+      "地球が机を引く力"
+    ],
+    "answer": "机が本を押し上げる力（垂直抗力）",
+    "explanation": "本にはたらく力は、下向きの重力と、机が本を上向きに押す垂直抗力。この2つがつり合っています。「本が机を押す力」は机にはたらく力です。",
+    "checked": false
+  },
+  {
+    "id": "sci-force-013",
+    "subject": "sci",
+    "unit": "力のはたらき",
+    "part": 4,
+    "level": 1,
+    "type": "input",
+    "question": "質量300gの物体にはたらく重力の大きさは何N？（100gの物体にはたらく重力を1Nとする。数字だけ）",
+    "answer": [
+      "3",
+      "3N"
+    ],
+    "explanation": "100gで1Nなので、300gでは 3N。",
+    "checked": false
+  }
+]

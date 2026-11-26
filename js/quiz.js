@@ -1,32 +1,9 @@
 // 簡易クイズ（@quiz）。序章の「適性診断」と、1問だけ出すクイズ。
 // 問題は data/questions/ から読み込む（プログラムには問題を書かない）。
 import { S, SYSTEMS, SYSTEM_KEYS } from './state.js';
-import { fetchJson } from './scenario.js';
 import * as sound from './sound.js';
+import { bank, filter, isCorrect, answerText, shuffle } from './questions.js';
 import { $, openOverlay, closeOverlay, escapeHtml, sleep, armAfter } from './ui.js';
-
-// 【段階1だけの仮の扱い】問題チェック画面は段階2で作るので、
-// それまでは適性診断に限り、未確認（checked: false）の問題も出す。
-// 段階2で確認画面ができたら false に戻す。
-const ALLOW_UNCHECKED_IN_DIAGNOSIS = true;
-
-export const bank = { all: [], byId: {} };
-
-export async function loadAll() {
-  const idx = await fetchJson('data/questions/index.json');
-  for (const file of idx.files) {
-    try {
-      const list = await fetchJson('data/questions/' + file);
-      for (const q of list) {
-        if (bank.byId[q.id]) console.warn('問題IDが重複しています:', q.id);
-        bank.all.push(q);
-        bank.byId[q.id] = q;
-      }
-    } catch (e) {
-      console.error('問題ファイルが読めません:', file, e);
-    }
-  }
-}
 
 /** 物語の @quiz 名 が実行できるか */
 export function exists(name) {
@@ -47,11 +24,13 @@ export async function run(name) {
 
 // ----- 適性診断：5系統から2問ずつ。一番正解した系統が特異になる -----
 async function diagnosis() {
-  const usable = (q) => q.part === 0 && (q.checked === true || ALLOW_UNCHECKED_IN_DIAGNOSIS);
+  // 確認済みの問題を優先。系統ごとに2問に満たないときだけ、未確認の問題で補う
+  // （序章を遊べなくならないようにするため）。
   const list = [];
   for (const k of SYSTEM_KEYS) {
-    const pool = shuffle(bank.all.filter((q) => q.subject === k && usable(q)));
-    list.push(...pool.slice(0, 2));
+    const checked = shuffle(filter({ subject: k, part: 0 }));
+    const unchecked = shuffle(filter({ subject: k, part: 0, checkedOnly: false }).filter((q) => !q.checked));
+    list.push(...checked.concat(unchecked).slice(0, 2));
   }
   const score = Object.fromEntries(SYSTEM_KEYS.map((k) => [k, 0]));
   const total = Object.fromEntries(SYSTEM_KEYS.map((k) => [k, 0]));
@@ -145,7 +124,7 @@ function ask(q, { label, cls, progress }) {
       answered = true;
       const ok = isCorrect(q, given);
       sound.se(ok ? 'correct' : 'wrong');
-      const shown = Array.isArray(q.answer) && q.type === 'order' ? q.answer.join(' ') : (Array.isArray(q.answer) ? q.answer[0] : q.answer);
+      const shown = answerText(q);
       area.innerHTML =
         `<div class="q-feedback"><div class="q-mark ${ok ? 'ok' : 'ng'}">${ok ? '○' : '×'}</div>` +
         `<p class="q-answer">正解：<b>${escapeHtml(shown)}</b></p>` +
@@ -221,27 +200,3 @@ function renderOrder(area, q, judge) {
   });
 }
 
-// ----- 正解の判定 -----
-
-/** 全角・半角、大文字・小文字、空白の違いは同じとみなす */
-export function normalize(s) {
-  return String(s).normalize('NFKC').toLowerCase().replace(/\s+/g, '').replace(/[。．.]$/, '');
-}
-
-export function isCorrect(q, given) {
-  if (q.type === 'order') {
-    const ans = Array.isArray(q.answer) ? q.answer : String(q.answer).split(/\s+/);
-    return normalize(given.join(' ')) === normalize(ans.join(' '));
-  }
-  const answers = Array.isArray(q.answer) ? q.answer : [q.answer];
-  if (q.type === 'input') return answers.some((a) => normalize(a) === normalize(given));
-  return answers.includes(given);
-}
-
-function shuffle(a) {
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}

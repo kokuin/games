@@ -1,0 +1,173 @@
+[
+  {
+    "id": "math-solid-001",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "平面だけで囲まれた立体を何という？",
+    "choices": [
+      "多面体",
+      "回転体",
+      "球",
+      "円柱"
+    ],
+    "answer": "多面体",
+    "explanation": "角柱や角錐のように、平面だけで囲まれた立体を多面体といいます。円柱や円錐は曲面があるので多面体ではありません。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-002",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 1,
+    "type": "input",
+    "question": "三角柱の面の数はいくつ？",
+    "answer": [
+      "5",
+      "5つ"
+    ],
+    "explanation": "底面が2つ、側面が3つで、合わせて5つ。三角柱は五面体です。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-003",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "四角錐の辺の数はいくつ？",
+    "answer": [
+      "8",
+      "8本"
+    ],
+    "explanation": "底面の四角形の辺が4本、頂点から底面の各頂点へのびる辺が4本で、合わせて8本。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-004",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "五角柱の頂点の数はいくつ？",
+    "answer": [
+      "10",
+      "10個"
+    ],
+    "explanation": "上の底面に5個、下の底面に5個で、合わせて10個。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-005",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "正多面体は全部で何種類ある？",
+    "choices": [
+      "5種類",
+      "4種類",
+      "6種類",
+      "いくらでもある"
+    ],
+    "answer": "5種類",
+    "explanation": "正四面体・正六面体・正八面体・正十二面体・正二十面体の5種類だけです。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-006",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "正二十面体の面の形はどれ？",
+    "choices": [
+      "正三角形",
+      "正方形",
+      "正五角形",
+      "正六角形"
+    ],
+    "answer": "正三角形",
+    "explanation": "正四面体・正八面体・正二十面体の面は正三角形。正六面体は正方形、正十二面体は正五角形です。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-007",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "正十二面体の面の形はどれ？",
+    "choices": [
+      "正五角形",
+      "正三角形",
+      "正方形",
+      "正六角形"
+    ],
+    "answer": "正五角形",
+    "explanation": "正十二面体は、12個の合同な正五角形で囲まれています。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-008",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "底面が1つの円で、側面が曲面になっていて、頂点がある立体はどれ？",
+    "choices": [
+      "円錐",
+      "円柱",
+      "球",
+      "角錐"
+    ],
+    "answer": "円錐",
+    "explanation": "とがった頂点があり、底面が円なのは円錐。円柱は底面が2つあります。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-009",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "正六面体の別の呼び名はどれ？",
+    "choices": [
+      "立方体",
+      "直方体",
+      "正四面体",
+      "四角錐"
+    ],
+    "answer": "立方体",
+    "explanation": "6つの面がすべて合同な正方形の立体、つまりサイコロの形が立方体（正六面体）です。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-010",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "角錐の側面の形はどれ？",
+    "choices": [
+      "三角形",
+      "長方形",
+      "正方形",
+      "台形"
+    ],
+    "answer": "三角形",
+    "explanation": "角錐の側面は、頂点に集まる三角形です。角柱の側面は長方形（または正方形）です。",
+    "checked": false
+  }
+]

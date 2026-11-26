@@ -1,0 +1,321 @@
+[
+  {
+    "id": "eng-u9-001",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 1,
+    "type": "input",
+    "question": "play の過去形を書こう。",
+    "answer": "played",
+    "explanation": "規則動詞は -ed をつけて過去形にします。play → played。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-002",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "study の過去形を書こう。",
+    "answer": "studied",
+    "explanation": "「子音字 ＋ y」で終わる動詞は、y を i にかえて -ed。study → studied。（play は「母音字 ＋ y」なので played）",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-003",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "stop の過去形を書こう。",
+    "answer": "stopped",
+    "explanation": "「短い母音 ＋ 子音字」で終わる動詞は、子音字を重ねて -ed。stop → stopped。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-004",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 1,
+    "type": "input",
+    "question": "live の過去形を書こう。",
+    "answer": "lived",
+    "explanation": "e で終わる動詞は -d だけをつけます。live → lived。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-005",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 1,
+    "type": "input",
+    "question": "go の過去形を書こう。",
+    "answer": "went",
+    "explanation": "go は不規則動詞。過去形は went です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-006",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 1,
+    "type": "input",
+    "question": "eat の過去形を書こう。",
+    "answer": "ate",
+    "explanation": "eat は不規則動詞。過去形は ate です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-007",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 1,
+    "type": "input",
+    "question": "see の過去形を書こう。",
+    "answer": "saw",
+    "explanation": "see は不規則動詞。過去形は saw です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-008",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 1,
+    "type": "input",
+    "question": "make の過去形を書こう。",
+    "answer": "made",
+    "explanation": "make は不規則動詞。過去形は made です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-009",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 1,
+    "type": "input",
+    "question": "have の過去形を書こう。",
+    "answer": "had",
+    "explanation": "have は不規則動詞。過去形は had です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-010",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "buy の過去形を書こう。",
+    "answer": "bought",
+    "explanation": "buy は不規則動詞。過去形は bought です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-011",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "come の過去形を書こう。",
+    "answer": "came",
+    "explanation": "come は不規則動詞。過去形は came です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-012",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "get の過去形を書こう。",
+    "answer": "got",
+    "explanation": "get は不規則動詞。過去形は got です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-013",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "write の過去形を書こう。",
+    "answer": "wrote",
+    "explanation": "write は不規則動詞。過去形は wrote です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-014",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "take の過去形を書こう。",
+    "answer": "took",
+    "explanation": "take は不規則動詞。過去形は took です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-015",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nI (　) to Kyoto last summer.",
+    "choices": [
+      "went",
+      "go",
+      "goes",
+      "going"
+    ],
+    "answer": "went",
+    "explanation": "last summer（去年の夏）は過去のことなので、go の過去形 went を使います。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-016",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "「私は昨日テレビを見なかった。」\nI (　) watch TV yesterday.",
+    "choices": [
+      "didn't",
+      "don't",
+      "wasn't",
+      "doesn't"
+    ],
+    "answer": "didn't",
+    "explanation": "一般動詞の過去の否定文は did not（didn't）＋ 動詞の原形。主語が何でも didn't です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-017",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）you clean your room yesterday?\n― Yes, I did.",
+    "choices": [
+      "Did",
+      "Do",
+      "Were",
+      "Are"
+    ],
+    "answer": "Did",
+    "explanation": "一般動詞の過去の疑問文は Did で始め、動詞は原形にします。答えるときも did を使います。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-018",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "Did Ken play soccer last Sunday?\n― No, he (　).",
+    "choices": [
+      "didn't",
+      "doesn't",
+      "wasn't",
+      "isn't"
+    ],
+    "answer": "didn't",
+    "explanation": "Did 〜? で聞かれたら、did を使って答えます。No, he didn't.",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-019",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nShe didn't (　) breakfast this morning.",
+    "choices": [
+      "eat",
+      "ate",
+      "eats",
+      "eating"
+    ],
+    "answer": "eat",
+    "explanation": "didn't のあとの動詞は、いつも原形。ate（過去形）にしないように注意。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-020",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "What did you do last night?\n― I (　) my homework.",
+    "choices": [
+      "did",
+      "do",
+      "does",
+      "done"
+    ],
+    "answer": "did",
+    "explanation": "「何をしましたか」に過去形で答えます。do（する）の過去形は did。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-021",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 2,
+    "type": "order",
+    "question": "「あなたは昨日どこへ行きましたか。」となるように並べよう。",
+    "choices": [
+      "Where",
+      "did",
+      "you",
+      "go",
+      "yesterday"
+    ],
+    "answer": [
+      "Where",
+      "did",
+      "you",
+      "go",
+      "yesterday"
+    ],
+    "explanation": "疑問詞 Where ＋ did ＋ 主語 ＋ 動詞の原形 の順。go は原形のまま（went にしない）。",
+    "checked": false
+  },
+  {
+    "id": "eng-u9-022",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "-ed の部分の発音が［id］（イド）になるものはどれ？",
+    "choices": [
+      "wanted",
+      "played",
+      "looked",
+      "lived"
+    ],
+    "answer": "wanted",
+    "explanation": "t や d で終わる動詞の -ed は［id］と発音します。wanted（ワンティッド）。played・lived は［d］、looked は［t］。",
+    "checked": false
+  }
+]

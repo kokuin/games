@@ -5,6 +5,21 @@
     "math/review.json",
     "sci/review.json",
     "soc/review.json",
-    "jpn/review.json"
+    "jpn/review.json",
+    "eng/u8.json",
+    "eng/progressive.json",
+    "eng/u9.json",
+    "math/inverse.json",
+    "math/plane.json",
+    "math/construct.json",
+    "math/solid.json",
+    "sci/light.json",
+    "sci/sound.json",
+    "sci/force.json",
+    "soc/japan_features.json",
+    "soc/kyushu.json",
+    "jpn/reading.json",
+    "jpn/sentence_parts.json",
+    "jpn/jukugo.json"
   ]
 }

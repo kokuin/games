@@ -1,0 +1,277 @@
+[
+  {
+    "id": "eng-u8-001",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nI want (　) a new bike.",
+    "choices": [
+      "to buy",
+      "buy",
+      "buying",
+      "bought"
+    ],
+    "answer": "to buy",
+    "explanation": "want to ＋ 動詞の原形 で「〜したい」。I want to buy a new bike. ＝「新しい自転車を買いたい」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-002",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nShe wants (　) a doctor.",
+    "choices": [
+      "to be",
+      "be",
+      "is",
+      "being"
+    ],
+    "answer": "to be",
+    "explanation": "want to be 〜 で「〜になりたい」。to のあとは動詞の原形なので、is ではなく be を使います。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-003",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nKen (　) to get up early every day.",
+    "choices": [
+      "tries",
+      "try",
+      "trying",
+      "to try"
+    ],
+    "answer": "tries",
+    "explanation": "try to 〜 で「〜しようとする」。主語の Ken は三人称単数で、今のことなので try に -es をつけて tries（y を i にかえて -es）。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-004",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nYou look (　).",
+    "choices": [
+      "happy",
+      "happily",
+      "happiness",
+      "to happy"
+    ],
+    "answer": "happy",
+    "explanation": "look ＋ 形容詞 で「〜に見える」。happy（うれしい）は形容詞。You look happy. ＝「あなたはうれしそうに見える」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-005",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "「その犬は眠そうに見える。」\nThe dog (　) sleepy.",
+    "choices": [
+      "looks",
+      "look",
+      "sees",
+      "watches"
+    ],
+    "answer": "looks",
+    "explanation": "「〜に見える」は look ＋ 形容詞。主語 The dog は三人称単数なので looks。see や watch は「見る」で、意味がちがいます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-006",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "「あなたは何を食べたいですか。」\nWhat do you want (　)?",
+    "choices": [
+      "to eat",
+      "eat",
+      "eating",
+      "ate"
+    ],
+    "answer": "to eat",
+    "explanation": "want to ＋ 動詞の原形。疑問詞 What を文の最初に置いて、What do you want to eat? とします。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-007",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 2,
+    "type": "order",
+    "question": "「私は将来、先生になりたい。」となるように並べよう。",
+    "choices": [
+      "I",
+      "want",
+      "to",
+      "be",
+      "a teacher",
+      "in the future"
+    ],
+    "answer": [
+      "I",
+      "want",
+      "to",
+      "be",
+      "a teacher",
+      "in the future"
+    ],
+    "explanation": "want to be 〜「〜になりたい」。「将来」を表す in the future はふつう文の最後に置きます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-008",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 1,
+    "type": "order",
+    "question": "「彼女はとても疲れているように見えます。」となるように並べよう。",
+    "choices": [
+      "She",
+      "looks",
+      "very",
+      "tired"
+    ],
+    "answer": [
+      "She",
+      "looks",
+      "very",
+      "tired"
+    ],
+    "explanation": "look ＋ 形容詞（tired＝疲れた）。very は tired の前に置いて「とても」の意味をそえます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-009",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "「私は日本の文化について学びたい。」\nI want (　)(　) about Japanese culture.\n（　）に入る2語を書こう",
+    "answer": [
+      "to learn",
+      "to study"
+    ],
+    "explanation": "「〜したい」は want to ＋ 動詞の原形。「学ぶ」は learn（study でも可）。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-010",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "Do you want to play tennis?\n― Yes, I (　).",
+    "choices": [
+      "do",
+      "am",
+      "want",
+      "can"
+    ],
+    "answer": "do",
+    "explanation": "Do you 〜? の疑問文には、do を使って Yes, I do. / No, I don't. と答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-011",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nMy brother doesn't want (　) TV now.",
+    "choices": [
+      "to watch",
+      "watch",
+      "watches",
+      "watching"
+    ],
+    "answer": "to watch",
+    "explanation": "否定文でも want to ＋ 動詞の原形 の形は同じ。doesn't want to watch ＝「見たくない」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-012",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "「彼は若く見える。」を表す英文として正しいものはどれ？",
+    "choices": [
+      "He looks young.",
+      "He looks like young.",
+      "He look young.",
+      "He is look young."
+    ],
+    "answer": "He looks young.",
+    "explanation": "look ＋ 形容詞（young）で「〜に見える」。主語 He なので looks。look like のあとには名詞がきます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-013",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "「あの雲は魚のように見える。」\nThat cloud looks (　) a fish.",
+    "choices": [
+      "like",
+      "as",
+      "to",
+      "at"
+    ],
+    "answer": "like",
+    "explanation": "look like ＋ 名詞 で「〜のように見える」。a fish は名詞なので like が必要です。形容詞なら like はいりません。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-014",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "「私たちはごみを減らそうとしています。」\nWe are trying (　) waste.",
+    "choices": [
+      "to reduce",
+      "reduce",
+      "reducing",
+      "reduced"
+    ],
+    "answer": "to reduce",
+    "explanation": "try to 〜「〜しようとする」が、現在進行形 are trying になった形。trying のあとも to ＋ 動詞の原形 です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u8-015",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "want を正しい形にして（　）に入れよう。\nEmi (　) to visit Kyoto.",
+    "answer": "wants",
+    "explanation": "主語 Emi は三人称単数で、今のことなので want に -s をつけて wants。",
+    "checked": false
+  }
+]
