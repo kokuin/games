@@ -2,7 +2,7 @@
 import { S } from './state.js';
 import { fetchJson } from './scenario.js';
 import * as sound from './sound.js';
-import { $, showScreen, openOverlay, escapeHtml } from './ui.js';
+import { $, showScreen, openOverlay, escapeHtml, armAfter } from './ui.js';
 
 let list = [];   // [{ id, chapter, title, cause, hint }]
 let endings = [];
@@ -42,8 +42,9 @@ export function show(id) {
   return new Promise((resolve) => {
     const r = document.querySelector('[data-act="dead-retry"]');
     const t = document.querySelector('[data-act="dead-title"]');
-    r.onclick = () => { done(); resolve('retry'); };
-    t.onclick = () => { done(); resolve('title'); };
+    const ready = armAfter(3000); // ボタンが見えるまでは押せない
+    r.onclick = () => { if (ready()) { done(); resolve('retry'); } };
+    t.onclick = () => { if (ready()) { done(); resolve('title'); } };
     function done() {
       r.onclick = null;
       t.onclick = null;

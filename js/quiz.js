@@ -3,7 +3,7 @@
 import { S, SYSTEMS, SYSTEM_KEYS } from './state.js';
 import { fetchJson } from './scenario.js';
 import * as sound from './sound.js';
-import { $, openOverlay, closeOverlay, escapeHtml, sleep } from './ui.js';
+import { $, openOverlay, closeOverlay, escapeHtml, sleep, armAfter } from './ui.js';
 
 // 【段階1だけの仮の扱い】問題チェック画面は段階2で作るので、
 // それまでは適性診断に限り、未確認（checked: false）の問題も出す。
@@ -101,12 +101,19 @@ function pickButton(msg, options, msgCls = '') {
     const box = $('#q-pick');
     box.innerHTML = `<p class="q-title ${msgCls}" style="white-space:pre-wrap">${escapeHtml(msg)}</p><div class="q-choices"></div>`;
     const wrap = box.querySelector('.q-choices');
+    const ready = armAfter(600);
+    let done = false;
     for (const o of options) {
       const b = document.createElement('button');
       b.className = 'btn primary ' + (o.cls || '');
       b.style.justifyContent = 'center';
       b.textContent = o.label;
-      b.addEventListener('click', () => { sound.se('select'); resolve(o.value); }, { once: true });
+      b.addEventListener('click', () => {
+        if (done || !ready()) return;
+        done = true;
+        sound.se('select');
+        resolve(o.value);
+      });
       wrap.appendChild(b);
     }
   });
@@ -130,7 +137,12 @@ function ask(q, { label, cls, progress }) {
   const area = body.querySelector('#q-area');
 
   return new Promise((resolve) => {
+    // 前の問題の「次へ」を連打しても、答えを押したことにならないようにする
+    const ready = armAfter(600);
+    let answered = false;
     const judge = (given) => {
+      if (answered || !ready()) return;
+      answered = true;
       const ok = isCorrect(q, given);
       sound.se(ok ? 'correct' : 'wrong');
       const shown = Array.isArray(q.answer) && q.type === 'order' ? q.answer.join(' ') : (Array.isArray(q.answer) ? q.answer[0] : q.answer);
@@ -139,7 +151,14 @@ function ask(q, { label, cls, progress }) {
         `<p class="q-answer">正解：<b>${escapeHtml(shown)}</b></p>` +
         (q.explanation ? `<p class="q-expl">${escapeHtml(q.explanation)}</p>` : '') +
         `<button class="btn primary" id="q-next">次へ</button></div>`;
-      area.querySelector('#q-next').addEventListener('click', () => { sound.se('select'); resolve(ok); }, { once: true });
+      const nextReady = armAfter(500);
+      const next = area.querySelector('#q-next');
+      next.addEventListener('click', () => {
+        if (!nextReady()) return;
+        next.disabled = true;
+        sound.se('select');
+        resolve(ok);
+      });
     };
 
     if (q.type === 'input') renderInput(area, judge);
@@ -155,7 +174,7 @@ function renderChoice(area, q, judge) {
     const b = document.createElement('button');
     b.className = 'btn';
     b.textContent = c;
-    b.addEventListener('click', () => judge(c), { once: true });
+    b.addEventListener('click', () => judge(c));
     wrap.appendChild(b);
   }
   area.appendChild(wrap);

@@ -60,6 +60,15 @@ export function toast(msg) {
   toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
 }
 
+/**
+ * 連打で押し間違えないための待ち時間。
+ * 返した関数は、ms ミリ秒たつまで false を返す（その間のタップは無視する）。
+ */
+export function armAfter(ms) {
+  const t = performance.now() + ms;
+  return () => performance.now() >= t;
+}
+
 export function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
 }

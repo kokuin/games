@@ -6,7 +6,7 @@ import * as effects from './effects.js';
 import * as quiz from './quiz.js';
 import * as dead from './dead.js';
 import { charDelay } from './settings.js';
-import { $, showScreen, sleep, anyOverlayOpen, openOverlay, toast, escapeHtml } from './ui.js';
+import { $, showScreen, sleep, anyOverlayOpen, openOverlay, toast, escapeHtml, armAfter } from './ui.js';
 
 let token = 0;        // 進行中の物語の番号（ロードやタイトルに戻ると変わり、古い進行は止まる）
 let waiter = null;    // 文章を読んでいる途中のとき、タップで呼ぶ処理
@@ -291,12 +291,14 @@ function showChoice(c, my) {
   return new Promise((resolve) => {
     el.choices.innerHTML = '';
     el.choices.style.bottom = (el.box.offsetHeight + 40) + 'px';
+    // 文章送りの連打で、出たばかりの選択肢を押してしまわないようにする
+    const ready = armAfter(700);
     opts.forEach((o) => {
       const b = document.createElement('button');
       b.className = 'btn';
       b.textContent = fill(o.label);
       b.addEventListener('click', () => {
-        if (my !== token) return;
+        if (my !== token || !ready()) return;
         sound.se('select');
         el.choices.innerHTML = '';
         backlog.push({ name: '', text: '▶ ' + fill(o.label), choice: true });
@@ -423,7 +425,9 @@ function showEnd(text, my) {
   showScreen('end');
   return new Promise((resolve) => {
     const btn = document.querySelector('[data-act="end-title"]');
+    const ready = armAfter(3000); // ボタンが見えるまでは押せない
     btn.onclick = () => {
+      if (!ready()) return;
       btn.onclick = null;
       sound.se('select');
       resolve();
