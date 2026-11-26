@@ -31,7 +31,42 @@ export function setBg(name, instant = false) {
   }, 450);
 }
 
-export const FX_NAMES = ['flash', 'redflash', 'shake', 'kokuin'];
+export const FX_NAMES = ['flash', 'redflash', 'shake', 'kokuin', 'forget'];
+
+/**
+ * 忘却の演出：以前は正解していた問題を間違えたとき。
+ * 画面にひびが走り、赤く明滅し、「忘却」の文字が乱れて浮かぶ。クイズ画面より手前に出す。
+ */
+export function forget(word = '忘却') {
+  const app = document.getElementById('app');
+  const box = document.createElement('div');
+  box.className = 'fx-forget';
+  // ひび：画面のどこか1点から、ぎざぎざの線が四方へ走る
+  const cx = 30 + Math.random() * 40;
+  const cy = 30 + Math.random() * 30;
+  let paths = '';
+  const n = 9;
+  for (let i = 0; i < n; i++) {
+    let a = (i / n) * Math.PI * 2 + Math.random() * 0.4;
+    let x = cx, y = cy, d = `M${x.toFixed(1)} ${y.toFixed(1)}`;
+    for (let s = 0; s < 9; s++) {
+      a += (Math.random() - 0.5) * 0.7;
+      const len = 4 + Math.random() * 9;
+      x += Math.cos(a) * len;
+      y += Math.sin(a) * len;
+      d += ` L${x.toFixed(1)} ${y.toFixed(1)}`;
+    }
+    paths += `<path d="${d}" style="animation-delay:${(i * 0.025).toFixed(3)}s"/>`;
+  }
+  box.innerHTML =
+    `<div class="forget-vignette"></div>` +
+    `<svg class="forget-cracks" viewBox="0 0 100 100" preserveAspectRatio="none">${paths}</svg>` +
+    `<div class="forget-word" data-t="${word}">${word}</div>`;
+  app.appendChild(box);
+  fx('shake');
+  setTimeout(() => fx('shake'), 300);
+  setTimeout(() => box.remove(), 2700);
+}
 
 export function fx(name) {
   const layer = document.getElementById('fx');
@@ -55,6 +90,9 @@ export function fx(name) {
     case 'kokuin':
       flash('gold');
       atmosphere.awaken();
+      break;
+    case 'forget':
+      forget();
       break;
     default:
       console.warn('知らない演出です:', name);

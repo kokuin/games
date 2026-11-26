@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="css/bg.css">
 <link rel="stylesheet" href="css/screens.css">
 <link rel="stylesheet" href="css/novel.css">
+<link rel="stylesheet" href="css/training.css">
 </head>
 <body>
 <div id="app">
@@ -38,6 +39,7 @@
     <nav class="title-menu">
       <button class="btn primary" data-act="new">はじめから</button>
       <button class="btn" data-act="continue">つづきから</button>
+      <button class="btn" data-act="train">修行</button>
       <button class="btn" data-act="settings">設定</button>
     </nav>
     <p id="data-warn" class="data-warn" hidden></p>
@@ -99,8 +101,14 @@
       <p id="end-text" class="end-text"></p>
     </div>
     <div class="end-btns">
+      <button class="btn primary" data-act="end-save">ここまでを記録する（セーブ）</button>
       <button class="btn" data-act="end-title">タイトルへ</button>
     </div>
+  </section>
+
+  <!-- 修行 -->
+  <section id="screen-training" class="screen">
+    <div id="training-view" class="training-view"></div>
   </section>
 
   <!-- ===== 重ねて出す画面 ===== -->
@@ -109,6 +117,7 @@
     <div class="ov-body menu-list">
       <button class="btn" data-act="m-save">セーブ</button>
       <button class="btn" data-act="m-load">ロード</button>
+      <button class="btn" data-act="m-train">修行</button>
       <button class="btn" data-act="m-deathbook">死亡図鑑</button>
       <button class="btn" data-act="m-settings">設定</button>
       <button class="btn" data-act="m-title">タイトルへ戻る</button>

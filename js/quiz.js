@@ -107,8 +107,12 @@ function setHead(label, cls, progress) {
   $('#quiz-progress').textContent = progress;
 }
 
-/** 問題を出して、正解なら true を返す */
-function ask(q, { label, cls, progress }) {
+/**
+ * 問題を出して、正解なら true を返す。
+ * onAnswer(ok) を渡すと、答えた直後に呼ぶ（修行・バトルで経験値や演出を入れるため）。
+ *   戻り値 { html: 結果欄に足す文, silent: 正解・不正解の音を鳴らさない, wait: 「次へ」を押せるまでのミリ秒 }
+ */
+export function ask(q, { label, cls, progress, onAnswer }) {
   setHead(label, cls, progress);
   const body = $('#quiz-body');
   body.scrollTop = 0;
@@ -123,14 +127,16 @@ function ask(q, { label, cls, progress }) {
       if (answered || !ready()) return;
       answered = true;
       const ok = isCorrect(q, given);
-      sound.se(ok ? 'correct' : 'wrong');
+      const extra = (onAnswer && onAnswer(ok)) || {};
+      if (!extra.silent) sound.se(ok ? 'correct' : 'wrong');
       const shown = answerText(q);
       area.innerHTML =
         `<div class="q-feedback"><div class="q-mark ${ok ? 'ok' : 'ng'}">${ok ? '○' : '×'}</div>` +
         `<p class="q-answer">正解：<b>${escapeHtml(shown)}</b></p>` +
+        (extra.html || '') +
         (q.explanation ? `<p class="q-expl">${escapeHtml(q.explanation)}</p>` : '') +
         `<button class="btn primary" id="q-next">次へ</button></div>`;
-      const nextReady = armAfter(500);
+      const nextReady = armAfter(extra.wait || 500);
       const next = area.querySelector('#q-next');
       next.addEventListener('click', () => {
         if (!nextReady()) return;

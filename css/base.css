@@ -136,6 +136,66 @@ button {
   90% { transform: translate(2px, -1px); }
 }
 
+/* ===== 忘却の演出（以前正解した問題を間違えたとき） ===== */
+.fx-forget { position: absolute; inset: 0; z-index: 35; pointer-events: none; overflow: hidden; }
+.forget-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(120, 0, 20, 0.15), rgba(60, 0, 10, 0.85) 75%);
+  animation: forgetPulse 2.6s ease-out forwards;
+}
+@keyframes forgetPulse {
+  0% { opacity: 0; }
+  8% { opacity: 1; background-color: rgba(255, 20, 50, 0.45); }
+  20% { opacity: 0.8; background-color: transparent; }
+  30% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.forget-cracks { position: absolute; inset: 0; width: 100%; height: 100%; }
+.forget-cracks path {
+  fill: none;
+  stroke: #ffd6dd;
+  stroke-width: 1.6;
+  vector-effect: non-scaling-stroke;
+  filter: drop-shadow(0 0 3px #ff2a4f);
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  animation: crackRun 0.45s ease-out forwards, crackFade 2.6s ease-in forwards;
+}
+@keyframes crackRun { to { stroke-dashoffset: 0; } }
+@keyframes crackFade { 0%, 60% { opacity: 1; } 100% { opacity: 0; } }
+.forget-word {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 38%;
+  text-align: center;
+  font-family: var(--serif);
+  font-size: 72px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-indent: 0.3em;
+  color: #fff0f2;
+  text-shadow: 3px 0 #ff1744, -3px 0 #00e5ff, 0 0 30px rgba(255, 20, 60, 0.9);
+  animation: forgetWord 2.6s ease-out forwards;
+}
+.forget-word::before, .forget-word::after {
+  content: attr(data-t);
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.forget-word::before { color: #ff1744; clip-path: inset(10% 0 55% 0); transform: translateX(-6px); animation: glitchA 0.3s steps(2) infinite; }
+.forget-word::after { color: #00e5ff; clip-path: inset(60% 0 8% 0); transform: translateX(6px); animation: glitchB 0.25s steps(2) infinite; }
+@keyframes forgetWord {
+  0% { opacity: 0; transform: scale(1.6); filter: blur(6px); }
+  12% { opacity: 1; transform: scale(1); filter: blur(0); }
+  70% { opacity: 1; }
+  100% { opacity: 0; transform: scale(0.96); letter-spacing: 0.6em; filter: blur(4px); }
+}
+@keyframes glitchA { 50% { transform: translateX(5px); clip-path: inset(30% 0 40% 0); } }
+@keyframes glitchB { 50% { transform: translateX(-5px); clip-path: inset(45% 0 20% 0); } }
+
 /* ===== 小さなお知らせ ===== */
 .toast {
   position: absolute;

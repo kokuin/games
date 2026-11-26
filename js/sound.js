@@ -271,6 +271,68 @@ const SE = {
     n.connect(lp).connect(g).connect(seBus);
     tone('sine', 70, t, 0.005, 0.8, 0.45);
   },
+  // 刻印Lvアップ：上がっていく鐘の音
+  levelup(t) {
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+      const tt = t + i * 0.09;
+      const o = osc('sine', f, tt);
+      const g = gain();
+      env(g, tt, 0.005, 0.16, 0.9);
+      o.connect(g);
+      g.connect(seBus);
+      g.connect(delayIn);
+      o.start(tt); o.stop(tt + 1);
+    });
+    const n = noise(t, 0.6);
+    const hp = filter('highpass', 4000);
+    const gn = gain();
+    env(gn, t, 0.3, 0.05, 0.3);
+    n.connect(hp).connect(gn).connect(seBus);
+  },
+  // 忘却：覚えていたはずの知識を喰われる。ひび割れ＋落ちていく低音＋ささやき
+  forget(t) {
+    // ひび割れ（細かいパキパキ音）
+    for (let i = 0; i < 7; i++) {
+      const tt = t + i * 0.035 + Math.random() * 0.02;
+      const n = noise(tt, 0.05);
+      const bp = filter('bandpass', 3000 + Math.random() * 4000, 3);
+      const g = gain();
+      env(g, tt, 0.001, 0.5, 0.04);
+      n.connect(bp).connect(g).connect(seBus);
+    }
+    // 大きな割れる音
+    const crack = noise(t + 0.28, 0.4);
+    const hp = filter('highpass', 1800);
+    const gc = gain();
+    env(gc, t + 0.28, 0.002, 0.7, 0.35);
+    crack.connect(hp).connect(gc);
+    gc.connect(seBus);
+    gc.connect(delayIn);
+    // 落ちていく不協和音
+    [146.8, 155.6, 220].forEach((f) => {
+      const tt = t + 0.28;
+      const o = osc('sawtooth', f, tt);
+      o.frequency.exponentialRampToValueAtTime(f / 4, tt + 2.2);
+      const lp = filter('lowpass', 1200);
+      lp.frequency.exponentialRampToValueAtTime(200, tt + 2.2);
+      const g = gain();
+      env(g, tt, 0.05, 0.12, 2.2);
+      o.connect(lp).connect(g).connect(seBus);
+      o.start(tt); o.stop(tt + 2.4);
+    });
+    // 低い衝撃
+    tone('sine', 55, t + 0.28, 0.005, 0.8, 1.2);
+    // ささやき
+    const w = noise(t + 0.6, 1.8);
+    const wh = filter('bandpass', 2500, 1.5);
+    const gw = gain();
+    env(gw, t + 0.6, 0.5, 0.09, 1.2);
+    const trem = osc('sine', 7, t);
+    const tg = gain(0.07);
+    trem.connect(tg).connect(gw.gain);
+    trem.start(t + 0.6); trem.stop(t + 2.6);
+    w.connect(wh).connect(gw).connect(seBus);
+  },
   // 結界（セーブ地点）
   barrier(t) {
     [392, 587.3, 784].forEach((f, i) => {

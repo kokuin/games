@@ -11,7 +11,10 @@ import * as names from './names.js';
 import * as save from './save.js';
 import * as novel from './novel.js';
 import * as title from './title.js';
-import { $, closeOverlay, openOverlay, confirm } from './ui.js';
+import * as growth from './growth.js';
+import * as training from './training.js';
+import { S } from './state.js';
+import { $, closeOverlay, openOverlay, confirm, toast } from './ui.js';
 
 async function boot() {
   atmosphere.init();
@@ -19,7 +22,11 @@ async function boot() {
   names.init();
   title.init();
   novel.init({ onTitle: () => title.show() });
-  save.init({ onLoad: () => novel.resume() });
+  save.init({
+    onLoad: () => novel.resume(),
+    // タイトルの「修行」：選んだ記録で修行し、1回ごとに自動で保存する
+    onTrainSlot: () => training.open({ onExit: () => title.show(), autosave: () => save.writeSlot(S.slot) }),
+  });
   bindOverlays();
 
   if (location.protocol === 'file:') {
@@ -27,7 +34,7 @@ async function boot() {
     return;
   }
   try {
-    await Promise.all([sc.loadAll(), questions.loadAll(), dead.loadAll()]);
+    await Promise.all([sc.loadAll(), questions.loadAll(), dead.loadAll(), growth.loadBalance()]);
   } catch (e) {
     console.error(e);
     title.loadFailed('データの読み込みに失敗しました：' + e.message);
@@ -74,6 +81,19 @@ function bindOverlays() {
   on('m-save', () => save.openSlots('save'));
   on('m-load', () => save.openSlots('load'));
   on('m-deathbook', () => dead.openBook());
+  // 物語の途中からの修行：終わったら物語の続きへ戻る（自動では保存しない）
+  on('m-train', () => {
+    closeOverlay('menu');
+    novel.stop();
+    training.open({
+      onExit: () => {
+        toast('修行の成果は、セーブすると記録されます');
+        novel.resume();
+      },
+    });
+  });
+  // 章の終わり：ここまでをセーブ
+  on('end-save', () => save.openSlots('save'));
   on('m-settings', () => settings.open());
   on('m-title', async () => {
     if (!(await confirm('タイトルに戻りますか？\nセーブしていない進み具合は消えます。'))) return;

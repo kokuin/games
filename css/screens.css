@@ -144,7 +144,7 @@
   flex-direction: column;
   gap: 12px;
   margin-top: auto;
-  animation: fadeIn 0.8s 3s both;
+  animation: fadeInVis 0.8s 3s both;
 }
 
 /* ----- 章の終わり ----- */
@@ -158,7 +158,7 @@
   white-space: pre-wrap;
   animation: fadeIn 3s ease both;
 }
-.end-btns { animation: fadeIn 1s 3s both; }
+.end-btns { display: flex; flex-direction: column; gap: 12px; animation: fadeInVis 1s 3s both; }
 
 /* ===== 重ねて出す画面（オーバーレイ） ===== */
 .overlay {
@@ -318,3 +318,6 @@ input[type="range"] { width: 100%; height: 44px; accent-color: var(--accent); }
 .c-sci { color: var(--c-sci); }
 .c-soc { color: var(--c-soc); }
 .c-jpn { color: var(--c-jpn); }
+
+/* 見えていない間は押せないように、visibility も一緒に切り替える */
+@keyframes fadeInVis { from { opacity: 0; visibility: hidden; } to { opacity: 1; visibility: visible; } }

@@ -10,9 +10,11 @@ const EXPORT_PREFIX = 'KOKUIN1:';
 
 let mode = 'load';
 let onLoaded = () => {};
+let onTrain = () => {};
 
-export function init({ onLoad }) {
+export function init({ onLoad, onTrainSlot }) {
   onLoaded = onLoad;
+  onTrain = onTrainSlot;
   document.querySelector('#ov-slots [data-act="export"]').addEventListener('click', openExport);
   document.querySelector('#ov-slots [data-act="import"]').addEventListener('click', openImport);
 }
@@ -26,14 +28,20 @@ export function hasAnySave() {
   return SLOTS.some((n) => readSlot(n));
 }
 
-/** セーブ／ロードの枠を開く。mode は 'save' か 'load' */
+/** セーブ／ロードの枠を開く。mode は 'save'・'load'・'train'（修行する記録を選ぶ） */
 export function openSlots(m) {
   mode = m;
-  $('#slots-head').textContent = m === 'save' ? 'セーブ' : 'ロード';
+  $('#slots-head').textContent = { save: 'セーブ', load: 'ロード', train: '修行する記録を選ぶ' }[m];
   // 書き出し・読み込みはタイトルの「つづきから」で出す
-  $('#slots-transfer').hidden = m === 'save';
+  $('#slots-transfer').hidden = m !== 'load';
   render();
   openOverlay('slots');
+}
+
+/** いまのゲームを記録 n に保存する（修行の自動保存などで使う） */
+export function writeSlot(n) {
+  if (!n) return false;
+  return storage.save('slot' + n, { version: SAVE_VERSION, savedAt: Date.now(), state: deepCopy(S.game) });
 }
 
 function fmtDate(ts) {
@@ -58,7 +66,7 @@ function render() {
     } else {
       b.innerHTML = `<span class="slot-no">記録 ${n}</span><div class="slot-info">― 空き ―</div>`;
     }
-    b.addEventListener('click', () => (mode === 'save' ? doSave(n, d) : doLoad(n, d)));
+    b.addEventListener('click', () => (mode === 'save' ? doSave(n, d) : mode === 'train' ? doTrain(n, d) : doLoad(n, d)));
     box.appendChild(b);
   }
 }
@@ -66,8 +74,9 @@ function render() {
 async function doSave(n, existing) {
   sound.se('select');
   if (existing && !(await confirm(`記録 ${n} に上書きしますか？`))) return;
-  const ok = storage.save('slot' + n, { version: SAVE_VERSION, savedAt: Date.now(), state: deepCopy(S.game) });
+  const ok = writeSlot(n);
   if (ok) {
+    S.slot = n;
     sound.se('barrier');
     toast(`記録 ${n} にセーブしました`);
     render();
@@ -82,9 +91,22 @@ async function doLoad(n, d) {
   const inGame = $('#screen-novel').classList.contains('active');
   if (inGame && !(await confirm(`記録 ${n} をロードしますか？\n今の進み具合は消えます。`))) return;
   S.game = upgrade(deepCopy(d.state));
+  S.slot = n;
   closeOverlay('slots');
   closeOverlay('menu');
   onLoaded();
+}
+
+async function doTrain(n, d) {
+  sound.se('select');
+  if (!d) {
+    toast('空きの枠です');
+    return;
+  }
+  S.game = upgrade(deepCopy(d.state));
+  S.slot = n;
+  closeOverlay('slots');
+  onTrain(n);
 }
 
 /** 古いセーブデータに足りない項目を補う（今後の段階でデータが増えたとき用） */
@@ -93,6 +115,7 @@ function upgrade(st) {
   st.deathBook ||= {};
   st.deathCountAt ||= {};
   st.curses ||= [];
+  st.history ||= {};
   st.endingsSeen ||= [];
   st.view ||= { bg: 'black', bgm: 'stop' };
   st.version = SAVE_VERSION;

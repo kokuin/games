@@ -1,0 +1,92 @@
+/* ===== 修行モード ===== */
+.training-view { display: flex; flex-direction: column; gap: 12px; flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.training-view .screen-head { margin-top: 2vh; }
+.tr-sub { text-align: center; color: var(--muted); font-size: 15px; }
+.tr-list { display: flex; flex-direction: column; gap: 8px; }
+.tr-hint { font-size: 13px; color: var(--dim); text-align: center; }
+
+/* 系統ごとのLv */
+.tr-sys {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "name lv" "bar bar" "note note";
+  gap: 2px 8px;
+  width: 100%;
+  min-height: 64px;
+  padding: 8px 12px;
+  border: 1px solid rgba(205, 185, 235, 0.16);
+  border-left: 3px solid currentColor;
+  border-radius: 4px;
+  background: rgba(14, 9, 20, 0.85);
+  text-align: left;
+}
+.tr-sys:active { background: rgba(60, 10, 25, 0.6); }
+.tr-sys:disabled { opacity: 0.45; }
+.tr-sys-name { grid-area: name; font-family: var(--serif); font-size: 17px; letter-spacing: 0.08em; }
+.tr-sys-name small { margin-left: 8px; font-size: 13px; color: var(--muted); font-family: var(--sans); }
+.tr-sys-lv { grid-area: lv; color: var(--ink); font-size: 14px; }
+.tr-sys-lv b { font-size: 20px; color: currentColor; }
+.tr-sys .tr-sys-lv b { color: inherit; }
+.tr-bar { grid-area: bar; height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.07); overflow: hidden; }
+.tr-bar i { display: block; height: 100%; background: currentColor; box-shadow: 0 0 8px currentColor; }
+.tr-sys-note { grid-area: note; font-size: 12px; color: var(--dim); text-align: right; }
+
+.tr-curse { border-color: rgba(255, 80, 110, 0.6); color: #ffb3c0; }
+
+/* 単元を選ぶ */
+.tr-unit {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 52px;
+  padding: 8px 12px;
+  border: 1px solid rgba(205, 185, 235, 0.16);
+  border-radius: 4px;
+  background: rgba(14, 9, 20, 0.85);
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.tr-unit small { flex: none; color: var(--muted); font-size: 12px; }
+.tr-unit.on { border-color: var(--accent); background: rgba(110, 14, 35, 0.6); }
+.tr-unit:disabled { opacity: 0.4; }
+.tr-count { margin-bottom: 4px; }
+.training-view .row-btns { margin-top: 8px; }
+
+/* 結果 */
+.tr-result { padding: 16px; border: 1px solid rgba(205, 185, 235, 0.16); border-radius: 6px; background: rgba(14, 9, 20, 0.85); text-align: center; line-height: 1.9; }
+.tr-score { font-family: var(--serif); font-size: 44px; line-height: 1.3; }
+.tr-score small { font-size: 16px; color: var(--muted); }
+.tr-up { color: var(--gold); }
+.tr-good { color: #6fe0b0; }
+.tr-bad { color: #ff8396; }
+.tr-dim { color: var(--dim); font-size: 14px; }
+.tr-btns { display: flex; flex-direction: column; gap: 10px; margin-top: auto; }
+
+/* 問題の結果欄に足すもの */
+.q-gain { margin-top: 6px; font-size: 17px; font-weight: bold; }
+.q-levelup {
+  margin-top: 4px;
+  font-family: var(--serif);
+  font-size: 19px;
+  letter-spacing: 0.08em;
+  text-shadow: 0 0 12px currentColor;
+  animation: levelIn 0.8s ease both;
+}
+@keyframes levelIn { from { opacity: 0; transform: scale(1.3); } to { opacity: 1; transform: none; } }
+.q-lift { margin-top: 4px; color: #6fe0b0; }
+.q-curse { margin-top: 6px; color: #ff8396; }
+.q-curse small { display: block; font-size: 12px; color: var(--dim); }
+.q-forgot {
+  margin-top: 8px;
+  padding: 8px;
+  border: 1px solid rgba(255, 40, 80, 0.6);
+  background: rgba(80, 0, 15, 0.6);
+  color: #ffd0d8;
+  font-family: var(--serif);
+  line-height: 1.7;
+  animation: forgotIn 0.6s 0.9s ease both;
+}
+@keyframes forgotIn { from { opacity: 0; letter-spacing: 0.3em; } to { opacity: 1; } }

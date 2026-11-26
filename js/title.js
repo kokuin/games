@@ -6,7 +6,7 @@ import * as names from './names.js';
 import * as novel from './novel.js';
 import * as save from './save.js';
 import * as settings from './settings.js';
-import { $, showScreen } from './ui.js';
+import { $, showScreen, dialog } from './ui.js';
 
 export function init() {
   // タップしてスタート：ここで音を有効にする
@@ -20,6 +20,7 @@ export function init() {
   document.querySelector('[data-act="new"]').addEventListener('click', () => {
     sound.se('select');
     S.game = newGame();
+    S.slot = null;
     names.open({
       onDone: () => novel.startNew(),
       onBack: () => show(),
@@ -28,6 +29,14 @@ export function init() {
   document.querySelector('[data-act="continue"]').addEventListener('click', () => {
     sound.se('select');
     save.openSlots('load');
+  });
+  document.querySelector('[data-act="train"]').addEventListener('click', () => {
+    sound.se('select');
+    if (!save.hasAnySave()) {
+      dialog('修行には記録（セーブ）が必要です。\n\n「はじめから」で序章を遊び、\n最後の画面の「ここまでを記録する」で\nセーブしてから来てください。');
+      return;
+    }
+    save.openSlots('train');
   });
   document.querySelector('[data-act="settings"]').addEventListener('click', () => {
     sound.se('select');

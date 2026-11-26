@@ -29,7 +29,8 @@ export function newGame() {
     flags: {},
     tokui: null,            // 特異系統（eng など）
     stats,                  // 5系統の刻印Lvと経験値（段階2で増える）
-    curses: [],             // 忘却の呪い＝間違えた問題のID（段階2）
+    curses: [],             // 忘却の呪い＝間違えた問題のID（修行で正解すると消える）
+    history: {},            // 問題ごとの解答記録 { 問題ID: { ok: 正解数, ng: 不正解数, last } }
     deathBook: {},          // 死亡図鑑 { 死亡ID: 回数 }
     deathCountAt: {},       // 結界ごとの死亡回数（救済ヒント用・段階2）
     endingsSeen: [],        // エンディング図鑑（段階4以降）
@@ -44,7 +45,8 @@ export function canRename(g) {
 }
 
 // いま遊んでいるゲーム
-export const S = { game: null };
+// slot：いまのゲームを読みこんだ／保存したセーブ枠の番号（修行の自動保存に使う）
+export const S = { game: null, slot: null };
 
 // ----- 端末ごとの設定と既読（セーブ枠とは別に保存） -----
 const DEFAULT_SETTINGS = { textSpeed: 'normal', bgm: 60, se: 80, mute: false };
