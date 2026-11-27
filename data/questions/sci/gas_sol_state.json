@@ -15,7 +15,7 @@
     ],
     "answer": "酸素",
     "explanation": "二酸化マンガンは、オキシドールから酸素が出るのを助けます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "二酸化炭素",
     "explanation": "石灰石や貝がらにうすい塩酸を加えると、二酸化炭素が発生します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "水素",
     "explanation": "亜鉛や鉄などの金属にうすい塩酸を加えると水素が発生します。水素は火をつけると音を立てて燃えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "二酸化炭素",
     "explanation": "二酸化炭素を確かめるときは、石灰水が白くにごるかを調べます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "酸素",
     "explanation": "酸素には、ものを燃やすはたらき（助燃性）があります。酸素自体は燃えません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "上方置換法",
     "explanation": "アンモニアのように水にとけやすく空気より軽い気体は、上方置換法で集めます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "水に非常にとけやすく、鼻をさすにおいがある",
     "explanation": "アンモニアは水に非常にとけやすく、刺激臭があります。水溶液はアルカリ性です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "水にとけにくい気体",
     "explanation": "水上置換法は、酸素や水素のように水にとけにくい気体に使います。空気がまざりにくいのが長所です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-001",
@@ -159,7 +159,7 @@
     ],
     "answer": "溶質",
     "explanation": "とけている物質が溶質、とかしている液体が溶媒、それらが混ざった液全体が溶液です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-002",
@@ -177,7 +177,7 @@
     ],
     "answer": "溶媒",
     "explanation": "溶媒が水の溶液を、水溶液といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-003",
@@ -193,7 +193,7 @@
       "10％"
     ],
     "explanation": "質量パーセント濃度 ＝ 溶質の質量 ÷ 溶液の質量 ×100。10÷(90＋10)×100＝10％。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-004",
@@ -209,7 +209,7 @@
       "20％"
     ],
     "explanation": "溶液の質量は 80＋20＝100g。20÷100×100＝20％。水の質量（80g）でわらないよう注意。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-005",
@@ -227,7 +227,7 @@
     ],
     "answer": "溶解度",
     "explanation": "溶解度は物質の種類や水の温度によってちがいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-006",
@@ -245,7 +245,7 @@
     ],
     "answer": "再結晶",
     "explanation": "再結晶を利用すると、純粋な物質を取り出すことができます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-007",
@@ -263,7 +263,7 @@
     ],
     "answer": "透明で、濃さはどこも同じ",
     "explanation": "水溶液は透明（色がついていることはある）で、時間がたっても濃さはどこも同じです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-008",
@@ -278,7 +278,7 @@
       "20g"
     ],
     "explanation": "溶質の質量 ＝ 溶液の質量 × 濃度。200×0.1＝20g。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-001",
@@ -296,7 +296,7 @@
     ],
     "answer": "質量",
     "explanation": "状態変化では、粒子の数は変わらないので質量は変わりません。体積は変わります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-002",
@@ -314,7 +314,7 @@
     ],
     "answer": "大きくなる",
     "explanation": "多くの物質は固体になると体積が小さくなりますが、水は例外で、氷になると体積が大きくなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-003",
@@ -332,7 +332,7 @@
     ],
     "answer": "小さくなる",
     "explanation": "ろうなど多くの物質は、液体から固体になると体積が小さくなり、まん中がへこみます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-004",
@@ -350,7 +350,7 @@
     ],
     "answer": "融点",
     "explanation": "氷の融点は0℃です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-005",
@@ -368,7 +368,7 @@
     ],
     "answer": "沸点",
     "explanation": "水の沸点は100℃です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-006",
@@ -386,7 +386,7 @@
     ],
     "answer": "蒸留",
     "explanation": "沸点のちがいを利用して、混合物から物質を分けることができます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-007",
@@ -404,7 +404,7 @@
     ],
     "answer": "エタノール",
     "explanation": "エタノールの沸点（約78℃）は水（100℃）より低いので、先に多く気体になって出てきます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-008",
@@ -422,6 +422,6 @@
     ],
     "answer": "物質によって決まっていて、量によって変わらない",
     "explanation": "融点・沸点は物質ごとに決まっているので、物質を見分ける手がかりになります。",
-    "checked": false
+    "checked": true
   }
 ]

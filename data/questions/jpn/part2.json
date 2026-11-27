@@ -15,7 +15,7 @@
     ],
     "answer": "だから",
     "explanation": "前の内容（眠っている間に整理する）が理由になって、あとの内容（徹夜はよくない）が続くので「だから」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "試験の前日は、しっかり眠ったほうがよい",
     "explanation": "徹夜は「あまりよい方法ではない」と述べ、その理由に睡眠中の整理をあげています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "しかし",
     "explanation": "前は「便利」、あとは「使いすぎると悪いこともある」と反対の内容なので、逆接の「しかし」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "筆者の考えを、読み手に問いかけるように示している",
     "explanation": "「〜ではないだろうか」は、筆者の考えをやわらかく示し、読み手にも考えさせる言い方です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "調べものも、連絡も、すぐにできる。",
     "explanation": "だれが見ても確かめられることが「事実」、筆者の考えが「意見」。文末が「〜ではないだろうか」の文は意見です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "前の内容の具体例をあげる",
     "explanation": "「さまざまな工夫」の具体例として、トゲの話をあげています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "前の内容に、同じような内容を付け加える",
     "explanation": "「また」は、前の例に、もう一つの例を並べて付け加える接続語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "そのかわりに、さまざまな工夫で身を守っている。",
     "explanation": "あとの2文は、この文の具体例です。具体例ではなく、それらをまとめている文が中心になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "本当に身につけるには、自分で何度も練習することが必要だ",
     "explanation": "「つまり」は前の内容をまとめて言いかえる言葉。筆者の考えのまとめが続きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-010",
@@ -177,7 +177,7 @@
     ],
     "answer": "説明を聞いてわかったつもりでも、自分で解こうとすると手が止まることがあるから",
     "explanation": "2文目が、1文目の主張（わかる≠できる）の理由になっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-001",
@@ -202,7 +202,7 @@
       "単語"
     ],
     "explanation": "文章は段落からなり、段落は文から、文は文節から、文節は単語からできています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-002",
@@ -217,7 +217,7 @@
       "3つ"
     ],
     "explanation": "今日は／天気が／よい。の3文節。「ね」を入れて「今日はね／天気がね／よいね」と区切れます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-003",
@@ -232,7 +232,7 @@
       "4つ"
     ],
     "explanation": "僕は／毎朝／牛乳を／飲む。の4文節です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-004",
@@ -250,7 +250,7 @@
     ],
     "answer": "「ね」「さ」「よ」を入れて、自然に区切れるところで分ける",
     "explanation": "文節は、意味がわかる範囲でできるだけ短く区切ったまとまりです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-005",
@@ -265,7 +265,7 @@
       "4つ"
     ],
     "explanation": "花／が／咲い／た の4単語。「が」や「た」のような短い言葉も1つの単語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-006",
@@ -280,7 +280,7 @@
       "3つ"
     ],
     "explanation": "本／を／読む の3単語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-007",
@@ -298,7 +298,7 @@
     ],
     "answer": "内容のまとまりごとに分けた部分で、書き始めを一字下げる",
     "explanation": "句点で区切られるのは「文」、短く区切ったまとまりは「文節」、最小の単位は「単語」です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-008",
@@ -316,7 +316,7 @@
     ],
     "answer": "句点",
     "explanation": "文の終わりの「。」が句点、文の途中の区切りの「、」が読点です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-009",
@@ -331,7 +331,7 @@
       "5つ"
     ],
     "explanation": "美しい／花が／静かに／咲いて／いる。の5文節。「咲いて／いる」は2つの文節に分かれます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-010",
@@ -349,7 +349,7 @@
     ],
     "answer": "私は／駅まで／歩いた。",
     "explanation": "「私はね／駅までね／歩いたよ」と区切れます。いちばん下の選択肢は単語の区切りです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-001",
@@ -364,7 +364,7 @@
       "3画"
     ],
     "explanation": "「口」は3画。2画目は横画と縦画をつなげて一筆で書きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-002",
@@ -379,7 +379,7 @@
       "3画"
     ],
     "explanation": "「女」は3画です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-003",
@@ -394,7 +394,7 @@
       "5画"
     ],
     "explanation": "「必」は5画。筆順をまちがえやすい字なので注意しましょう。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-004",
@@ -409,7 +409,7 @@
       "9画"
     ],
     "explanation": "「飛」は9画です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-005",
@@ -424,7 +424,7 @@
       "10画"
     ],
     "explanation": "「馬」は10画。下の4つの点も1画ずつ数えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-006",
@@ -439,7 +439,7 @@
       "3画"
     ],
     "explanation": "「弓」は3画です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-007",
@@ -457,7 +457,7 @@
     ],
     "answer": "明朝体",
     "explanation": "明朝体は読みやすく、本文によく使われます。ゴシック体は線の太さがほぼ同じで、見出しなどに使われます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-008",
@@ -475,7 +475,7 @@
     ],
     "answer": "ノ（左はらい）",
     "explanation": "「右」はノ（左はらい）から、「左」は一（横画）から書きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-001",
@@ -493,7 +493,7 @@
     ],
     "answer": "芥川龍之介",
     "explanation": "『蜘蛛の糸』は、芥川龍之介が子ども向けに書いた短い小説です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-002",
@@ -511,7 +511,7 @@
     ],
     "answer": "蜘蛛の糸",
     "explanation": "お釈迦様は極楽の蓮池から、銀色の蜘蛛の糸を地獄へ垂らしました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-003",
@@ -529,7 +529,7 @@
     ],
     "answer": "小さな蜘蛛を踏み殺さずに助けた",
     "explanation": "この一度だけのよい行いを思い出したお釈迦様が、カンダタを救おうとして蜘蛛の糸を垂らしました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-004",
@@ -547,6 +547,6 @@
     ],
     "answer": "カンダタが、あとから登ってくる罪人たちに「下りろ」とわめいたこと",
     "explanation": "自分だけ助かろうとした無慈悲な心が、糸の切れるきっかけになりました。",
-    "checked": false
+    "checked": true
   }
 ]

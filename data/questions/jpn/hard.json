@@ -11,7 +11,7 @@
       "おとこ"
     ],
     "explanation": "「を」は「お」と読みます。をとこ → おとこ（男）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-x1-002",
@@ -25,7 +25,7 @@
       "こうべ"
     ],
     "explanation": "「かう」は「こう」と読みます。かうべ → こうべ（頭）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-x1-003",
@@ -39,7 +39,7 @@
       "ゆうぐれ"
     ],
     "explanation": "語の頭以外の「ふ」は「う」と読みます。ゆふぐれ → ゆうぐれ（夕暮れ）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-x1-004",
@@ -57,7 +57,7 @@
     ],
     "answer": "根元が光る",
     "explanation": "「もと」は根元のこと。根元が光っている竹が一本あった、という意味です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-x1-005",
@@ -75,7 +75,7 @@
     ],
     "answer": "光る竹の中",
     "explanation": "翁が根元の光る竹を見ると、中に三寸（約9cm）ほどの小さな人がいました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-x1-006",
@@ -93,7 +93,7 @@
     ],
     "answer": "つくり（右側）",
     "explanation": "りっとう（刂）は右側にある「つくり」です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-x4-001",
@@ -111,7 +111,7 @@
     ],
     "answer": "主語と述語の関係",
     "explanation": "「県が営む」と、「〜が…する」の関係になっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-x4-002",
@@ -129,7 +129,7 @@
     ],
     "answer": "下の漢字が上の漢字の目的・対象を表す",
     "explanation": "「席に着く」と、下から上に読めます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-x4-003",
@@ -147,7 +147,7 @@
     ],
     "answer": "似た意味の漢字の組み合わせ",
     "explanation": "「必ず」も「要る」も、なくてはならないという似た意味です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-x4-004",
@@ -165,7 +165,7 @@
     ],
     "answer": "独立語",
     "explanation": "呼びかけの言葉は、ほかの文節と直接関係しない独立語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-x4-005",
@@ -183,7 +183,7 @@
     ],
     "answer": "並立の関係",
     "explanation": "「弟と」「妹が」は対等に並んでいて、2つ合わせて主部（だれが）になっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-x4-006",
@@ -201,6 +201,6 @@
     ],
     "answer": "補助の関係",
     "explanation": "「みる」は「ためしに〜する」という意味をそえていて、本来の「見る」の意味ではありません。",
-    "checked": false
+    "checked": true
   }
 ]

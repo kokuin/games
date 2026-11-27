@@ -22,7 +22,7 @@
       "play"
     ],
     "explanation": "What ＋ 名詞（sport）で「何の〜」。そのあとに疑問文の形 do you play を続けます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-x1-002",
@@ -40,7 +40,7 @@
     ],
     "answer": "It",
     "explanation": "すでに話題に出ている「その自転車」は It で受けます。It is Ken's.（それはケンのものです）",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-x1-003",
@@ -58,7 +58,7 @@
     ],
     "answer": "I can plays tennis.",
     "explanation": "can のあとの動詞は、いつも原形。plays ではなく play です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-x1-004",
@@ -76,7 +76,7 @@
     ],
     "answer": "Who is that boy? ― He is Ken.",
     "explanation": "人をたずねるのは Who。少年は He で受けて答えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-x1-005",
@@ -94,7 +94,7 @@
     ],
     "answer": "K-E-N.",
     "explanation": "spell は「つづりを言う」。名前のつづりを1文字ずつ答えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-x1-006",
@@ -117,7 +117,7 @@
       "the piano"
     ],
     "explanation": "can't（can not）＋ 動詞の原形。楽器の前には the をつけます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-x4-001",
@@ -135,7 +135,7 @@
     ],
     "answer": "made",
     "explanation": "Yesterday（昨日）なので過去形。make の過去形は made（不規則動詞）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-x4-002",
@@ -153,7 +153,7 @@
     ],
     "answer": "ate",
     "explanation": "過去の質問なので過去形で答えます。eat の過去形は ate。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-x4-003",
@@ -176,7 +176,7 @@
       "happy"
     ],
     "explanation": "look ＋ 形容詞 の過去形 looked。「〜に見えた」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-x4-004",
@@ -194,7 +194,7 @@
     ],
     "answer": "carry",
     "explanation": "tried と過去形でも、to のあとは動詞の原形です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-x4-005",
@@ -208,7 +208,7 @@
       "read"
     ],
     "explanation": "read の過去形は、つづりは同じ read。発音だけが「レッド」に変わります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-x4-006",
@@ -226,6 +226,6 @@
     ],
     "answer": "can't",
     "explanation": "ピアノのレッスンがあるので「（サッカーは）できない」。Sorry, I can't. と答えるのが自然です。",
-    "checked": false
+    "checked": true
   }
 ]

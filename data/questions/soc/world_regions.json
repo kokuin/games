@@ -15,7 +15,7 @@
     ],
     "answer": "熱帯・乾燥帯・温帯・冷帯（亜寒帯）・寒帯",
     "explanation": "世界の気候は、熱帯・乾燥帯・温帯・冷帯（亜寒帯）・寒帯の5つの気候帯に分けられます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "熱帯",
     "explanation": "赤道付近に多い熱帯では、熱帯雨林が広がる地域もあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "乾燥帯",
     "explanation": "乾燥帯には、サハラ砂漠のような砂漠や、ステップと呼ばれる草原が広がります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "温帯",
     "explanation": "日本の大部分は四季のはっきりした温帯です（北海道は冷帯〈亜寒帯〉）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "冷帯（亜寒帯）",
     "explanation": "シベリアなどの冷帯（亜寒帯）には、タイガが広がっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "建物から出る熱で永久凍土がとけ、建物がかたむくのを防ぐため",
     "explanation": "シベリアの地面の下には、一年中こおった永久凍土があります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "高山気候",
     "explanation": "標高が高くなるほど気温は下がります。アンデスの高地ではリャマやアルパカの放牧などが行われています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "風通しをよくし、地面からの湿気を防ぐため",
     "explanation": "暑く湿った熱帯では、床を高くして風通しをよくしています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "日干しれんが",
     "explanation": "木が少ない乾燥帯では、土をこねて日に干した日干しれんがで家をつくります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-010",
@@ -177,7 +177,7 @@
     ],
     "answer": "イグルー",
     "explanation": "イグルーは雪や氷のブロックでつくるドーム形の住居です。ゲルはモンゴルの移動式住居です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-011",
@@ -195,7 +195,7 @@
     ],
     "answer": "ヒンドゥー教",
     "explanation": "三大宗教は仏教・キリスト教・イスラム教。ヒンドゥー教はインドで多くの人が信仰する宗教です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-012",
@@ -213,7 +213,7 @@
     ],
     "answer": "イスラム教",
     "explanation": "イスラム教の聖典はコーラン。豚肉を食べないなどのきまりもあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-013",
@@ -231,7 +231,7 @@
     ],
     "answer": "ヒンドゥー教",
     "explanation": "ヒンドゥー教では牛を神聖な動物とし、牛肉を食べない人が多くいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-014",
@@ -249,7 +249,7 @@
     ],
     "answer": "豚肉",
     "explanation": "イスラム教では豚肉を食べることや、お酒を飲むことが禁じられています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-001",
@@ -267,7 +267,7 @@
     ],
     "answer": "季節風（モンスーン）",
     "explanation": "夏は海から湿った風がふいて雨季に、冬は大陸から乾いた風がふいて乾季になる地域が多くあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-002",
@@ -285,7 +285,7 @@
     ],
     "answer": "二期作",
     "explanation": "同じ作物（米）を年2回つくるのが二期作。ちがう作物をつくるのは二毛作です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-003",
@@ -303,7 +303,7 @@
     ],
     "answer": "漢族（漢民族）",
     "explanation": "中国には50をこえる民族がくらしていますが、約9割は漢族です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-004",
@@ -321,7 +321,7 @@
     ],
     "answer": "一人っ子政策",
     "explanation": "夫婦1組の子どもを原則1人とする政策でしたが、高齢化などにより現在は見直されています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-005",
@@ -339,7 +339,7 @@
     ],
     "answer": "経済特区",
     "explanation": "シェンチェン（深圳）などの経済特区に外国企業が進出し、中国は「世界の工場」と呼ばれるようになりました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-006",
@@ -357,7 +357,7 @@
     ],
     "answer": "ASEAN（東南アジア諸国連合）",
     "explanation": "ASEANには、タイ・インドネシア・ベトナムなど東南アジアの10か国が加盟しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-007",
@@ -375,7 +375,7 @@
     ],
     "answer": "プランテーション",
     "explanation": "植民地時代にヨーロッパの人々が開いた大農園が、プランテーションの始まりです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-008",
@@ -393,7 +393,7 @@
     ],
     "answer": "ベンガルール（バンガロール）",
     "explanation": "英語を話せる技術者が多いことや、アメリカとの時差を生かして、ICT産業が発展しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-009",
@@ -411,7 +411,7 @@
     ],
     "answer": "石油（原油）",
     "explanation": "サウジアラビアなどペルシア湾沿岸の国々は、世界有数の産油国です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-010",
@@ -429,7 +429,7 @@
     ],
     "answer": "OPEC（石油輸出国機構）",
     "explanation": "OPECは、産油国が協力して石油の生産や価格に大きなえいきょう力を持つための組織です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-011",
@@ -447,7 +447,7 @@
     ],
     "answer": "ソウル",
     "explanation": "韓国の首都はソウル。ペキンは中国、ピョンヤンは北朝鮮の首都です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-001",
@@ -465,7 +465,7 @@
     ],
     "answer": "暖流の北大西洋海流と、その上をふく偏西風のえいきょう",
     "explanation": "暖流であたためられた空気を偏西風が運ぶため、西ヨーロッパは冬も比較的温暖です（西岸海洋性気候）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-002",
@@ -483,7 +483,7 @@
     ],
     "answer": "フィヨルド",
     "explanation": "ノルウェーの海岸には、氷河がけずった谷に海水が入りこんだフィヨルドが見られます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-003",
@@ -501,7 +501,7 @@
     ],
     "answer": "EU（ヨーロッパ連合）",
     "explanation": "EUには20か国以上が加盟しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-004",
@@ -519,7 +519,7 @@
     ],
     "answer": "ユーロ",
     "explanation": "共通通貨ユーロによって、国境をこえた買い物や取り引きがしやすくなりました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-005",
@@ -537,7 +537,7 @@
     ],
     "answer": "地中海式農業",
     "explanation": "夏は乾燥に強いオリーブやぶどう、雨の多い冬に小麦などを育てます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-006",
@@ -555,7 +555,7 @@
     ],
     "answer": "混合農業",
     "explanation": "フランスやドイツなどで行われています。乳牛を飼ってチーズなどをつくるのは酪農です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-007",
@@ -573,7 +573,7 @@
     ],
     "answer": "キリスト教",
     "explanation": "ヨーロッパの多くの町には教会があり、キリスト教が人々の生活に深く関わっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-008",
@@ -591,7 +591,7 @@
     ],
     "answer": "多くの国の間では、パスポートなしで国境を行き来できる",
     "explanation": "人や物の行き来を自由にし、関税をなくすなどして、結びつきを強めています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-009",
@@ -609,7 +609,7 @@
     ],
     "answer": "西ヨーロッパと東ヨーロッパの加盟国の間に、経済の格差がある",
     "explanation": "所得の低い東ヨーロッパの国から、仕事を求めて西ヨーロッパへ移る人が多いなどの課題があります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-010",
@@ -627,7 +627,7 @@
     ],
     "answer": "複数の国で部品を分担して生産し、組み立てている",
     "explanation": "フランス・ドイツ・スペイン・イギリスなどで部品を分担してつくる国際分業が行われています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-011",
@@ -645,6 +645,6 @@
     ],
     "answer": "イギリス",
     "explanation": "イギリスは国民投票の結果を受けて、2020年にEUを離脱しました。",
-    "checked": false
+    "checked": true
   }
 ]

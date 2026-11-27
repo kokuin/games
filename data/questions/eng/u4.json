@@ -15,7 +15,7 @@
     ],
     "answer": "books",
     "explanation": "How many のあとの名詞は複数形にします。book → books。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-002",
@@ -29,7 +29,7 @@
       "boxes"
     ],
     "explanation": "s・x・sh・ch で終わる名詞は -es をつけます。box → boxes。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-003",
@@ -43,7 +43,7 @@
       "cities"
     ],
     "explanation": "「子音字 ＋ y」で終わる名詞は、y を i にかえて -es。city → cities。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-004",
@@ -57,7 +57,7 @@
       "children"
     ],
     "explanation": "child の複数形は children。-s をつけない、特別な形です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-005",
@@ -75,7 +75,7 @@
     ],
     "answer": "Open the window.",
     "explanation": "命令文は主語を置かず、動詞の原形で文を始めます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-006",
@@ -93,7 +93,7 @@
     ],
     "answer": "Don't",
     "explanation": "「〜してはいけない」は Don't ＋ 動詞の原形 〜.",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-007",
@@ -111,7 +111,7 @@
     ],
     "answer": "Let's",
     "explanation": "「〜しましょう」とさそうときは Let's ＋ 動詞の原形 〜.",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-008",
@@ -129,7 +129,7 @@
     ],
     "answer": "sit",
     "explanation": "Please のあとも動詞の原形です。Please sit down.（どうぞすわってください）",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-009",
@@ -147,7 +147,7 @@
     ],
     "answer": "What",
     "explanation": "What ＋ 名詞 で「何の〜」「どんな〜」。What color で「何色」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-010",
@@ -165,7 +165,7 @@
     ],
     "answer": "I have two.",
     "explanation": "数を答えます。I have two (brothers). Yes / No では答えません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-011",
@@ -183,7 +183,7 @@
     ],
     "answer": "Be quiet.",
     "explanation": "be動詞の命令文は、原形の Be で始めます。quiet（静かな）は形容詞。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-012",
@@ -210,6 +210,6 @@
       "have"
     ],
     "explanation": "How many ＋ 名詞の複数形 のあとに、疑問文の形（do you have）を続けます。",
-    "checked": false
+    "checked": true
   }
 ]

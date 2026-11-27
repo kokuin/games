@@ -13,7 +13,7 @@
       "＋1"
     ],
     "explanation": "たし算だけの式に直す：−3＋7＋2−5。正の項 9、負の項 −8 で、答えは 1。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-x1-002",
@@ -29,7 +29,7 @@
       "－9"
     ],
     "explanation": "−8＋3−4。負の項 −12、正の項 ＋3 で −9。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-x1-003",
@@ -45,7 +45,7 @@
       "－12"
     ],
     "explanation": "(−2)²＝4。4×(−3)＝−12。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-x1-004",
@@ -61,7 +61,7 @@
       "－13"
     ],
     "explanation": "−2²＝−4、(−3)²＝9。−4−9＝−13。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-x1-005",
@@ -79,7 +79,7 @@
     ],
     "answer": "−1、0、1",
     "explanation": "絶対値が2「より小さい」ので、2と−2はふくみません。0もわすれずに。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-x1-006",
@@ -95,7 +95,7 @@
       "－7"
     ],
     "explanation": "□×(−4)＝28。符号がちがう2数の積が正にはならないので、□は負。28÷4＝7 で −7。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-x4-001",
@@ -111,7 +111,7 @@
       "＋2"
     ],
     "explanation": "a＝3×(−4)＝−12 なので y＝−12/x。x＝−6 を代入して y＝2。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-x4-002",
@@ -128,7 +128,7 @@
       "2pi"
     ],
     "explanation": "2π×8×45/360＝16π×1/8＝2π（cm）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-x4-003",
@@ -143,7 +143,7 @@
       "6個"
     ],
     "explanation": "正八面体は、正四角錐を2つ底面で合わせた形。頂点は上下に1つずつと、まん中に4つで6個。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-x4-004",
@@ -158,7 +158,7 @@
       "30本"
     ],
     "explanation": "正三角形の面が20個で、辺は 3×20＝60本。1本の辺を2つの面が共有するので 60÷2＝30本。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-x4-005",
@@ -173,7 +173,7 @@
       "5時間"
     ],
     "explanation": "時間 ＝ 道のり ÷ 速さ なので y＝60/x（反比例）。x＝12 のとき y＝5。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-x4-006",
@@ -191,6 +191,6 @@
     ],
     "answer": "90°",
     "explanation": "回転移動では、対応する点と回転の中心を結んでできる角は、すべて回転した角度に等しくなります。",
-    "checked": false
+    "checked": true
   }
 ]

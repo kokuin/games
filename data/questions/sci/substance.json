@@ -15,7 +15,7 @@
     ],
     "answer": "有機物",
     "explanation": "砂糖・紙・プラスチックなどは有機物。燃えると二酸化炭素（と水）ができます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "食塩",
     "explanation": "食塩は加熱しても黒くこげず、燃えても二酸化炭素を出さない無機物です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "磁石につく",
     "explanation": "磁石につくのは鉄など一部の金属だけ。アルミニウムや銅は磁石につきません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "密度",
     "explanation": "密度〔g/cm³〕＝質量〔g〕÷体積〔cm³〕。物質によって決まっているので、物質を見分ける手がかりになります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-005",
@@ -85,7 +85,7 @@
       "2.7g/cm³"
     ],
     "explanation": "54÷20＝2.7（g/cm³）。アルミニウムの密度と同じです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-006",
@@ -103,7 +103,7 @@
     ],
     "answer": "1 g/cm³",
     "explanation": "水1cm³の質量は約1g。密度は約1g/cm³です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-007",
@@ -121,7 +121,7 @@
     ],
     "answer": "水より密度が小さい物質",
     "explanation": "液体より密度が小さい物質は浮き、大きい物質はしずみます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-008",
@@ -136,7 +136,7 @@
       "89.6g"
     ],
     "explanation": "質量 ＝ 密度 × 体積 ＝ 8.96×10＝89.6g。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-009",
@@ -154,7 +154,7 @@
     ],
     "answer": "ガラス",
     "explanation": "使う目的や形に注目したときは「物体」（コップ）、材料に注目したときは「物質」（ガラス）といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-010",
@@ -172,7 +172,7 @@
     ],
     "answer": "食塩",
     "explanation": "砂糖とデンプンは有機物なので、加熱すると黒くこげます。食塩は無機物です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-011",
@@ -190,7 +190,7 @@
     ],
     "answer": "アルミニウム",
     "explanation": "体積 ＝ 質量 ÷ 密度。同じ質量なら、密度が小さいアルミニウムのほうが体積は大きくなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-012",
@@ -208,6 +208,6 @@
     ],
     "answer": "ガラス",
     "explanation": "ガラスは電気を通さず、金属光沢もありません。金属ではない物質（非金属）です。",
-    "checked": false
+    "checked": true
   }
 ]

@@ -13,7 +13,7 @@
       "x＝7"
     ],
     "explanation": "両辺から5をひく（5を移項する）と x＝12−5＝7。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-eq-002",
@@ -31,7 +31,7 @@
       "x＝−5"
     ],
     "explanation": "−3を移項すると x＝−8＋3＝−5。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-eq-003",
@@ -47,7 +47,7 @@
       "x＝6"
     ],
     "explanation": "両辺を3でわると x＝6。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-eq-004",
@@ -65,7 +65,7 @@
       "x＝−5"
     ],
     "explanation": "両辺を −4 でわると x＝−5。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-eq-005",
@@ -81,7 +81,7 @@
       "x＝12"
     ],
     "explanation": "両辺に3をかけると x＝12。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-eq-006",
@@ -97,7 +97,7 @@
       "x＝4"
     ],
     "explanation": "3を移項して 2x＝8。両辺を2でわって x＝4。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-eq-007",
@@ -113,7 +113,7 @@
       "x＝6"
     ],
     "explanation": "x の項を左、数の項を右に移項：5x−3x＝5＋7、2x＝12、x＝6。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-eq-008",
@@ -129,7 +129,7 @@
       "x＝5"
     ],
     "explanation": "かっこをはずして 3x−6＝x＋4。2x＝10、x＝5。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-eq-009",
@@ -145,7 +145,7 @@
       "x＝5"
     ],
     "explanation": "両辺を10倍して 2x＋10＝5x−5。−3x＝−15、x＝5。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-eq-010",
@@ -161,7 +161,7 @@
       "x＝6"
     ],
     "explanation": "両辺に6をかけて分母をはらう：3x−6＝2x。x＝6。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-eq-011",
@@ -179,7 +179,7 @@
     ],
     "answer": "x＝3",
     "explanation": "x＝3 を代入すると 2×3−1＝5 で、左辺と右辺が等しくなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-eq-012",
@@ -197,6 +197,6 @@
     ],
     "answer": "等式の一方の辺の項を、符号を変えて他方の辺に移すこと",
     "explanation": "たとえば x＋5＝12 の ＋5 を右辺に移すと −5 になり、x＝12−5 となります。",
-    "checked": false
+    "checked": true
   }
 ]

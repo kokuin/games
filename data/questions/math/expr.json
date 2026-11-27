@@ -15,7 +15,7 @@
     ],
     "answer": "3ab",
     "explanation": "×を省き、数を文字の前に書きます。文字はふつうアルファベット順。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "x³",
     "explanation": "同じ文字の積は、累乗の指数を使って x³ と書きます。3x（＝x×3）とはちがいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "a/5",
     "explanation": "わり算は ÷ を使わず、分数の形で書きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "5x 円",
     "explanation": "代金 ＝ 1本の値段 × 本数 ＝ x×5 ＝ 5x（円）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "3a＋120 円",
     "explanation": "パンは a×3＝3a 円。牛乳の120円をたして 3a＋120（円）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-006",
@@ -103,7 +103,7 @@
       "－1"
     ],
     "explanation": "3×(−2)＋5＝−6＋5＝−1。負の数を代入するときは、かっこをつけて考えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-007",
@@ -119,7 +119,7 @@
       "＋9"
     ],
     "explanation": "a²＝(−3)²＝(−3)×(−3)＝9。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-008",
@@ -135,7 +135,7 @@
       "－9"
     ],
     "explanation": "−a² は −(a×a)。−{(−3)×(−3)}＝−9。符号のつけ方に注意。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-009",
@@ -153,7 +153,7 @@
     ],
     "answer": "7x",
     "explanation": "文字の部分が同じ項は、係数どうしを計算します。2＋5＝7 で 7x。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-010",
@@ -171,7 +171,7 @@
     ],
     "answer": "7x＋3",
     "explanation": "文字の項どうし 3x＋4x＝7x、数の項どうし −2＋5＝3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-011",
@@ -189,7 +189,7 @@
     ],
     "answer": "3a＋5",
     "explanation": "ひくほうのかっこをはずすと符号が変わる：5a＋1−2a＋4＝3a＋5。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-012",
@@ -207,7 +207,7 @@
     ],
     "answer": "6x−3",
     "explanation": "分配法則：3×2x＋3×(−1)＝6x−3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-013",
@@ -225,7 +225,7 @@
     ],
     "answer": "2x＋3",
     "explanation": "それぞれの項を4でわる：8x÷4＝2x、12÷4＝3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-014",
@@ -243,7 +243,7 @@
     ],
     "answer": "−x＋9",
     "explanation": "2x＋6−3x＋3＝−x＋9。−3 をかけるとき、−1 との積は ＋3 になることに注意。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-015",
@@ -261,7 +261,7 @@
     ],
     "answer": "1000−3x＝y",
     "explanation": "おつり ＝ 出したお金 − 代金。代金は 3x 円なので 1000−3x＝y。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-expr-016",
@@ -279,6 +279,6 @@
     ],
     "answer": "3a≧20",
     "explanation": "「以上」はその数もふくむので ≧ を使います。「より大きい」なら ＞。",
-    "checked": false
+    "checked": true
   }
 ]

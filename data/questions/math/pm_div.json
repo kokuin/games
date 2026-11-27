@@ -13,7 +13,7 @@
       "－4"
     ],
     "explanation": "符号がちがう2数の商は負。12÷3＝4 で −4。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-div-002",
@@ -29,7 +29,7 @@
       "＋3"
     ],
     "explanation": "同じ符号の2数の商は正。18÷6＝3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-div-003",
@@ -47,7 +47,7 @@
       "−0.5"
     ],
     "explanation": "符号がちがうので負。5÷10＝1/2 で −1/2。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-div-004",
@@ -63,7 +63,7 @@
       "－9"
     ],
     "explanation": "わる数の逆数をかける：6×(−3/2)＝−9。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-div-005",
@@ -79,7 +79,7 @@
       "－4/3"
     ],
     "explanation": "逆数は、かけて1になる数。符号はそのままで、分母と分子を入れかえます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-div-006",
@@ -95,7 +95,7 @@
       "－10"
     ],
     "explanation": "かけ算を先に：(−3)×4＝−12。2＋(−12)＝−10。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-div-007",
@@ -111,7 +111,7 @@
       "－8"
     ],
     "explanation": "(−2)×(−2)×(−2)。負の数を3個（奇数個）かけるので負、答えは −8。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-div-008",
@@ -127,7 +127,7 @@
       "－18"
     ],
     "explanation": "−3² は −(3×3)＝−9。−9×2＝−18。累乗を先に計算します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-div-009",
@@ -143,7 +143,7 @@
       "＋2"
     ],
     "explanation": "わり算を先に：12÷(−4)＝−3。−3−(−5)＝−3＋5＝2。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-div-010",
@@ -159,7 +159,7 @@
       "－4"
     ],
     "explanation": "負の数が3個なので答えは負。6×2÷3＝4 で −4。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-div-011",
@@ -174,7 +174,7 @@
       "71点"
     ],
     "explanation": "基準との差の合計は 3−5＋0＋8−1＝5。平均は 5÷5＝1。70＋1＝71点。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-div-012",
@@ -192,6 +192,6 @@
     ],
     "answer": "加法と乗法",
     "explanation": "たし算・かけ算はいつでも自然数。ひき算（3−5）やわり算（3÷5）は自然数にならないことがあります。",
-    "checked": false
+    "checked": true
   }
 ]

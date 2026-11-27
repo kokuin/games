@@ -15,7 +15,7 @@
     ],
     "answer": "plays",
     "explanation": "主語が He（三人称単数）で、今のことなので、動詞に -s をつけます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-002",
@@ -29,7 +29,7 @@
       "studies"
     ],
     "explanation": "「子音字 ＋ y」で終わる動詞は、y を i にかえて -es。study → studies。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-003",
@@ -43,7 +43,7 @@
       "has"
     ],
     "explanation": "have は特別で、has になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-004",
@@ -57,7 +57,7 @@
       "watches"
     ],
     "explanation": "ch で終わる動詞は -es をつけます。watch → watches。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-005",
@@ -75,7 +75,7 @@
     ],
     "answer": "doesn't",
     "explanation": "主語が三人称単数の否定文は doesn't ＋ 動詞の原形。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-006",
@@ -93,7 +93,7 @@
     ],
     "answer": "Does",
     "explanation": "主語が三人称単数の疑問文は Does で始め、動詞は原形にします。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-007",
@@ -111,7 +111,7 @@
     ],
     "answer": "doesn't",
     "explanation": "Does 〜? には does / doesn't で答えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-008",
@@ -129,7 +129,7 @@
     ],
     "answer": "goes",
     "explanation": "go は o で終わるので -es をつけて goes。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-009",
@@ -147,7 +147,7 @@
     ],
     "answer": "drawing",
     "explanation": "動詞に -ing をつけると「〜すること」の意味になります（動名詞）。like drawing で「かくことが好き」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-010",
@@ -165,7 +165,7 @@
     ],
     "answer": "at",
     "explanation": "時刻の前には at を使います。at seven（7時に）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-011",
@@ -183,7 +183,7 @@
     ],
     "answer": "in",
     "explanation": "月や季節、年の前には in を使います。日付や曜日の前は on です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-012",
@@ -201,6 +201,6 @@
     ],
     "answer": "My father doesn't drink coffee.",
     "explanation": "三人称単数の否定文は doesn't ＋ 動詞の原形。doesn't のあとに drinks としないよう注意。",
-    "checked": false
+    "checked": true
   }
 ]
