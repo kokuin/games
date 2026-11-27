@@ -1,0 +1,196 @@
+[
+  {
+    "id": "math-x1-001",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 3,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−3)＋(＋7)−(−2)−(＋5)",
+    "answer": [
+      "1",
+      "+1",
+      "＋1"
+    ],
+    "explanation": "たし算だけの式に直す：−3＋7＋2−5。正の項 9、負の項 −8 で、答えは 1。",
+    "checked": false
+  },
+  {
+    "id": "math-x1-002",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 3,
+    "type": "input",
+    "question": "次の計算をしよう。\n−8−(−3)＋(−4)",
+    "answer": [
+      "-9",
+      "−9",
+      "－9"
+    ],
+    "explanation": "−8＋3−4。負の項 −12、正の項 ＋3 で −9。",
+    "checked": false
+  },
+  {
+    "id": "math-x1-003",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 3,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−2)²×(−3)",
+    "answer": [
+      "-12",
+      "−12",
+      "－12"
+    ],
+    "explanation": "(−2)²＝4。4×(−3)＝−12。",
+    "checked": false
+  },
+  {
+    "id": "math-x1-004",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 3,
+    "type": "input",
+    "question": "次の計算をしよう。\n−2²−(−3)²",
+    "answer": [
+      "-13",
+      "−13",
+      "－13"
+    ],
+    "explanation": "−2²＝−4、(−3)²＝9。−4−9＝−13。",
+    "checked": false
+  },
+  {
+    "id": "math-x1-005",
+    "subject": "math",
+    "unit": "正負の数（符号・大小）",
+    "part": 1,
+    "level": 3,
+    "type": "choice",
+    "question": "絶対値が2より小さい整数をすべて表しているものはどれ？",
+    "choices": [
+      "−1、0、1",
+      "−2、−1、0、1、2",
+      "0、1",
+      "−1、1"
+    ],
+    "answer": "−1、0、1",
+    "explanation": "絶対値が2「より小さい」ので、2と−2はふくみません。0もわすれずに。",
+    "checked": false
+  },
+  {
+    "id": "math-x1-006",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 3,
+    "type": "input",
+    "question": "ある数に −4 をかけると 28 になりました。ある数を求めよう。",
+    "answer": [
+      "-7",
+      "−7",
+      "－7"
+    ],
+    "explanation": "□×(−4)＝28。符号がちがう2数の積が正にはならないので、□は負。28÷4＝7 で −7。",
+    "checked": false
+  },
+  {
+    "id": "math-x4-001",
+    "subject": "math",
+    "unit": "反比例",
+    "part": 4,
+    "level": 3,
+    "type": "input",
+    "question": "y は x に反比例し、そのグラフは点(3, −4)を通ります。x＝−6 のときの y の値を求めよう。",
+    "answer": [
+      "2",
+      "+2",
+      "＋2"
+    ],
+    "explanation": "a＝3×(−4)＝−12 なので y＝−12/x。x＝−6 を代入して y＝2。",
+    "checked": false
+  },
+  {
+    "id": "math-x4-002",
+    "subject": "math",
+    "unit": "平面図形（図形の移動・円とおうぎ形）",
+    "part": 4,
+    "level": 3,
+    "type": "input",
+    "question": "半径8cm、中心角45°のおうぎ形の弧の長さを、π を使って求めよう。（単位はいらない。πは「パイ」と入力してもよい）",
+    "answer": [
+      "2π",
+      "2πcm",
+      "2パイ",
+      "2pi"
+    ],
+    "explanation": "2π×8×45/360＝16π×1/8＝2π（cm）。",
+    "checked": false
+  },
+  {
+    "id": "math-x4-003",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 3,
+    "type": "input",
+    "question": "正八面体の頂点の数はいくつ？",
+    "answer": [
+      "6",
+      "6個"
+    ],
+    "explanation": "正八面体は、正四角錐を2つ底面で合わせた形。頂点は上下に1つずつと、まん中に4つで6個。",
+    "checked": false
+  },
+  {
+    "id": "math-x4-004",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 3,
+    "type": "input",
+    "question": "正二十面体の辺の数はいくつ？",
+    "answer": [
+      "30",
+      "30本"
+    ],
+    "explanation": "正三角形の面が20個で、辺は 3×20＝60本。1本の辺を2つの面が共有するので 60÷2＝30本。",
+    "checked": false
+  },
+  {
+    "id": "math-x4-005",
+    "subject": "math",
+    "unit": "反比例",
+    "part": 4,
+    "level": 3,
+    "type": "input",
+    "question": "60km の道のりを、時速 x km で進むと y 時間かかります。時速12kmで進むと何時間かかる？（数字だけ）",
+    "answer": [
+      "5",
+      "5時間"
+    ],
+    "explanation": "時間 ＝ 道のり ÷ 速さ なので y＝60/x（反比例）。x＝12 のとき y＝5。",
+    "checked": false
+  },
+  {
+    "id": "math-x4-006",
+    "subject": "math",
+    "unit": "平面図形（図形の移動・円とおうぎ形）",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "点Pを、点Oを中心として90°回転移動させた点をP'とします。∠POP' の大きさはどれ？",
+    "choices": [
+      "90°",
+      "45°",
+      "180°",
+      "360°"
+    ],
+    "answer": "90°",
+    "explanation": "回転移動では、対応する点と回転の中心を結んでできる角は、すべて回転した角度に等しくなります。",
+    "checked": false
+  }
+]

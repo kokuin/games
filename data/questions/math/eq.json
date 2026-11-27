@@ -1,0 +1,202 @@
+[
+  {
+    "id": "math-eq-001",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 1,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\nx＋5＝12",
+    "answer": [
+      "7",
+      "x=7",
+      "x＝7"
+    ],
+    "explanation": "両辺から5をひく（5を移項する）と x＝12−5＝7。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-002",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 1,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\nx−3＝−8",
+    "answer": [
+      "-5",
+      "−5",
+      "－5",
+      "x=-5",
+      "x＝−5"
+    ],
+    "explanation": "−3を移項すると x＝−8＋3＝−5。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-003",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 1,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\n3x＝18",
+    "answer": [
+      "6",
+      "x=6",
+      "x＝6"
+    ],
+    "explanation": "両辺を3でわると x＝6。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-004",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 1,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\n−4x＝20",
+    "answer": [
+      "-5",
+      "−5",
+      "－5",
+      "x=-5",
+      "x＝−5"
+    ],
+    "explanation": "両辺を −4 でわると x＝−5。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-005",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\nx/3＝4",
+    "answer": [
+      "12",
+      "x=12",
+      "x＝12"
+    ],
+    "explanation": "両辺に3をかけると x＝12。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-006",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\n2x＋3＝11",
+    "answer": [
+      "4",
+      "x=4",
+      "x＝4"
+    ],
+    "explanation": "3を移項して 2x＝8。両辺を2でわって x＝4。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-007",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\n5x−7＝3x＋5",
+    "answer": [
+      "6",
+      "x=6",
+      "x＝6"
+    ],
+    "explanation": "x の項を左、数の項を右に移項：5x−3x＝5＋7、2x＝12、x＝6。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-008",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 3,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\n3(x−2)＝x＋4",
+    "answer": [
+      "5",
+      "x=5",
+      "x＝5"
+    ],
+    "explanation": "かっこをはずして 3x−6＝x＋4。2x＝10、x＝5。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-009",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 3,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\n0.2x＋1＝0.5x−0.5",
+    "answer": [
+      "5",
+      "x=5",
+      "x＝5"
+    ],
+    "explanation": "両辺を10倍して 2x＋10＝5x−5。−3x＝−15、x＝5。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-010",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 3,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\nx/2−1＝x/3",
+    "answer": [
+      "6",
+      "x=6",
+      "x＝6"
+    ],
+    "explanation": "両辺に6をかけて分母をはらう：3x−6＝2x。x＝6。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-011",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "方程式 2x−1＝5 の解はどれ？",
+    "choices": [
+      "x＝3",
+      "x＝2",
+      "x＝4",
+      "x＝−3"
+    ],
+    "answer": "x＝3",
+    "explanation": "x＝3 を代入すると 2×3−1＝5 で、左辺と右辺が等しくなります。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-012",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "「移項」の説明として正しいものはどれ？",
+    "choices": [
+      "等式の一方の辺の項を、符号を変えて他方の辺に移すこと",
+      "等式の両辺を入れかえること",
+      "かっこをはずすこと",
+      "両辺に同じ数をかけること"
+    ],
+    "answer": "等式の一方の辺の項を、符号を変えて他方の辺に移すこと",
+    "explanation": "たとえば x＋5＝12 の ＋5 を右辺に移すと −5 になり、x＝12−5 となります。",
+    "checked": false
+  }
+]

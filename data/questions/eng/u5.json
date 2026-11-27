@@ -1,0 +1,206 @@
+[
+  {
+    "id": "eng-u5-001",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "He (　) tennis every day.",
+    "choices": [
+      "plays",
+      "play",
+      "playing",
+      "is play"
+    ],
+    "answer": "plays",
+    "explanation": "主語が He（三人称単数）で、今のことなので、動詞に -s をつけます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-002",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "主語が三人称単数のとき、study はどんな形になる？",
+    "answer": [
+      "studies"
+    ],
+    "explanation": "「子音字 ＋ y」で終わる動詞は、y を i にかえて -es。study → studies。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-003",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 3,
+    "type": "input",
+    "question": "主語が三人称単数のとき、have はどんな形になる？",
+    "answer": [
+      "has"
+    ],
+    "explanation": "have は特別で、has になります。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-004",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "主語が三人称単数のとき、watch はどんな形になる？",
+    "answer": [
+      "watches"
+    ],
+    "explanation": "ch で終わる動詞は -es をつけます。watch → watches。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-005",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "She (　) like dogs.",
+    "choices": [
+      "doesn't",
+      "don't",
+      "isn't",
+      "not"
+    ],
+    "answer": "doesn't",
+    "explanation": "主語が三人称単数の否定文は doesn't ＋ 動詞の原形。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-006",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "(　) Ken play soccer?\n― Yes, he does.",
+    "choices": [
+      "Does",
+      "Do",
+      "Is",
+      "Are"
+    ],
+    "answer": "Does",
+    "explanation": "主語が三人称単数の疑問文は Does で始め、動詞は原形にします。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-007",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "Does she speak English?\n― No, she (　).",
+    "choices": [
+      "doesn't",
+      "don't",
+      "isn't",
+      "can't"
+    ],
+    "answer": "doesn't",
+    "explanation": "Does 〜? には does / doesn't で答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-008",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "My sister (　) to school by bus.",
+    "choices": [
+      "goes",
+      "go",
+      "gos",
+      "going"
+    ],
+    "answer": "goes",
+    "explanation": "go は o で終わるので -es をつけて goes。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-009",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "「私は絵をかくことが好きです。」\nI like (　) pictures.",
+    "choices": [
+      "drawing",
+      "draw",
+      "draws",
+      "drew"
+    ],
+    "answer": "drawing",
+    "explanation": "動詞に -ing をつけると「〜すること」の意味になります（動名詞）。like drawing で「かくことが好き」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-010",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "I get up (　) seven.",
+    "choices": [
+      "at",
+      "in",
+      "on",
+      "to"
+    ],
+    "answer": "at",
+    "explanation": "時刻の前には at を使います。at seven（7時に）。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-011",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "My birthday is (　) May.",
+    "choices": [
+      "in",
+      "at",
+      "on",
+      "for"
+    ],
+    "answer": "in",
+    "explanation": "月や季節、年の前には in を使います。日付や曜日の前は on です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-012",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "正しい英文はどれ？",
+    "choices": [
+      "My father doesn't drink coffee.",
+      "My father don't drink coffee.",
+      "My father doesn't drinks coffee.",
+      "My father not drink coffee."
+    ],
+    "answer": "My father doesn't drink coffee.",
+    "explanation": "三人称単数の否定文は doesn't ＋ 動詞の原形。doesn't のあとに drinks としないよう注意。",
+    "checked": false
+  }
+]

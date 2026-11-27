@@ -33,6 +33,21 @@
     "soc/japan_pos.json",
     "jpn/kanazukai.json",
     "jpn/taketori.json",
-    "jpn/bushu.json"
+    "jpn/bushu.json",
+    "eng/u3.json",
+    "eng/u4.json",
+    "eng/u5.json",
+    "math/pm_div.json",
+    "math/expr.json",
+    "math/eq.json",
+    "sci/substance.json",
+    "sci/gas_sol_state.json",
+    "soc/world_regions.json",
+    "jpn/part2.json",
+    "eng/hard.json",
+    "math/hard.json",
+    "sci/hard.json",
+    "soc/hard.json",
+    "jpn/hard.json"
   ]
 }

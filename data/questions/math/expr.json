@@ -1,0 +1,284 @@
+[
+  {
+    "id": "math-expr-001",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "a×b×3 を、文字式の表し方にしたがって表すとどれ？",
+    "choices": [
+      "3ab",
+      "ab3",
+      "a3b",
+      "3×ab"
+    ],
+    "answer": "3ab",
+    "explanation": "×を省き、数を文字の前に書きます。文字はふつうアルファベット順。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-002",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "x×x×x を、文字式の表し方にしたがって表すとどれ？",
+    "choices": [
+      "x³",
+      "3x",
+      "x×3",
+      "xxx"
+    ],
+    "answer": "x³",
+    "explanation": "同じ文字の積は、累乗の指数を使って x³ と書きます。3x（＝x×3）とはちがいます。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-003",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "a÷5 を、文字式の表し方にしたがって表すとどれ？",
+    "choices": [
+      "a/5",
+      "5/a",
+      "5a",
+      "a5"
+    ],
+    "answer": "a/5",
+    "explanation": "わり算は ÷ を使わず、分数の形で書きます。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-004",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "1本 x 円のえんぴつを5本買ったときの代金はどれ？",
+    "choices": [
+      "5x 円",
+      "x＋5 円",
+      "x/5 円",
+      "5＋x 円"
+    ],
+    "answer": "5x 円",
+    "explanation": "代金 ＝ 1本の値段 × 本数 ＝ x×5 ＝ 5x（円）。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-005",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "1個 a 円のパンを3個と、120円の牛乳を1本買ったときの代金の合計はどれ？",
+    "choices": [
+      "3a＋120 円",
+      "a＋120 円",
+      "3a×120 円",
+      "123a 円"
+    ],
+    "answer": "3a＋120 円",
+    "explanation": "パンは a×3＝3a 円。牛乳の120円をたして 3a＋120（円）。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-006",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "x＝−2 のとき、3x＋5 の値を求めよう。",
+    "answer": [
+      "-1",
+      "−1",
+      "－1"
+    ],
+    "explanation": "3×(−2)＋5＝−6＋5＝−1。負の数を代入するときは、かっこをつけて考えます。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-007",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "a＝−3 のとき、a² の値を求めよう。",
+    "answer": [
+      "9",
+      "+9",
+      "＋9"
+    ],
+    "explanation": "a²＝(−3)²＝(−3)×(−3)＝9。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-008",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 3,
+    "type": "input",
+    "question": "a＝−3 のとき、−a² の値を求めよう。",
+    "answer": [
+      "-9",
+      "−9",
+      "－9"
+    ],
+    "explanation": "−a² は −(a×a)。−{(−3)×(−3)}＝−9。符号のつけ方に注意。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-009",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "2x＋5x を計算するとどれ？",
+    "choices": [
+      "7x",
+      "7x²",
+      "10x",
+      "7"
+    ],
+    "answer": "7x",
+    "explanation": "文字の部分が同じ項は、係数どうしを計算します。2＋5＝7 で 7x。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-010",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "(3x−2)＋(4x＋5) を計算するとどれ？",
+    "choices": [
+      "7x＋3",
+      "7x−7",
+      "x＋3",
+      "7x＋7"
+    ],
+    "answer": "7x＋3",
+    "explanation": "文字の項どうし 3x＋4x＝7x、数の項どうし −2＋5＝3。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-011",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "(5a＋1)−(2a−4) を計算するとどれ？",
+    "choices": [
+      "3a＋5",
+      "3a−3",
+      "7a−3",
+      "3a＋3"
+    ],
+    "answer": "3a＋5",
+    "explanation": "ひくほうのかっこをはずすと符号が変わる：5a＋1−2a＋4＝3a＋5。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-012",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "3(2x−1) を計算するとどれ？",
+    "choices": [
+      "6x−3",
+      "6x−1",
+      "5x−3",
+      "6x＋3"
+    ],
+    "answer": "6x−3",
+    "explanation": "分配法則：3×2x＋3×(−1)＝6x−3。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-013",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "(8x＋12)÷4 を計算するとどれ？",
+    "choices": [
+      "2x＋3",
+      "2x＋12",
+      "8x＋3",
+      "32x＋48"
+    ],
+    "answer": "2x＋3",
+    "explanation": "それぞれの項を4でわる：8x÷4＝2x、12÷4＝3。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-014",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "2(x＋3)−3(x−1) を計算するとどれ？",
+    "choices": [
+      "−x＋9",
+      "−x＋3",
+      "5x＋9",
+      "−x−3"
+    ],
+    "answer": "−x＋9",
+    "explanation": "2x＋6−3x＋3＝−x＋9。−3 をかけるとき、−1 との積は ＋3 になることに注意。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-015",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "x 円のノートを3冊買って1000円を出すと、おつりは y 円でした。この関係を表す等式はどれ？",
+    "choices": [
+      "1000−3x＝y",
+      "3x−1000＝y",
+      "1000＋3x＝y",
+      "1000−x＝3y"
+    ],
+    "answer": "1000−3x＝y",
+    "explanation": "おつり ＝ 出したお金 − 代金。代金は 3x 円なので 1000−3x＝y。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-016",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "「a の3倍は20以上である」を表す不等式はどれ？",
+    "choices": [
+      "3a≧20",
+      "3a＞20",
+      "3a≦20",
+      "a＋3≧20"
+    ],
+    "answer": "3a≧20",
+    "explanation": "「以上」はその数もふくむので ≧ を使います。「より大きい」なら ＞。",
+    "checked": false
+  }
+]

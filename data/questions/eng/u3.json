@@ -1,0 +1,222 @@
+[
+  {
+    "id": "eng-u3-001",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）do you live?\n― I live in Tokyo.",
+    "choices": [
+      "Where",
+      "When",
+      "Who",
+      "What"
+    ],
+    "answer": "Where",
+    "explanation": "住んでいる「場所」を聞くので Where（どこに）。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-002",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）is your birthday?\n― It's May 5.",
+    "choices": [
+      "When",
+      "Where",
+      "Who",
+      "How"
+    ],
+    "answer": "When",
+    "explanation": "誕生日という「時」を聞くので When（いつ）。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-003",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）is that man?\n― He's my uncle.",
+    "choices": [
+      "Who",
+      "What",
+      "Where",
+      "When"
+    ],
+    "answer": "Who",
+    "explanation": "「だれ」を聞くので Who。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-004",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "How old are you?\n― (　)",
+    "choices": [
+      "I'm twelve.",
+      "I'm fine.",
+      "Yes, I am.",
+      "It's twelve o'clock."
+    ],
+    "answer": "I'm twelve.",
+    "explanation": "How old 〜? は年れいをたずねる文。I'm twelve (years old). と答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-005",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 3,
+    "type": "input",
+    "question": "「何時ですか。」\n(　)(　) is it?\n（　）に入る2語を書こう",
+    "answer": [
+      "what time"
+    ],
+    "explanation": "時刻は What time is it? でたずね、It's 〜. で答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-006",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "I want to visit Kyoto. の意味として正しいものはどれ？",
+    "choices": [
+      "私は京都を訪れたい。",
+      "私は京都を訪れた。",
+      "私は京都を訪れている。",
+      "私は京都を訪れることができる。"
+    ],
+    "answer": "私は京都を訪れたい。",
+    "explanation": "want to ＋ 動詞の原形 で「〜したい」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-007",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 2,
+    "type": "order",
+    "question": "「あなたは何がほしいですか。」となるように並べよう。",
+    "choices": [
+      "What",
+      "do",
+      "you",
+      "want"
+    ],
+    "answer": [
+      "What",
+      "do",
+      "you",
+      "want"
+    ],
+    "explanation": "疑問詞 What を文の最初に置き、そのあとは do you want と疑問文の形にします。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-008",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "Where is my bag?\n― (　) on the desk.",
+    "choices": [
+      "It's",
+      "It",
+      "This is",
+      "They're"
+    ],
+    "answer": "It's",
+    "explanation": "かばん（1つ）を It で受けて、It's on the desk.（机の上にあります）と答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-009",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 1,
+    "type": "input",
+    "question": "「いつ」をたずねるときの疑問詞を英語で書こう。",
+    "answer": [
+      "when"
+    ],
+    "explanation": "いつ＝When、どこ＝Where、だれ＝Who、何＝What、どのように＝How。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-010",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 2,
+    "type": "order",
+    "question": "「あなたはいつ英語を勉強しますか。」となるように並べよう。",
+    "choices": [
+      "When",
+      "do",
+      "you",
+      "study",
+      "English"
+    ],
+    "answer": [
+      "When",
+      "do",
+      "you",
+      "study",
+      "English"
+    ],
+    "explanation": "When ＋ do ＋ 主語 ＋ 動詞 〜? の順です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-011",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "Who plays the piano?\n― (　)",
+    "choices": [
+      "Aya does.",
+      "Aya is.",
+      "Yes, she does.",
+      "Aya plays."
+    ],
+    "answer": "Aya does.",
+    "explanation": "Who が主語の疑問文には、「人 ＋ does.」で答えます。Yes / No では答えません。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-012",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "What do you want to be?\n― (　)",
+    "choices": [
+      "I want to be a doctor.",
+      "I'm a doctor.",
+      "I want a doctor.",
+      "Yes, I do."
+    ],
+    "answer": "I want to be a doctor.",
+    "explanation": "「何になりたいか」と聞かれているので、want to be 〜（〜になりたい）で答えます。",
+    "checked": false
+  }
+]

@@ -1,0 +1,213 @@
+[
+  {
+    "id": "sci-sub-001",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "炭素をふくみ、燃えると二酸化炭素ができる物質を何という？",
+    "choices": [
+      "有機物",
+      "無機物",
+      "金属",
+      "気体"
+    ],
+    "answer": "有機物",
+    "explanation": "砂糖・紙・プラスチックなどは有機物。燃えると二酸化炭素（と水）ができます。",
+    "checked": false
+  },
+  {
+    "id": "sci-sub-002",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "次のうち、有機物でないものはどれ？",
+    "choices": [
+      "食塩",
+      "砂糖",
+      "紙",
+      "プラスチック"
+    ],
+    "answer": "食塩",
+    "explanation": "食塩は加熱しても黒くこげず、燃えても二酸化炭素を出さない無機物です。",
+    "checked": false
+  },
+  {
+    "id": "sci-sub-003",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "金属に共通する性質ではないものはどれ？",
+    "choices": [
+      "磁石につく",
+      "電気をよく通す",
+      "熱をよく伝える",
+      "みがくと光る"
+    ],
+    "answer": "磁石につく",
+    "explanation": "磁石につくのは鉄など一部の金属だけ。アルミニウムや銅は磁石につきません。",
+    "checked": false
+  },
+  {
+    "id": "sci-sub-004",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "物質1cm³あたりの質量を何という？",
+    "choices": [
+      "密度",
+      "体積",
+      "重さ",
+      "濃度"
+    ],
+    "answer": "密度",
+    "explanation": "密度〔g/cm³〕＝質量〔g〕÷体積〔cm³〕。物質によって決まっているので、物質を見分ける手がかりになります。",
+    "checked": false
+  },
+  {
+    "id": "sci-sub-005",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "質量が54g、体積が20cm³の物質の密度は何g/cm³？（数字だけ）",
+    "answer": [
+      "2.7",
+      "2.7g/cm3",
+      "2.7g/cm³"
+    ],
+    "explanation": "54÷20＝2.7（g/cm³）。アルミニウムの密度と同じです。",
+    "checked": false
+  },
+  {
+    "id": "sci-sub-006",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "水の密度はおよそどれくらい？",
+    "choices": [
+      "1 g/cm³",
+      "0.5 g/cm³",
+      "2 g/cm³",
+      "10 g/cm³"
+    ],
+    "answer": "1 g/cm³",
+    "explanation": "水1cm³の質量は約1g。密度は約1g/cm³です。",
+    "checked": false
+  },
+  {
+    "id": "sci-sub-007",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "水に入れたときに浮くのは、どんな物質？",
+    "choices": [
+      "水より密度が小さい物質",
+      "水より密度が大きい物質",
+      "質量が大きい物質",
+      "体積が小さい物質"
+    ],
+    "answer": "水より密度が小さい物質",
+    "explanation": "液体より密度が小さい物質は浮き、大きい物質はしずみます。",
+    "checked": false
+  },
+  {
+    "id": "sci-sub-008",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 3,
+    "type": "input",
+    "question": "密度が8.96g/cm³の銅が10cm³あります。質量は何g？（数字だけ）",
+    "answer": [
+      "89.6",
+      "89.6g"
+    ],
+    "explanation": "質量 ＝ 密度 × 体積 ＝ 8.96×10＝89.6g。",
+    "checked": false
+  },
+  {
+    "id": "sci-sub-009",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "次のうち、「物体」ではなく「物質」を表しているものはどれ？",
+    "choices": [
+      "ガラス",
+      "コップ",
+      "机",
+      "ノート"
+    ],
+    "answer": "ガラス",
+    "explanation": "使う目的や形に注目したときは「物体」（コップ）、材料に注目したときは「物質」（ガラス）といいます。",
+    "checked": false
+  },
+  {
+    "id": "sci-sub-010",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "砂糖・食塩・デンプンを加熱したとき、黒くこげないものはどれ？",
+    "choices": [
+      "食塩",
+      "砂糖",
+      "デンプン",
+      "全部こげる"
+    ],
+    "answer": "食塩",
+    "explanation": "砂糖とデンプンは有機物なので、加熱すると黒くこげます。食塩は無機物です。",
+    "checked": false
+  },
+  {
+    "id": "sci-sub-011",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "同じ質量の鉄（密度7.87g/cm³）とアルミニウム（密度2.70g/cm³）では、体積が大きいのはどちら？",
+    "choices": [
+      "アルミニウム",
+      "鉄",
+      "同じ",
+      "比べられない"
+    ],
+    "answer": "アルミニウム",
+    "explanation": "体積 ＝ 質量 ÷ 密度。同じ質量なら、密度が小さいアルミニウムのほうが体積は大きくなります。",
+    "checked": false
+  },
+  {
+    "id": "sci-sub-012",
+    "subject": "sci",
+    "unit": "身のまわりの物質（物質の区別・密度）",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "次のうち、金属でないものはどれ？",
+    "choices": [
+      "ガラス",
+      "鉄",
+      "銅",
+      "アルミニウム"
+    ],
+    "answer": "ガラス",
+    "explanation": "ガラスは電気を通さず、金属光沢もありません。金属ではない物質（非金属）です。",
+    "checked": false
+  }
+]

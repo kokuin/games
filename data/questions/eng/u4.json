@@ -1,0 +1,215 @@
+[
+  {
+    "id": "eng-u4-001",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "How many (　) do you have?",
+    "choices": [
+      "books",
+      "book",
+      "a book",
+      "bookes"
+    ],
+    "answer": "books",
+    "explanation": "How many のあとの名詞は複数形にします。book → books。",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-002",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "box の複数形を書こう。",
+    "answer": [
+      "boxes"
+    ],
+    "explanation": "s・x・sh・ch で終わる名詞は -es をつけます。box → boxes。",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-003",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "city の複数形を書こう。",
+    "answer": [
+      "cities"
+    ],
+    "explanation": "「子音字 ＋ y」で終わる名詞は、y を i にかえて -es。city → cities。",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-004",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 3,
+    "type": "input",
+    "question": "child（子ども）の複数形を書こう。",
+    "answer": [
+      "children"
+    ],
+    "explanation": "child の複数形は children。-s をつけない、特別な形です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-005",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "「窓を開けなさい。」を表す英文はどれ？",
+    "choices": [
+      "Open the window.",
+      "You open the window.",
+      "Opens the window.",
+      "Opening the window."
+    ],
+    "answer": "Open the window.",
+    "explanation": "命令文は主語を置かず、動詞の原形で文を始めます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-006",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "「ここで泳いではいけません。」\n(　) swim here.",
+    "choices": [
+      "Don't",
+      "Not",
+      "No",
+      "Aren't"
+    ],
+    "answer": "Don't",
+    "explanation": "「〜してはいけない」は Don't ＋ 動詞の原形 〜.",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-007",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "「サッカーをしましょう。」\n(　) play soccer.",
+    "choices": [
+      "Let's",
+      "Please",
+      "Don't",
+      "Do"
+    ],
+    "answer": "Let's",
+    "explanation": "「〜しましょう」とさそうときは Let's ＋ 動詞の原形 〜.",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-008",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "Please (　) down.",
+    "choices": [
+      "sit",
+      "sits",
+      "sitting",
+      "to sit"
+    ],
+    "answer": "sit",
+    "explanation": "Please のあとも動詞の原形です。Please sit down.（どうぞすわってください）",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-009",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "(　) color do you like?\n― I like blue.",
+    "choices": [
+      "What",
+      "Who",
+      "Where",
+      "How"
+    ],
+    "answer": "What",
+    "explanation": "What ＋ 名詞 で「何の〜」「どんな〜」。What color で「何色」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-010",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "How many brothers do you have?\n― (　)",
+    "choices": [
+      "I have two.",
+      "Yes, I do.",
+      "I have two brother.",
+      "Two brother."
+    ],
+    "answer": "I have two.",
+    "explanation": "数を答えます。I have two (brothers). Yes / No では答えません。",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-011",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "「静かにしなさい。」を表す英文はどれ？",
+    "choices": [
+      "Be quiet.",
+      "Are quiet.",
+      "Quiet is.",
+      "Is quiet."
+    ],
+    "answer": "Be quiet.",
+    "explanation": "be動詞の命令文は、原形の Be で始めます。quiet（静かな）は形容詞。",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-012",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 3,
+    "type": "order",
+    "question": "「あなたは何本のえんぴつを持っていますか。」となるように並べよう。",
+    "choices": [
+      "How",
+      "many",
+      "pencils",
+      "do",
+      "you",
+      "have"
+    ],
+    "answer": [
+      "How",
+      "many",
+      "pencils",
+      "do",
+      "you",
+      "have"
+    ],
+    "explanation": "How many ＋ 名詞の複数形 のあとに、疑問文の形（do you have）を続けます。",
+    "checked": false
+  }
+]

@@ -1,0 +1,427 @@
+[
+  {
+    "id": "sci-gas-001",
+    "subject": "sci",
+    "unit": "気体の性質",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "二酸化マンガンにオキシドール（うすい過酸化水素水）を加えると発生する気体はどれ？",
+    "choices": [
+      "酸素",
+      "二酸化炭素",
+      "水素",
+      "アンモニア"
+    ],
+    "answer": "酸素",
+    "explanation": "二酸化マンガンは、オキシドールから酸素が出るのを助けます。",
+    "checked": false
+  },
+  {
+    "id": "sci-gas-002",
+    "subject": "sci",
+    "unit": "気体の性質",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "石灰石にうすい塩酸を加えると発生する気体はどれ？",
+    "choices": [
+      "二酸化炭素",
+      "酸素",
+      "水素",
+      "ちっ素"
+    ],
+    "answer": "二酸化炭素",
+    "explanation": "石灰石や貝がらにうすい塩酸を加えると、二酸化炭素が発生します。",
+    "checked": false
+  },
+  {
+    "id": "sci-gas-003",
+    "subject": "sci",
+    "unit": "気体の性質",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "亜鉛にうすい塩酸を加えると発生する気体はどれ？",
+    "choices": [
+      "水素",
+      "酸素",
+      "二酸化炭素",
+      "アンモニア"
+    ],
+    "answer": "水素",
+    "explanation": "亜鉛や鉄などの金属にうすい塩酸を加えると水素が発生します。水素は火をつけると音を立てて燃えます。",
+    "checked": false
+  },
+  {
+    "id": "sci-gas-004",
+    "subject": "sci",
+    "unit": "気体の性質",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "石灰水を白くにごらせる気体はどれ？",
+    "choices": [
+      "二酸化炭素",
+      "酸素",
+      "水素",
+      "ちっ素"
+    ],
+    "answer": "二酸化炭素",
+    "explanation": "二酸化炭素を確かめるときは、石灰水が白くにごるかを調べます。",
+    "checked": false
+  },
+  {
+    "id": "sci-gas-005",
+    "subject": "sci",
+    "unit": "気体の性質",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "火のついた線香を入れると、線香が激しく燃える気体はどれ？",
+    "choices": [
+      "酸素",
+      "二酸化炭素",
+      "ちっ素",
+      "水素"
+    ],
+    "answer": "酸素",
+    "explanation": "酸素には、ものを燃やすはたらき（助燃性）があります。酸素自体は燃えません。",
+    "checked": false
+  },
+  {
+    "id": "sci-gas-006",
+    "subject": "sci",
+    "unit": "気体の性質",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "水にとけやすく、空気より軽い気体を集める方法はどれ？",
+    "choices": [
+      "上方置換法",
+      "下方置換法",
+      "水上置換法",
+      "どの方法でもよい"
+    ],
+    "answer": "上方置換法",
+    "explanation": "アンモニアのように水にとけやすく空気より軽い気体は、上方置換法で集めます。",
+    "checked": false
+  },
+  {
+    "id": "sci-gas-007",
+    "subject": "sci",
+    "unit": "気体の性質",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "アンモニアの性質として正しいものはどれ？",
+    "choices": [
+      "水に非常にとけやすく、鼻をさすにおいがある",
+      "水にとけにくく、においはない",
+      "石灰水を白くにごらせる",
+      "ものを激しく燃やす"
+    ],
+    "answer": "水に非常にとけやすく、鼻をさすにおいがある",
+    "explanation": "アンモニアは水に非常にとけやすく、刺激臭があります。水溶液はアルカリ性です。",
+    "checked": false
+  },
+  {
+    "id": "sci-gas-008",
+    "subject": "sci",
+    "unit": "気体の性質",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "水上置換法で集めるのに適しているのは、どんな気体？",
+    "choices": [
+      "水にとけにくい気体",
+      "水にとけやすい気体",
+      "空気より重い気体だけ",
+      "においのある気体"
+    ],
+    "answer": "水にとけにくい気体",
+    "explanation": "水上置換法は、酸素や水素のように水にとけにくい気体に使います。空気がまざりにくいのが長所です。",
+    "checked": false
+  },
+  {
+    "id": "sci-sol-001",
+    "subject": "sci",
+    "unit": "水溶液の性質",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "食塩水の「食塩」のように、液体にとけている物質を何という？",
+    "choices": [
+      "溶質",
+      "溶媒",
+      "溶液",
+      "結晶"
+    ],
+    "answer": "溶質",
+    "explanation": "とけている物質が溶質、とかしている液体が溶媒、それらが混ざった液全体が溶液です。",
+    "checked": false
+  },
+  {
+    "id": "sci-sol-002",
+    "subject": "sci",
+    "unit": "水溶液の性質",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "食塩水の「水」のように、物質をとかしている液体を何という？",
+    "choices": [
+      "溶媒",
+      "溶質",
+      "溶液",
+      "飽和"
+    ],
+    "answer": "溶媒",
+    "explanation": "溶媒が水の溶液を、水溶液といいます。",
+    "checked": false
+  },
+  {
+    "id": "sci-sol-003",
+    "subject": "sci",
+    "unit": "水溶液の性質",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "水90gに食塩10gをとかした食塩水の質量パーセント濃度は何％？（数字だけ）",
+    "answer": [
+      "10",
+      "10%",
+      "10％"
+    ],
+    "explanation": "質量パーセント濃度 ＝ 溶質の質量 ÷ 溶液の質量 ×100。10÷(90＋10)×100＝10％。",
+    "checked": false
+  },
+  {
+    "id": "sci-sol-004",
+    "subject": "sci",
+    "unit": "水溶液の性質",
+    "part": 2,
+    "level": 3,
+    "type": "input",
+    "question": "水80gに砂糖20gをとかした砂糖水の質量パーセント濃度は何％？（数字だけ）",
+    "answer": [
+      "20",
+      "20%",
+      "20％"
+    ],
+    "explanation": "溶液の質量は 80＋20＝100g。20÷100×100＝20％。水の質量（80g）でわらないよう注意。",
+    "checked": false
+  },
+  {
+    "id": "sci-sol-005",
+    "subject": "sci",
+    "unit": "水溶液の性質",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "100gの水にとける物質の最大の量を何という？",
+    "choices": [
+      "溶解度",
+      "密度",
+      "濃度",
+      "質量"
+    ],
+    "answer": "溶解度",
+    "explanation": "溶解度は物質の種類や水の温度によってちがいます。",
+    "checked": false
+  },
+  {
+    "id": "sci-sol-006",
+    "subject": "sci",
+    "unit": "水溶液の性質",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "一度とかした物質を、温度を下げるなどして再び結晶として取り出すことを何という？",
+    "choices": [
+      "再結晶",
+      "蒸留",
+      "ろ過",
+      "融解"
+    ],
+    "answer": "再結晶",
+    "explanation": "再結晶を利用すると、純粋な物質を取り出すことができます。",
+    "checked": false
+  },
+  {
+    "id": "sci-sol-007",
+    "subject": "sci",
+    "unit": "水溶液の性質",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "水溶液の特徴として正しいものはどれ？",
+    "choices": [
+      "透明で、濃さはどこも同じ",
+      "色がついていない",
+      "時間がたつと下のほうが濃くなる",
+      "にごっている"
+    ],
+    "answer": "透明で、濃さはどこも同じ",
+    "explanation": "水溶液は透明（色がついていることはある）で、時間がたっても濃さはどこも同じです。",
+    "checked": false
+  },
+  {
+    "id": "sci-sol-008",
+    "subject": "sci",
+    "unit": "水溶液の性質",
+    "part": 2,
+    "level": 3,
+    "type": "input",
+    "question": "質量パーセント濃度10％の食塩水が200gあります。この中にとけている食塩は何g？（数字だけ）",
+    "answer": [
+      "20",
+      "20g"
+    ],
+    "explanation": "溶質の質量 ＝ 溶液の質量 × 濃度。200×0.1＝20g。",
+    "checked": false
+  },
+  {
+    "id": "sci-state-001",
+    "subject": "sci",
+    "unit": "状態変化",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "物質が状態変化（固体・液体・気体の変化）をしても変わらないものはどれ？",
+    "choices": [
+      "質量",
+      "体積",
+      "密度",
+      "形"
+    ],
+    "answer": "質量",
+    "explanation": "状態変化では、粒子の数は変わらないので質量は変わりません。体積は変わります。",
+    "checked": false
+  },
+  {
+    "id": "sci-state-002",
+    "subject": "sci",
+    "unit": "状態変化",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "水が氷になると、体積はどうなる？",
+    "choices": [
+      "大きくなる",
+      "小さくなる",
+      "変わらない",
+      "0になる"
+    ],
+    "answer": "大きくなる",
+    "explanation": "多くの物質は固体になると体積が小さくなりますが、水は例外で、氷になると体積が大きくなります。",
+    "checked": false
+  },
+  {
+    "id": "sci-state-003",
+    "subject": "sci",
+    "unit": "状態変化",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "一般に、液体のろうが固体になると体積はどうなる？",
+    "choices": [
+      "小さくなる",
+      "大きくなる",
+      "変わらない",
+      "2倍になる"
+    ],
+    "answer": "小さくなる",
+    "explanation": "ろうなど多くの物質は、液体から固体になると体積が小さくなり、まん中がへこみます。",
+    "checked": false
+  },
+  {
+    "id": "sci-state-004",
+    "subject": "sci",
+    "unit": "状態変化",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "固体がとけて液体になるときの温度を何という？",
+    "choices": [
+      "融点",
+      "沸点",
+      "凝固点",
+      "密度"
+    ],
+    "answer": "融点",
+    "explanation": "氷の融点は0℃です。",
+    "checked": false
+  },
+  {
+    "id": "sci-state-005",
+    "subject": "sci",
+    "unit": "状態変化",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "液体が沸騰して気体になるときの温度を何という？",
+    "choices": [
+      "沸点",
+      "融点",
+      "氷点",
+      "平均気温"
+    ],
+    "answer": "沸点",
+    "explanation": "水の沸点は100℃です。",
+    "checked": false
+  },
+  {
+    "id": "sci-state-006",
+    "subject": "sci",
+    "unit": "状態変化",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "液体を加熱して気体にし、それを冷やして再び液体として取り出す方法を何という？",
+    "choices": [
+      "蒸留",
+      "再結晶",
+      "ろ過",
+      "融解"
+    ],
+    "answer": "蒸留",
+    "explanation": "沸点のちがいを利用して、混合物から物質を分けることができます。",
+    "checked": false
+  },
+  {
+    "id": "sci-state-007",
+    "subject": "sci",
+    "unit": "状態変化",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "水とエタノールの混合物を加熱して蒸留すると、はじめに多く出てくるのはどちら？",
+    "choices": [
+      "エタノール",
+      "水",
+      "両方同じ量",
+      "どちらも出てこない"
+    ],
+    "answer": "エタノール",
+    "explanation": "エタノールの沸点（約78℃）は水（100℃）より低いので、先に多く気体になって出てきます。",
+    "checked": false
+  },
+  {
+    "id": "sci-state-008",
+    "subject": "sci",
+    "unit": "状態変化",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "純粋な物質の融点や沸点について、正しいものはどれ？",
+    "choices": [
+      "物質によって決まっていて、量によって変わらない",
+      "量が多いほど高くなる",
+      "どの物質も同じ",
+      "加熱のしかたで変わる"
+    ],
+    "answer": "物質によって決まっていて、量によって変わらない",
+    "explanation": "融点・沸点は物質ごとに決まっているので、物質を見分ける手がかりになります。",
+    "checked": false
+  }
+]

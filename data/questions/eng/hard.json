@@ -1,0 +1,231 @@
+[
+  {
+    "id": "eng-x1-001",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 3,
+    "type": "order",
+    "question": "「あなたは何のスポーツをしますか。」となるように並べよう。",
+    "choices": [
+      "What",
+      "sport",
+      "do",
+      "you",
+      "play"
+    ],
+    "answer": [
+      "What",
+      "sport",
+      "do",
+      "you",
+      "play"
+    ],
+    "explanation": "What ＋ 名詞（sport）で「何の〜」。そのあとに疑問文の形 do you play を続けます。",
+    "checked": false
+  },
+  {
+    "id": "eng-x1-002",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 3,
+    "type": "choice",
+    "question": "Is that your bike?\n― No, it isn't. (　) is Ken's.",
+    "choices": [
+      "It",
+      "This",
+      "He",
+      "That's"
+    ],
+    "answer": "It",
+    "explanation": "すでに話題に出ている「その自転車」は It で受けます。It is Ken's.（それはケンのものです）",
+    "checked": false
+  },
+  {
+    "id": "eng-x1-003",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 3,
+    "type": "choice",
+    "question": "まちがっている英文はどれ？",
+    "choices": [
+      "I can plays tennis.",
+      "I can play tennis.",
+      "Can you play tennis?",
+      "I can't play tennis."
+    ],
+    "answer": "I can plays tennis.",
+    "explanation": "can のあとの動詞は、いつも原形。plays ではなく play です。",
+    "checked": false
+  },
+  {
+    "id": "eng-x1-004",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 3,
+    "type": "choice",
+    "question": "「あの少年はだれですか。」「彼はケンです。」を表す正しい組み合わせはどれ？",
+    "choices": [
+      "Who is that boy? ― He is Ken.",
+      "Who is that boy? ― She is Ken.",
+      "What is that boy? ― He is Ken.",
+      "Who that boy is? ― He is Ken."
+    ],
+    "answer": "Who is that boy? ― He is Ken.",
+    "explanation": "人をたずねるのは Who。少年は He で受けて答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-x1-005",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 3,
+    "type": "choice",
+    "question": "How do you spell your name?\n― (　)",
+    "choices": [
+      "K-E-N.",
+      "I'm Ken.",
+      "Yes, I do.",
+      "My name is Ken."
+    ],
+    "answer": "K-E-N.",
+    "explanation": "spell は「つづりを言う」。名前のつづりを1文字ずつ答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-x1-006",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 3,
+    "type": "order",
+    "question": "「私はピアノをひくことができません。」となるように並べよう。",
+    "choices": [
+      "I",
+      "can't",
+      "play",
+      "the piano"
+    ],
+    "answer": [
+      "I",
+      "can't",
+      "play",
+      "the piano"
+    ],
+    "explanation": "can't（can not）＋ 動詞の原形。楽器の前には the をつけます。",
+    "checked": false
+  },
+  {
+    "id": "eng-x4-001",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "Yesterday I (　) a cake for my mother.",
+    "choices": [
+      "made",
+      "make",
+      "makes",
+      "making"
+    ],
+    "answer": "made",
+    "explanation": "Yesterday（昨日）なので過去形。make の過去形は made（不規則動詞）。",
+    "checked": false
+  },
+  {
+    "id": "eng-x4-002",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "What did you eat for lunch?\n― I (　) curry.",
+    "choices": [
+      "ate",
+      "eat",
+      "eats",
+      "eated"
+    ],
+    "answer": "ate",
+    "explanation": "過去の質問なので過去形で答えます。eat の過去形は ate。",
+    "checked": false
+  },
+  {
+    "id": "eng-x4-003",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 3,
+    "type": "order",
+    "question": "「彼女はとても幸せそうに見えました。」となるように並べよう。",
+    "choices": [
+      "She",
+      "looked",
+      "very",
+      "happy"
+    ],
+    "answer": [
+      "She",
+      "looked",
+      "very",
+      "happy"
+    ],
+    "explanation": "look ＋ 形容詞 の過去形 looked。「〜に見えた」。",
+    "checked": false
+  },
+  {
+    "id": "eng-x4-004",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "Tom tried to (　) the box, but it was too heavy.",
+    "choices": [
+      "carry",
+      "carries",
+      "carried",
+      "carrying"
+    ],
+    "answer": "carry",
+    "explanation": "tried と過去形でも、to のあとは動詞の原形です。",
+    "checked": false
+  },
+  {
+    "id": "eng-x4-005",
+    "subject": "eng",
+    "unit": "Unit 9 一般動詞の過去形",
+    "part": 4,
+    "level": 3,
+    "type": "input",
+    "question": "read（読む）の過去形を書こう。",
+    "answer": [
+      "read"
+    ],
+    "explanation": "read の過去形は、つづりは同じ read。発音だけが「レッド」に変わります。",
+    "checked": false
+  },
+  {
+    "id": "eng-x4-006",
+    "subject": "eng",
+    "unit": "Unit 8 不定詞（want to / try to）・look＋形容詞",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "Do you want to play soccer after school?\n― Sorry, I (　). I have a piano lesson.",
+    "choices": [
+      "can't",
+      "don't",
+      "am not",
+      "won't play"
+    ],
+    "answer": "can't",
+    "explanation": "ピアノのレッスンがあるので「（サッカーは）できない」。Sorry, I can't. と答えるのが自然です。",
+    "checked": false
+  }
+]
