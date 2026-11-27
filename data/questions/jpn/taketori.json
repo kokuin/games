@@ -15,7 +15,7 @@
     ],
     "answer": "物語",
     "explanation": "平安時代の初めごろに書かれたとされ、「物語の出で来はじめの祖（おや）」と呼ばれます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "わかっていない",
     "explanation": "『竹取物語』の作者は、はっきりわかっていません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "今となっては昔のことだが",
     "explanation": "「今は昔、竹取の翁といふものありけり。」は物語の書き出しのきまり文句です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "おじいさん",
     "explanation": "「翁（おきな）」は年をとった男性、おじいさんのことです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "いろいろな",
     "explanation": "「よろづ」はここでは「さまざまな、いろいろな」という意味です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-006",
@@ -102,7 +102,7 @@
       "つかい"
     ],
     "explanation": "語の頭以外の「ひ」は「い」と読みます。使ひ → 使い。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-007",
@@ -120,7 +120,7 @@
     ],
     "answer": "月の都",
     "explanation": "かぐや姫は月の都の人で、最後は迎えに来た天人とともに月へ帰っていきます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-008",
@@ -138,7 +138,7 @@
     ],
     "answer": "5人",
     "explanation": "かぐや姫は5人の貴公子に、それぞれ手に入れるのがむずかしい宝物を持ってくるよう求めました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-009",
@@ -156,7 +156,7 @@
     ],
     "answer": "不死の薬（と手紙）",
     "explanation": "かぐや姫のいない世で長生きしても意味がないと、帝は手紙と不死の薬を山の頂上で焼かせました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-010",
@@ -174,6 +174,6 @@
     ],
     "answer": "富士山",
     "explanation": "物語では、たくさんの兵士（士）が山に登ったことから「ふじの山」と名づけたと書かれています。「不死（ふし）」の薬にちなむという説もあります。",
-    "checked": false
+    "checked": true
   }
 ]

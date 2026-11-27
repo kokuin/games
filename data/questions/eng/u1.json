@@ -15,7 +15,7 @@
     ],
     "answer": "are",
     "explanation": "主語が You（あなたは）のとき、be動詞は are を使います。I は am、You は are。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "like",
     "explanation": "「好きだ」は一般動詞 like。be動詞（am）と一般動詞をいっしょに使って am like としないように注意。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "am not",
     "explanation": "be動詞の否定文は、be動詞のあとに not を置きます。I am not 〜.",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "don't",
     "explanation": "一般動詞（play）の否定文は、動詞の前に don't（do not）を置きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "Are",
     "explanation": "be動詞の疑問文は、be動詞を主語の前に出します。主語が you なので Are you 〜?",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "I'm not",
     "explanation": "Are you 〜? と聞かれたら、I am で答えます。「いいえ」は No, I'm not.（I am not の短い形）",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "I do",
     "explanation": "Do you 〜? と聞かれたら、do を使って Yes, I do. / No, I don't. と答えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "Do",
     "explanation": "like は一般動詞。一般動詞の疑問文は Do を主語の前に置きます。答えにも do が使われていますね。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "I am from Tokyo.",
     "explanation": "be動詞（am）と一般動詞（like・play）は、ふつう1つの文にいっしょに使いません。「忙しくない」は I'm not busy. です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-010",
@@ -182,7 +182,7 @@
       "soccer"
     ],
     "explanation": "一般動詞の疑問文は Do ＋ 主語 ＋ 動詞 〜? の順です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-011",
@@ -205,7 +205,7 @@
       "a baseball fan"
     ],
     "explanation": "be動詞の否定文。not は am のすぐあとに置きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-012",
@@ -220,7 +220,7 @@
       "I’m"
     ],
     "explanation": "I am → I'm。a の部分をアポストロフィ（'）にかえます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-013",
@@ -235,7 +235,7 @@
       "don’t"
     ],
     "explanation": "do not → don't。o の部分をアポストロフィ（'）にかえます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-014",
@@ -253,6 +253,6 @@
     ],
     "answer": "Where are you from?",
     "explanation": "be from 〜 で「〜の出身」。疑問詞 Where を文の最初に置き、are you 〜? の順にします。",
-    "checked": false
+    "checked": true
   }
 ]

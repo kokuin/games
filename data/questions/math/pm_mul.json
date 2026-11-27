@@ -13,7 +13,7 @@
       "－12"
     ],
     "explanation": "符号がちがう2数の積は負。絶対値の積 3×4＝12 に − をつけて −12。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-mul-002",
@@ -29,7 +29,7 @@
       "＋30"
     ],
     "explanation": "同じ符号の2数の積は正。5×6＝30 なので ＋30。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-mul-003",
@@ -45,7 +45,7 @@
       "－7"
     ],
     "explanation": "−1 をかけると、符号だけが変わります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-mul-004",
@@ -61,7 +61,7 @@
       "－24"
     ],
     "explanation": "負の数が3個（奇数個）なので積は負。2×3×4＝24 で −24。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-mul-005",
@@ -79,7 +79,7 @@
     ],
     "answer": "−（負）",
     "explanation": "負の数が偶数個なら積は正、奇数個なら負になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-mul-006",
@@ -95,7 +95,7 @@
       "＋16"
     ],
     "explanation": "(−4)² は (−4)×(−4)。負×負＝正 で 16。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-mul-007",
@@ -111,7 +111,7 @@
       "－16"
     ],
     "explanation": "−4² は −(4×4) の意味。かっこがないので − は2乗されず、答えは −16。(−4)² とのちがいに注意。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-mul-008",
@@ -127,7 +127,7 @@
       "＋1"
     ],
     "explanation": "負の数が4個（偶数個）なので積は正。答えは 1。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-mul-009",
@@ -141,7 +141,7 @@
       "0"
     ],
     "explanation": "どんな数に 0 をかけても 0 です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-mul-010",
@@ -157,6 +157,6 @@
       "－3"
     ],
     "explanation": "符号がちがうので負。0.5×6＝3 で −3。",
-    "checked": false
+    "checked": true
   }
 ]

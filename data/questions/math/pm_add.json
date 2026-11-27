@@ -14,7 +14,7 @@
       "2℃"
     ],
     "explanation": "(−3)＋(＋5)＝＋2。数直線で −3 から右へ5目もり進むと ＋2 です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-002",
@@ -30,7 +30,7 @@
       "－5"
     ],
     "explanation": "符号がちがう2数の和は、絶対値の大きいほうの符号（−）をつけ、絶対値の差 8−3＝5。答えは −5。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-003",
@@ -46,7 +46,7 @@
       "－10"
     ],
     "explanation": "同じ符号の2数の和は、その符号（−）をつけ、絶対値の和 4＋6＝10。答えは −10。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-004",
@@ -60,7 +60,7 @@
       "0"
     ],
     "explanation": "絶対値が等しく符号が反対の2数の和は 0 です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-005",
@@ -76,7 +76,7 @@
       "－4"
     ],
     "explanation": "ひく数の符号を変えてたし算に直す：(＋5)＋(−9)＝−4。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-006",
@@ -92,7 +92,7 @@
       "＋5"
     ],
     "explanation": "負の数をひくことは、正の数をたすことと同じ：(−3)＋(＋8)＝＋5。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-007",
@@ -108,7 +108,7 @@
       "＋6"
     ],
     "explanation": "0−(−6)＝0＋(＋6)＝＋6。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-008",
@@ -124,7 +124,7 @@
       "＋3"
     ],
     "explanation": "正の数どうし、負の数どうしをまとめる：(＋9)＋(−6)＝＋3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-009",
@@ -140,7 +140,7 @@
       "－3"
     ],
     "explanation": "5 から 8 をひくと、0 をこえて 3 小さくなるので −3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-010",
@@ -156,7 +156,7 @@
       "－5"
     ],
     "explanation": "正の項 ＋4、負の項 −6 と −3（合わせて −9）。＋4−9＝−5。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-011",
@@ -172,7 +172,7 @@
       "－4"
     ],
     "explanation": "同じ符号なので −(1.5＋2.5)＝−4。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-012",
@@ -190,7 +190,7 @@
     ],
     "answer": "(＋4)＋(＋3)",
     "explanation": "ひき算は、ひく数の符号を変えてたし算に直せます。−(−3) は ＋(＋3)。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-013",
@@ -206,7 +206,7 @@
       "－1/3"
     ],
     "explanation": "分母が同じなので分子だけ計算：−2＋1＝−1。答えは −1/3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-add-014",
@@ -221,6 +221,6 @@
       "9℃"
     ],
     "explanation": "差は (＋4)−(−5)＝4＋5＝9℃。",
-    "checked": false
+    "checked": true
   }
 ]

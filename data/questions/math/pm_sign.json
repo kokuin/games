@@ -15,7 +15,7 @@
     ],
     "answer": "−5",
     "explanation": "0より小さい数は負の数。0より5小さい数は −5 です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-sign-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "−300円",
     "explanation": "収入と支出は反対の性質の量。収入を＋で表すなら、支出は−で表します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-sign-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "3",
     "explanation": "絶対値は、数直線上で原点（0）からの距離。符号をとった数になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-sign-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "−5 ＜ −2",
     "explanation": "負の数は、絶対値が大きいほど小さい。−5 は −2 より左にあるので小さい数です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-sign-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "−7",
     "explanation": "数直線でいちばん左にある数がいちばん小さい。負の数では絶対値が大きい −7 です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-sign-006",
@@ -103,7 +103,7 @@
       "－4"
     ],
     "explanation": "原点からの距離が4の数は ＋4 と −4。負の数は −4 です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-sign-007",
@@ -121,7 +121,7 @@
     ],
     "answer": "＋3",
     "explanation": "数直線では、原点より右が正の数、左が負の数です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-sign-008",
@@ -139,7 +139,7 @@
     ],
     "answer": "−2km",
     "explanation": "北と南は反対の向き。北を＋で表すなら、南は−で表します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-sign-009",
@@ -155,7 +155,7 @@
       "7つ"
     ],
     "explanation": "−3, −2, −1, 0, ＋1, ＋2, ＋3 の7つ。0 をわすれないように。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-pm-sign-010",
@@ -173,6 +173,6 @@
     ],
     "answer": "−3 ＜ −2.5",
     "explanation": "負の数は絶対値が大きいほど小さい。3 は 2.5 より大きいので、−3 のほうが小さい数です。",
-    "checked": false
+    "checked": true
   }
 ]

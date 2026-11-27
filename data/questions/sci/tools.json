@@ -20,7 +20,7 @@
       "空気調節ねじを開いて青い炎にする"
     ],
     "explanation": "ガスを出してから火を近づけるのではなく、火を近づけてからガス調節ねじを開きます。最後に空気の量で炎を調節します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-002",
@@ -38,7 +38,7 @@
     ],
     "answer": "青色",
     "explanation": "空気の量がちょうどよいと、青い炎になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-003",
@@ -56,7 +56,7 @@
     ],
     "answer": "空気が足りないので、空気調節ねじを開く",
     "explanation": "オレンジ色（赤っぽい）の炎は空気不足。ガス調節ねじは動かさず、空気調節ねじだけを開きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-004",
@@ -74,7 +74,7 @@
     ],
     "answer": "空気調節ねじ",
     "explanation": "火を消すときは、つけたときと逆の順。空気調節ねじ → ガス調節ねじ → コック → 元栓 の順に閉めます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-005",
@@ -92,7 +92,7 @@
     ],
     "answer": "液面のいちばん低いところを、真横から読む",
     "explanation": "水面はへこんでいるので、そのいちばん低いところを、目の高さを液面に合わせて読みます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-006",
@@ -110,7 +110,7 @@
     ],
     "answer": "10分の1まで",
     "explanation": "最小目もりの10分の1まで目分量で読みます。たとえば最小目もりが1mLなら、0.1mLまで読みます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-007",
@@ -128,7 +128,7 @@
     ],
     "answer": "針が左右に等しくふれるように、調節ねじで調節する",
     "explanation": "水平な台に置き、何ものせないときに針が左右に等しくふれるよう調節してから使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-008",
@@ -146,7 +146,7 @@
     ],
     "answer": "重い分銅から順にのせる",
     "explanation": "少し重そうな分銅から順にのせ、重すぎたら次に軽い分銅にかえていきます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-009",
@@ -164,7 +164,7 @@
     ],
     "answer": "ピンセット",
     "explanation": "手でさわると、あせやよごれで分銅の質量が変わってしまうので、ピンセットを使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-010",
@@ -182,7 +182,7 @@
     ],
     "answer": "ルーペを目に近づけて持ち、花を前後に動かしてピントを合わせる",
     "explanation": "ルーペは目に近づけて持ち、見るものを動かしてピントを合わせます。見るものが動かせないときは、顔を前後に動かします。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-011",
@@ -200,7 +200,7 @@
     ],
     "answer": "太陽を見る",
     "explanation": "ルーペで太陽を見ると、目をいためてしまいます。絶対にやめましょう。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-012",
@@ -218,7 +218,7 @@
     ],
     "answer": "人のいない方",
     "explanation": "液体が急にふき出すことがあるので、口は人のいない方に向けます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-013",
@@ -236,7 +236,7 @@
     ],
     "answer": "手で軽くあおいでかぐ",
     "explanation": "有害な気体が出ることもあるので、直接かがず、手であおいで少しだけかぎます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-014",
@@ -254,7 +254,7 @@
     ],
     "answer": "保護眼鏡",
     "explanation": "薬品や熱い液体が目に入らないよう、保護眼鏡（安全めがね）を着けます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-015",
@@ -272,7 +272,7 @@
     ],
     "answer": "風袋（ふうたい）を引く",
     "explanation": "容器をのせてから表示を0にすると、中に入れたものの質量だけをはかれます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-tools-016",
@@ -290,6 +290,6 @@
     ],
     "answer": "1 cm³",
     "explanation": "1 mL ＝ 1 cm³。1 L ＝ 1000 mL です。",
-    "checked": false
+    "checked": true
   }
 ]

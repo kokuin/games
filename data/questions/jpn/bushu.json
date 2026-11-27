@@ -15,7 +15,7 @@
     ],
     "answer": "さんずい",
     "explanation": "さんずい（氵）は水に関係のある漢字につく部首です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "にんべん",
     "explanation": "にんべん（亻）は人に関係のある漢字につく部首です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "ごんべん",
     "explanation": "ごんべん（言）は言葉に関係のある漢字につく部首です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "しんにょう（しんにゅう）",
     "explanation": "しんにょう（辶）は、道や進むことに関係のある漢字につく部首です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "おおがい",
     "explanation": "おおがい（頁）は、頭や顔に関係のある漢字につく部首です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "りっとう",
     "explanation": "りっとう（刂）は、刀や切ることに関係のある漢字につく部首です。「刻印」の「刻」もりっとうです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "こざとへん",
     "explanation": "左側にある「阝」はこざとへん。同じ形でも右側にあるとおおざとになります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "おおざと",
     "explanation": "右側にある「阝」はおおざと。村や地域に関係のある漢字につきます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "こころ",
     "explanation": "こころ（心）は、気持ちに関係のある漢字につく部首です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-010",
@@ -177,6 +177,6 @@
     ],
     "answer": "漢字の上の部分",
     "explanation": "上が「かんむり」、下が「あし」、左が「へん」、右が「つくり」です。",
-    "checked": false
+    "checked": true
   }
 ]

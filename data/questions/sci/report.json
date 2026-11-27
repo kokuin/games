@@ -15,7 +15,7 @@
     ],
     "answer": "仮説",
     "explanation": "仮説を立ててから実験し、結果が仮説どおりだったかを考察します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-report-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "考察",
     "explanation": "「結果」は起こったこと、「考察」はそこから考えたこと。この2つを分けて書くのが大切です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-report-003",
@@ -58,7 +58,7 @@
       "考察"
     ],
     "explanation": "何を調べるか（目的）→ 予想（仮説）→ どうやったか（方法）→ 何が起きたか（結果）→ わかったこと（考察）の順です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-report-004",
@@ -76,7 +76,7 @@
     ],
     "answer": "実験で実際に起こったことや、はかった値",
     "explanation": "結果には、事実だけを書きます。考えたことは考察に書きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-report-005",
@@ -94,7 +94,7 @@
     ],
     "answer": "対照実験",
     "explanation": "変える条件を1つにしぼると、結果のちがいがその条件によるものだとわかります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-report-006",
@@ -112,7 +112,7 @@
     ],
     "answer": "グラフにする",
     "explanation": "表やグラフにすると、数値の変化やきまりが見つけやすくなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-report-007",
@@ -130,7 +130,7 @@
     ],
     "answer": "結果をそのまま記録し、理由を考察する",
     "explanation": "予想とちがう結果にも、大切な発見があります。事実はそのまま記録しましょう。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-report-008",
@@ -148,7 +148,7 @@
     ],
     "answer": "結果の信頼性を高めるため",
     "explanation": "1回だけだと、たまたまの失敗やずれが入ることがあります。くり返すことで確かな結果になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-report-009",
@@ -166,7 +166,7 @@
     ],
     "answer": "自分で変化させた量（変えた条件）",
     "explanation": "ふつう、横軸に変化させた量、縦軸にその結果変わった量をとります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-report-010",
@@ -184,7 +184,7 @@
     ],
     "answer": "細い線ではっきりかき、影はつけない",
     "explanation": "スケッチは、観察するものだけを、細い線ではっきりとかきます。影や線の重ねがきはしません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-report-011",
@@ -202,7 +202,7 @@
     ],
     "answer": "何を調べるための実験か",
     "explanation": "目的には「〜を調べる」のように、実験で明らかにしたいことを書きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-report-012",
@@ -220,6 +220,6 @@
     ],
     "answer": "値が何を表しているのか分からなくなる",
     "explanation": "「5」だけでは 5cm なのか 5g なのか分かりません。値には必ず単位をつけます。",
-    "checked": false
+    "checked": true
   }
 ]

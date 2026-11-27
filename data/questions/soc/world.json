@@ -15,7 +15,7 @@
     ],
     "answer": "ユーラシア大陸",
     "explanation": "ユーラシア大陸はアジアとヨーロッパをふくむ、世界でいちばん大きい大陸です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "太平洋",
     "explanation": "三大洋は太平洋・大西洋・インド洋。いちばん大きいのは太平洋です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "グリーンランド",
     "explanation": "グリーンランドは世界最大の島で、大陸ではありません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "3：7",
     "explanation": "地球の表面のおよそ7割は海。「水の惑星」と呼ばれる理由です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "赤道",
     "explanation": "赤道を0度として、北を北緯、南を南緯で表します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "ロンドン",
     "explanation": "本初子午線は、イギリスのロンドンにある旧グリニッジ天文台を通ります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "北緯90度",
     "explanation": "緯度は赤道の0度から、北極点・南極点の90度まであります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "0度から180度",
     "explanation": "本初子午線（0度）から東へ東経180度、西へ西経180度まで。東経180度と西経180度は同じ経線です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "緯度が高い地域ほど、面積が大きく表される",
     "explanation": "メルカトル図法は角度が正しく航海に便利ですが、高緯度ほど実際より大きく表されます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-010",
@@ -177,7 +177,7 @@
     ],
     "answer": "正距方位図法",
     "explanation": "正距方位図法は、中心の地点からの距離と方位が正しい地図で、航空図などに使われます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-011",
@@ -195,7 +195,7 @@
     ],
     "answer": "南極州",
     "explanation": "6つの州は、アジア・ヨーロッパ・アフリカ・北アメリカ・南アメリカ・オセアニアです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-012",
@@ -213,7 +213,7 @@
     ],
     "answer": "内陸国",
     "explanation": "モンゴルやスイスなどが内陸国です。日本のように周りを海に囲まれた国は島国（海洋国）といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-013",
@@ -231,7 +231,7 @@
     ],
     "answer": "ロシア",
     "explanation": "ロシアはユーラシア大陸の北部に広がる、世界最大の国です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-014",
@@ -249,7 +249,7 @@
     ],
     "answer": "バチカン市国",
     "explanation": "バチカン市国はイタリアのローマ市内にある、世界でいちばん小さい国です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-015",
@@ -267,7 +267,7 @@
     ],
     "answer": "アフリカ州",
     "explanation": "アフリカでは、かつてヨーロッパの国々が植民地を分けるときに緯線や経線で境界を決めたため、まっすぐな国境が多く残っています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-016",
@@ -285,6 +285,6 @@
     ],
     "answer": "アフリカ大陸",
     "explanation": "赤道はアフリカ大陸の中央部や、南アメリカ大陸の北部を通ります。",
-    "checked": false
+    "checked": true
   }
 ]

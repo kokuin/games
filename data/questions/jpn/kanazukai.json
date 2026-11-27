@@ -11,7 +11,7 @@
       "いう"
     ],
     "explanation": "語の頭以外の「ふ」は「う」と読みます。いふ → いう。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kana-002",
@@ -25,7 +25,7 @@
       "おかし"
     ],
     "explanation": "「を」は「お」と読みます。をかし → おかし（趣がある、の意味）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kana-003",
@@ -39,7 +39,7 @@
       "なお"
     ],
     "explanation": "語の頭以外の「ほ」は「お」と読みます。なほ → なお。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kana-004",
@@ -53,7 +53,7 @@
       "あわれ"
     ],
     "explanation": "語の頭以外の「は」は「わ」と読みます。あはれ → あわれ。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kana-005",
@@ -67,7 +67,7 @@
       "いる"
     ],
     "explanation": "「ゐ」は「い」と読みます。ゐる → いる。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kana-006",
@@ -81,7 +81,7 @@
       "こえ"
     ],
     "explanation": "「ゑ」は「え」と読みます。こゑ → こえ（声）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kana-007",
@@ -95,7 +95,7 @@
       "ちょうちょう"
     ],
     "explanation": "「てふ」は「ちょう」と読みます。てふてふ → ちょうちょう（蝶々）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kana-008",
@@ -109,7 +109,7 @@
       "ようよう"
     ],
     "explanation": "「やう」は「よう」と読みます。やうやう → ようよう（だんだん）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kana-009",
@@ -123,7 +123,7 @@
       "もうす"
     ],
     "explanation": "「まう」は「もう」と読みます。まうす → もうす（申す）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kana-010",
@@ -141,7 +141,7 @@
     ],
     "answer": "わ・い・う・え・お",
     "explanation": "たとえば「いふ」は「いう」、「あはれ」は「あわれ」と読みます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kana-011",
@@ -155,7 +155,7 @@
       "よろず"
     ],
     "explanation": "「づ」は「ず」と書きます。よろづ → よろず。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kana-012",
@@ -173,6 +173,6 @@
     ],
     "answer": "けふ",
     "explanation": "「けふ」は「きょう（今日）」の歴史的仮名遣いです。",
-    "checked": false
+    "checked": true
   }
 ]

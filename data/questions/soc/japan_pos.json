@@ -15,7 +15,7 @@
     ],
     "answer": "北緯35度",
     "explanation": "日本はおよそ北緯20度〜46度の間にあり、東京は北緯35度くらいです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "太平洋",
     "explanation": "日本の東には太平洋、西には日本海や東シナ海が広がっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "約38万km²",
     "explanation": "日本の面積はおよそ38万km²です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "排他的経済水域",
     "explanation": "領域は領土・領海・領空。排他的経済水域は、水産資源や鉱産資源を自分の国のものにできる海域で、領域ではありません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "東経135度",
     "explanation": "日本の標準時子午線は東経135度で、兵庫県明石市などを通ります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "15度",
     "explanation": "地球は24時間で360度回るので、360÷24＝15。経度15度で1時間の時差です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-007",
@@ -120,7 +120,7 @@
       "9時間"
     ],
     "explanation": "経度の差は135度。135÷15＝9時間です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-008",
@@ -138,7 +138,7 @@
     ],
     "answer": "1月1日の午前1時",
     "explanation": "東にある日本のほうが時刻が進んでいます。ロンドンは日本より9時間おそいので、午前10時−9時間＝午前1時。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-009",
@@ -156,7 +156,7 @@
     ],
     "answer": "日付を1日進める",
     "explanation": "日付変更線の西側（日本側）のほうが日付が先に進んでいるので、西へこえるときは1日進めます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-010",
@@ -171,7 +171,7 @@
       "47都道府県"
     ],
     "explanation": "1都（東京都）・1道（北海道）・2府（大阪府・京都府）・43県で、合わせて47です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-011",
@@ -189,7 +189,7 @@
     ],
     "answer": "沖ノ鳥島",
     "explanation": "南のはしは沖ノ鳥島（東京都）。西は与那国島、東は南鳥島、北は択捉島です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-012",
@@ -207,7 +207,7 @@
     ],
     "answer": "島が波にけずられてなくなると、周りの排他的経済水域を失うから",
     "explanation": "沖ノ鳥島の周りには、日本の国土面積より広い排他的経済水域があります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-013",
@@ -225,7 +225,7 @@
     ],
     "answer": "200海里",
     "explanation": "排他的経済水域は200海里（約370km）まで。領海は12海里までです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-014",
@@ -243,7 +243,7 @@
     ],
     "answer": "12海里",
     "explanation": "日本の領海は、海岸線から12海里（約22km）までです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-015",
@@ -261,7 +261,7 @@
     ],
     "answer": "佐渡島",
     "explanation": "北方領土は、択捉島・国後島・色丹島・歯舞群島。佐渡島は新潟県の島です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-016",
@@ -279,7 +279,7 @@
     ],
     "answer": "愛知県（名古屋市）",
     "explanation": "愛知県の県庁所在地は名古屋市。県名と県庁所在地名がちがう例です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-017",
@@ -297,7 +297,7 @@
     ],
     "answer": "長野県",
     "explanation": "三重県・滋賀県は近畿地方、山口県は中国・四国地方です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-japan-018",
@@ -315,6 +315,6 @@
     ],
     "answer": "南鳥島",
     "explanation": "東のはしは南鳥島（東京都）です。",
-    "checked": false
+    "checked": true
   }
 ]

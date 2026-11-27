@@ -15,7 +15,7 @@
     ],
     "answer": "This is",
     "explanation": "近くのものは This（これ）、遠くのものは That（あれ）を使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u2-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "This",
     "explanation": "人を紹介するときは「こちらは〜です」の意味で This is 〜. を使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u2-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "She",
     "explanation": "女の子（girl）のことは She で受けて答えます。男の子なら He です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u2-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "It",
     "explanation": "What is this [that]? と聞かれたら、答えるときは It is 〜. を使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u2-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "it isn't",
     "explanation": "Is this 〜? の答えも it を使います。「いいえ」は No, it isn't.（it is not）",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u2-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "He is a teacher.",
     "explanation": "主語が He（彼は）のとき、be動詞は is。1人の先生なので a teacher と a をつけます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u2-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "run",
     "explanation": "can のあとの動詞は、いつも原形（もとの形）です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u2-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "Can",
     "explanation": "「〜できますか」は Can を主語の前に出します。答えにも can を使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u2-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "play",
     "explanation": "can't（can not）のあとも動詞は原形。主語が Ken でも plays にはしません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u2-010",
@@ -177,7 +177,7 @@
     ],
     "answer": "By bike.",
     "explanation": "How は「どうやって」。来る方法を聞いているので By bike.（自転車で）と答えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u2-011",
@@ -195,7 +195,7 @@
     ],
     "answer": "I play tennis.",
     "explanation": "「日曜日に何をしますか」と聞かれているので、することを答えます。疑問詞の疑問文には Yes / No で答えません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u2-012",
@@ -218,6 +218,6 @@
       "fast"
     ],
     "explanation": "主語 ＋ can ＋ 動詞の原形。fast（速く）は動詞のあとに置きます。",
-    "checked": false
+    "checked": true
   }
 ]

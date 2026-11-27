@@ -15,7 +15,7 @@
     ],
     "answer": "g",
     "explanation": "G の小文字は g。q や j、p と形が似ているので注意しましょう。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "文の最初の文字は大文字で書く",
     "explanation": "文の最初は大文字、単語の間は1文字分あける、文の最後にはピリオド（.）やクエスチョンマーク（?）をつけます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "文のどこにあっても大文字",
     "explanation": "「私は」の I は、文の途中でもいつも大文字で書きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-004",
@@ -74,7 +74,7 @@
       "g"
     ],
     "explanation": "a b c d e f g …。アルファベットの順番は、辞書を引くときにも使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-005",
@@ -92,7 +92,7 @@
     ],
     "answer": "?（クエスチョンマーク）",
     "explanation": "疑問文の最後には ? をつけます。ふつうの文はピリオド（.）で終わります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-006",
@@ -110,6 +110,6 @@
     ],
     "answer": "Nice to meet you, too.",
     "explanation": "「こちらこそ、はじめまして」は Nice to meet you, too. too は「〜も」の意味です。",
-    "checked": false
+    "checked": true
   }
 ]
