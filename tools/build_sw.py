@@ -14,7 +14,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PATTERNS = ["index.html", "manifest.json", "css/*.css", "js/*.js",
-            "data/**/*.json", "data/**/*.txt", "assets/icons/*.png"]
+            "data/**/*.json", "data/**/*.txt", "assets/icons/*.png",
+            "assets/enemies/*.webp"]
 
 
 def main():

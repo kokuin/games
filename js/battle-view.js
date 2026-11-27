@@ -11,8 +11,7 @@ export function setup(enemy, st, g) {
   root.innerHTML =
     `<div class="bt-top"><span class="bt-ename">${escapeHtml(enemy.name)}${enemy.boss ? '<small>BOSS</small>' : ''}</span>` +
     `<div class="bt-hp enemy"><i id="bt-ehp"></i></div></div>` +
-    `<div class="bt-stage"><div id="bt-sprite" class="bt-sprite ${escapeHtml(enemy.look || 'uro')}">` +
-    `<span class="eye l"></span><span class="eye r"></span><span class="mouth"></span></div>` +
+    `<div class="bt-stage">${sprite(enemy)}` +
     `<div id="bt-kanpa" class="bt-kanpa">看破</div><div id="bt-float" class="bt-float"></div></div>` +
     `<div id="bt-msg" class="bt-msg"><div class="bt-speaker"></div><div class="bt-text"></div><div class="bt-next">▼</div></div>` +
     `<div class="bt-me"><div class="bt-me-head"><span>${escapeHtml(g.names.hero || '')}</span><span id="bt-php-num"></span></div>` +
@@ -25,6 +24,16 @@ export function setup(enemy, st, g) {
     el[id] = document.getElementById(id);
   }
   update(st, g);
+}
+
+/** 敵の姿：image があれば絵、なければ look の影絵 */
+function sprite(enemy) {
+  if (enemy.image) {
+    return `<div id="bt-sprite" class="bt-sprite pic${enemy.boss ? ' boss' : ''}">` +
+      `<img src="${escapeHtml(enemy.image)}" alt="" draggable="false" decoding="async"></div>`;
+  }
+  return `<div id="bt-sprite" class="bt-sprite ${escapeHtml(enemy.look || 'uro')}">` +
+    `<span class="eye l"></span><span class="eye r"></span><span class="mouth"></span></div>`;
 }
 
 export function update(st, g) {

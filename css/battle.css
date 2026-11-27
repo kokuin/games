@@ -194,3 +194,30 @@
 .bt-sprite.rival .eye.r { right: 32%; }
 .bt-sprite.rival .mouth { display: none; }
 .bt-text { white-space: pre-wrap; }
+
+/* 敵の絵（data/enemies.json の image）。ふちを闇に溶かして、霧の背景になじませる */
+.bt-sprite.pic {
+  width: auto;
+  height: min(34vh, 260px);
+  aspect-ratio: 3 / 4;
+  filter: drop-shadow(0 0 16px rgba(200, 20, 60, 0.35));
+  animation: picBreath 5s ease-in-out infinite;
+}
+.bt-sprite.pic.boss { height: min(40vh, 320px); }
+.bt-sprite.pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
+  mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
+}
+@keyframes picBreath { 50% { transform: scale(1.025); } }
+.bt-sprite.pic.glare { filter: brightness(1.35) drop-shadow(0 0 18px #ff1744) drop-shadow(0 0 34px #ff1744); }
+@media (max-height: 680px) {
+  .bt-sprite.pic { height: min(28vh, 200px); }
+  .bt-sprite.pic.boss { height: min(32vh, 230px); }
+}
