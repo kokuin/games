@@ -243,3 +243,21 @@
 }
 @keyframes libFloat { 50% { transform: perspective(300px) rotateX(18deg) translateY(-8px); } }
 @media (prefers-reduced-motion: reduce) { .bg-moon_library::before { animation: none; } }
+
+/* ===== 第3章 ===== */
+/* 試験場：大広間の下に並ぶ机と、天井の大きな紋 */
+.bg-exam_hall {
+  background:
+    radial-gradient(circle at 50% 12%, transparent 0 60px, rgba(220, 60, 90, 0.35) 62px 64px, transparent 66px 92px, rgba(220, 60, 90, 0.25) 94px 95px, transparent 97px),
+    radial-gradient(ellipse 70% 40% at 50% 10%, rgba(255, 210, 150, 0.18), transparent 70%),
+    linear-gradient(180deg, #130b10 0%, #1a1016 50%, #0b0709 100%);
+}
+.bg-exam_hall::before { /* 並んだ机 */
+  left: -10%; right: -10%; bottom: 0; height: 45%;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 30px, rgba(70, 45, 35, 0.9) 30px 38px),
+    repeating-linear-gradient(90deg, transparent 0 24px, rgba(30, 20, 18, 0.9) 24px 64px);
+  transform: perspective(240px) rotateX(38deg);
+  transform-origin: bottom;
+  opacity: 0.85;
+}

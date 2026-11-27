@@ -92,6 +92,11 @@ export function parse(text, file) {
         const mm = arg.match(/^(\S+)(?:\s*(?:->|→)\s*(\S+)\s*[\/／]\s*(\S+))?$/);
         if (!mm) { err(ln, '@quiz の書き方が読めません'); continue; }
         cur.cmds.push({ type: 'quiz', name: mm[1], ok: mm[2] || null, ng: mm[3] || null, ln });
+      } else if (cmd === 'exam') {
+        // @exam 部 問題数 合格数 -> 合格の場面 / 不合格の場面
+        const mm = arg.match(/^(\d+)\s+(\d+)\s+(\d+)\s*(?:->|→)\s*(\S+)\s*[\/／]\s*(\S+)$/);
+        if (!mm) { err(ln, '@exam は「@exam 部 問題数 合格数 -> 合格の場面 / 不合格の場面」と書きます'); continue; }
+        cur.cmds.push({ type: 'exam', part: +mm[1], count: +mm[2], pass: +mm[3], ok: mm[4], ng: mm[5], ln });
       } else if (cmd === 'battle') {
         // @battle 敵のid　または　@battle 敵のid -> 勝ったとき / 負けたとき
         const mm = arg.match(/^(\S+)(?:\s*(?:->|→)\s*(\S+)(?:\s*[\/／]\s*(\S+))?)?$/);
@@ -168,6 +173,10 @@ export function validate({ deadIds, quizNames, enemyExists, bgNames, bgmNames, s
       if (c.type === 'fx' && !fxNames.includes(c.arg)) bad(`演出「${c.arg}」はありません`);
       if (c.type === 'wait' && !isNum(c.arg)) bad('@wait のあとはミリ秒の数字です');
       if (c.type === 'end' && c.next && !has(c.next)) bad(`次の章の場面「${c.next}」がありません`);
+      if (c.type === 'exam') {
+        if (!has(c.ok)) bad(`飛び先「${c.ok}」がありません`);
+        if (!has(c.ng)) bad(`飛び先「${c.ng}」がありません`);
+      }
       if (c.type === 'battle') {
         if (!enemyExists(c.name)) bad(`敵「${c.name}」が data/enemies.json にありません`);
         if (c.win && !has(c.win)) bad(`飛び先「${c.win}」がありません`);

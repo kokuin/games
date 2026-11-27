@@ -94,6 +94,35 @@
       "bgm": "tension"
     },
     {
+      "id": "exam_shade",
+      "name": "試験官の影",
+      "look": "shade",
+      "hp": 110,
+      "atk": 13,
+      "weak": "random",
+      "part": 2,
+      "boss": false,
+      "recLv": 3,
+      "taunts": "shade",
+      "intro": "試験場の床の紋から、黒い人影が立ちあがった。実技試験の相手だ。",
+      "bgm": "tension"
+    },
+    {
+      "id": "rival_exam",
+      "name": "{ライバル}",
+      "look": "rival",
+      "hp": 170,
+      "atk": 16,
+      "weak": null,
+      "part": 2,
+      "boss": true,
+      "timeLimit": 30,
+      "recLv": 4,
+      "taunts": "rival_exam",
+      "intro": "試験場の中央で、{ライバル}が五色の紋をまとった右腕をかまえた。手加減する気は、まるでないらしい。",
+      "bgm": "tension"
+    },
+    {
       "id": "training_shade",
       "name": "修練の影",
       "look": "shade",

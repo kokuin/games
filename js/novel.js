@@ -9,6 +9,7 @@ import * as battle from './battle.js';
 import * as training from './training.js';
 import * as growth from './growth.js';
 import * as Q from './questions.js';
+import * as exam from './exam.js';
 import { charDelay } from './settings.js';
 import { $, showScreen, sleep, anyOverlayOpen, openOverlay, toast, escapeHtml, armAfter } from './ui.js';
 
@@ -229,6 +230,18 @@ async function exec(c, g, my) {
       await doDead(e.deadId || 'dead_battle', my);
       return 'stop';
     }
+    case 'exam': {
+      setSkip(false);
+      el.box.classList.add('hidden');
+      const r = await exam.run(c.part, c.count, c.pass);
+      el.box.classList.remove('hidden');
+      if (my !== token) return 'stop';
+      g.flags['試験点'] = r.score;
+      if (r.skipped) {
+        await showText({ speaker: '', text: '（確認済みの問題がないため、試験は省略されました）', system: true }, my);
+      }
+      return { goto: r.passed ? c.ok : c.ng };
+    }
     case 'train': {
       // 物語の途中で修行へ。終わったら次の行から続ける（自動では保存しない）
       setSkip(false);
@@ -267,7 +280,9 @@ export function fill(s) {
     .replaceAll('{ライバル}', g.names.rival || '？？？')
     .replaceAll('{特異}', g.tokui ? SYSTEMS[g.tokui].name : '？？？')
     .replaceAll('{弱点}', SYSTEMS[growth.weakest(g)].name)
-    .replaceAll('{基礎力}', String(growth.baseLevel(g)));
+    .replaceAll('{基礎力}', String(growth.baseLevel(g)))
+    // そのほかの {名前} は、同じ名前のフラグの値（例：{試験点}）
+    .replace(/\{([^{}\s]+)\}/g, (m, k) => (k in g.flags ? String(g.flags[k]) : m));
 }
 
 function showText(c, my) {
