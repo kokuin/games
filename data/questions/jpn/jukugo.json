@@ -15,7 +15,7 @@
     ],
     "answer": "意味が反対（対）になる漢字の組み合わせ",
     "explanation": "「強い」と「弱い」は反対の意味。同じ形に「高低」「明暗」「上下」などがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-juku-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "似た意味の漢字の組み合わせ",
     "explanation": "「増える」と「加わる」は似た意味。同じ形に「岩石」「道路」「停止」などがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-juku-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "上の漢字が下の漢字を修飾する",
     "explanation": "「深い→海」で、上が下をくわしくしています。同じ形に「青空」「前進」「急行」などがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-juku-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "下の漢字が上の漢字の目的・対象を表す",
     "explanation": "「書を読む」と、下から上に「〜を…する」と読めます。同じ形に「登山」「乗車」「消火」などがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-juku-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "主語と述語の関係",
     "explanation": "「国が営む」と、「〜が…する」の関係になっています。同じ形に「日没」「地震」「人造」などがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-juku-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "上に打ち消しの意味の漢字がつく",
     "explanation": "「不・無・非・未」が上について、下の漢字の意味を打ち消しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-juku-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "下に意味をそえる漢字がつく",
     "explanation": "「化・的・性・然」などが下について、意味をそえています。同じ形に「酸性」「知的」「自然」などがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-juku-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "岩石",
     "explanation": "「岩」も「石」も似た意味。「高低」は反対の意味、「登山」は〜を…する、「日没」は主語と述語の関係です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-juku-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "乗車",
     "explanation": "「車に乗る」。「停止」は似た意味、「前進」は修飾、「明暗」は反対の意味の組み合わせです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-juku-010",
@@ -177,7 +177,7 @@
     ],
     "answer": "未",
     "explanation": "「まだ〜していない」という意味の「未」をつけて「未完成」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-juku-011",
@@ -195,7 +195,7 @@
     ],
     "answer": "非",
     "explanation": "「非常識（じょうしきがないこと）」。「非」は「〜ではない」という意味をそえます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-juku-012",
@@ -213,6 +213,6 @@
     ],
     "answer": "主語と述語の関係",
     "explanation": "「地が震える」と、「〜が…する」の関係になっています。",
-    "checked": false
+    "checked": true
   }
 ]

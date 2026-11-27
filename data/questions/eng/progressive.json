@@ -15,7 +15,7 @@
     ],
     "answer": "am reading",
     "explanation": "「今〜している」は現在進行形 be動詞 ＋ 動詞の ing形。主語 I なので am reading。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "are running",
     "explanation": "children（子どもたち）は複数なので be動詞は are。run の ing形は n を重ねて running。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "Is",
     "explanation": "現在進行形の疑問文は be動詞を主語の前に出します。主語 he なので Is。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-004",
@@ -63,7 +63,7 @@
     "question": "swim の ing形を書こう。",
     "answer": "swimming",
     "explanation": "「短い母音 ＋ 子音字」で終わる動詞は、最後の子音字を重ねて ing をつけます。swim → swimming。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-005",
@@ -75,7 +75,7 @@
     "question": "make の ing形を書こう。",
     "answer": "making",
     "explanation": "e で終わる動詞は、e をとって ing をつけます。make → making。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-006",
@@ -93,7 +93,7 @@
     ],
     "answer": "I'm cooking dinner.",
     "explanation": "「何をしているの？」と聞かれているので、現在進行形で「〜しています」と答えます。Yes / No では答えません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-007",
@@ -111,7 +111,7 @@
     ],
     "answer": "like",
     "explanation": "like（好きだ）、know（知っている）、want（ほしい）などの「状態」を表す動詞は、ふつう進行形にしません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-008",
@@ -136,6 +136,6 @@
       "now"
     ],
     "explanation": "主語 ＋ be動詞 ＋ ing形 のあとに「場所」「時」の順で続けます。",
-    "checked": false
+    "checked": true
   }
 ]

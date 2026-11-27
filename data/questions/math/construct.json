@@ -15,7 +15,7 @@
     ],
     "answer": "定規とコンパス",
     "explanation": "作図では、定規（線をひくだけ。目もりは使わない）とコンパスだけを使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-cons-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "PA ＝ PB",
     "explanation": "垂直二等分線上の点は、線分の両はしA・Bから等しい距離にあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-cons-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "等しい",
     "explanation": "角の二等分線上の点は、角の2辺から等しい距離にあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-cons-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "垂直二等分線",
     "explanation": "線分ABの垂直二等分線とABの交点が、ABの中点です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-cons-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "直線OAをひき、点Aを通るOAの垂線をひく",
     "explanation": "接線は接点を通る半径に垂直なので、半径OAに点Aで垂直な直線をひけば接線になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-cons-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "正三角形をかいて60°の角をつくり、その角の二等分線をひく",
     "explanation": "正三角形の1つの角は60°。その二等分線で30°ができます。90°の二等分線は45°です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-cons-007",
@@ -126,7 +126,7 @@
       "2つの円の交点を直線で結ぶ"
     ],
     "explanation": "A・Bを中心に同じ半径の円（ABの半分より大きい半径）をかき、2つの交点を結びます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-cons-008",
@@ -147,6 +147,6 @@
       "半直線OPをひく"
     ],
     "explanation": "頂点Oから等しい距離の点A・Bをとり、A・Bから等しい距離の点Pを求めて、OとPを結びます。",
-    "checked": false
+    "checked": true
   }
 ]

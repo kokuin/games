@@ -15,7 +15,7 @@
     ],
     "answer": "音源（発音体）",
     "explanation": "たいこやギターの弦のように、振動して音を出しているものを音源（発音体）といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "真空中",
     "explanation": "音は、物体の振動が空気・水・金属などを伝わって届きます。何もない真空中では伝わりません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "約340 m/s",
     "explanation": "空気中の音の速さは秒速約340m。約30万km/sは光の速さです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-004",
@@ -66,7 +66,7 @@
       "1360m"
     ],
     "explanation": "光はほとんど一瞬で届くので、音が4秒かかったと考えます。340 × 4 ＝ 1360m。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-005",
@@ -81,7 +81,7 @@
       "340m"
     ],
     "explanation": "音は壁まで行って帰ってくるので、2秒で 340 × 2 ＝ 680m 進んでいます。壁までは半分の 340m。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-006",
@@ -99,7 +99,7 @@
     ],
     "answer": "振幅",
     "explanation": "振れはばが振幅。1秒間に振動する回数は振動数です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-007",
@@ -117,7 +117,7 @@
     ],
     "answer": "振幅",
     "explanation": "振幅が大きいほど大きな音になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-008",
@@ -135,7 +135,7 @@
     ],
     "answer": "振動数",
     "explanation": "振動数が多いほど高い音になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-009",
@@ -153,7 +153,7 @@
     ],
     "answer": "弦を短くする",
     "explanation": "弦を短く・細く・強くはると、振動数が多くなって高い音が出ます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-010",
@@ -171,7 +171,7 @@
     ],
     "answer": "Hz（ヘルツ）",
     "explanation": "1秒間に振動する回数を振動数といい、単位はヘルツ（Hz）です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-011",
@@ -189,6 +189,6 @@
     ],
     "answer": "高い音",
     "explanation": "波の数が多い ＝ 振動数が多い ＝ 高い音。振幅が同じなので大きさは同じです。",
-    "checked": false
+    "checked": true
   }
 ]

@@ -15,7 +15,7 @@
     ],
     "answer": "am",
     "explanation": "主語が I（わたしは）のとき、be動詞は am を使います。I am a student. で「わたしは生徒です」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-r-002",
@@ -36,7 +36,7 @@
       "soccer"
     ],
     "explanation": "英語は「だれが（I）→ どうする（like）→ 何を（soccer）」の順に並べます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-r-003",
@@ -54,7 +54,7 @@
     ],
     "answer": "My name",
     "explanation": "名前を聞かれたら My name is 〜. で答えます。I'm Ken. でも同じ意味です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-r-004",
@@ -72,7 +72,7 @@
     ],
     "answer": "twelve",
     "explanation": "12 は twelve。11 は eleven、20 は twenty です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-r-005",
@@ -90,6 +90,6 @@
     ],
     "answer": "sport",
     "explanation": "What ＋ 名詞 で「何の〜」。What sport で「何のスポーツ」です。",
-    "checked": false
+    "checked": true
   }
 ]

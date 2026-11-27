@@ -15,7 +15,7 @@
     ],
     "answer": "光合成",
     "explanation": "植物は日光を受けると、葉ででんぷんをつくります。これを光合成といいます。蒸散は、葉から水が水蒸気となって出ていくことです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-r-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "100℃",
     "explanation": "水はおよそ100℃でふっとうします。ふっとうしている間は、熱し続けても温度はほとんど上がりません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-r-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "酸素",
     "explanation": "ものが燃えるには酸素が必要です。燃えると酸素が使われ、二酸化炭素ができます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-r-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "コイルの巻き数を増やす",
     "explanation": "電磁石は、コイルの巻き数を多くしたり、電流を強くしたりすると強くなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-r-005",
@@ -87,6 +87,6 @@
     ],
     "answer": "小さな力で持ち上げられる",
     "explanation": "力点が支点から遠いほど、小さな力でものを持ち上げられます。",
-    "checked": false
+    "checked": true
   }
 ]

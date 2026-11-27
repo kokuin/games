@@ -15,7 +15,7 @@
     ],
     "answer": "多面体",
     "explanation": "角柱や角錐のように、平面だけで囲まれた立体を多面体といいます。円柱や円錐は曲面があるので多面体ではありません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-solid-002",
@@ -30,7 +30,7 @@
       "5つ"
     ],
     "explanation": "底面が2つ、側面が3つで、合わせて5つ。三角柱は五面体です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-solid-003",
@@ -45,7 +45,7 @@
       "8本"
     ],
     "explanation": "底面の四角形の辺が4本、頂点から底面の各頂点へのびる辺が4本で、合わせて8本。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-solid-004",
@@ -60,7 +60,7 @@
       "10個"
     ],
     "explanation": "上の底面に5個、下の底面に5個で、合わせて10個。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-solid-005",
@@ -78,7 +78,7 @@
     ],
     "answer": "5種類",
     "explanation": "正四面体・正六面体・正八面体・正十二面体・正二十面体の5種類だけです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-solid-006",
@@ -96,7 +96,7 @@
     ],
     "answer": "正三角形",
     "explanation": "正四面体・正八面体・正二十面体の面は正三角形。正六面体は正方形、正十二面体は正五角形です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-solid-007",
@@ -114,7 +114,7 @@
     ],
     "answer": "正五角形",
     "explanation": "正十二面体は、12個の合同な正五角形で囲まれています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-solid-008",
@@ -132,7 +132,7 @@
     ],
     "answer": "円錐",
     "explanation": "とがった頂点があり、底面が円なのは円錐。円柱は底面が2つあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-solid-009",
@@ -150,7 +150,7 @@
     ],
     "answer": "立方体",
     "explanation": "6つの面がすべて合同な正方形の立体、つまりサイコロの形が立方体（正六面体）です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-solid-010",
@@ -168,6 +168,6 @@
     ],
     "answer": "三角形",
     "explanation": "角錐の側面は、頂点に集まる三角形です。角柱の側面は長方形（または正方形）です。",
-    "checked": false
+    "checked": true
   }
 ]

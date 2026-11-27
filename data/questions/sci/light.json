@@ -15,7 +15,7 @@
     ],
     "answer": "光源",
     "explanation": "自分で光を出すものが光源。月や本は光源ではなく、光源の光を反射して見えています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "入射角 ＝ 反射角",
     "explanation": "これを反射の法則といいます。入射角と反射角はいつも等しくなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "入射光と、鏡の面に垂直な線とがつくる角",
     "explanation": "入射角・反射角は、鏡の面ではなく「面に垂直な線」からはかります。ここをまちがえやすいので注意。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "入射角より小さくなる",
     "explanation": "空気 → 水（ガラス）では、境界面に垂直な線に近づくように曲がるので、屈折角 ＜ 入射角。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "入射角より大きくなる",
     "explanation": "水（ガラス）→ 空気では、境界面に近づくように曲がるので、屈折角 ＞ 入射角。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "全反射",
     "explanation": "水やガラスから空気へ進むとき、入射角がある大きさをこえると、光はすべて反射します。これが全反射です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "光ファイバー",
     "explanation": "光ファイバーは、内部で光が全反射をくり返すことで、光を遠くまで伝えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "乱反射",
     "explanation": "でこぼこした面では、光がいろいろな方向に反射します（乱反射）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "焦点",
     "explanation": "光軸に平行な光は、凸レンズで屈折して焦点に集まります。レンズの中心から焦点までの距離が焦点距離です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-010",
@@ -177,7 +177,7 @@
     ],
     "answer": "物体と同じ大きさで、上下左右が逆向きの像",
     "explanation": "焦点距離の2倍の位置に置くと、反対側の焦点距離の2倍の位置に、同じ大きさで逆向きの実像ができます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-011",
@@ -195,7 +195,7 @@
     ],
     "answer": "虚像",
     "explanation": "焦点の内側に物体を置くと、スクリーンにはうつらず、レンズをのぞくと見える虚像ができます。虫めがねで見るときと同じです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-012",
@@ -213,7 +213,7 @@
     ],
     "answer": "物体と同じ向きで、物体より大きい",
     "explanation": "虚像は、物体と同じ向きで大きく見えます。実像は上下左右が逆向きです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-013",
@@ -231,7 +231,7 @@
     ],
     "answer": "物体より小さい",
     "explanation": "物体がレンズから遠いほど、実像は小さくなり、レンズに近い位置にできます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-014",
@@ -249,7 +249,7 @@
     ],
     "answer": "実像も虚像もできない",
     "explanation": "焦点から出た光は、レンズを通ると平行に進んで集まらないので、像はできません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-015",
@@ -267,7 +267,7 @@
     ],
     "answer": "厚い（ふくらみが大きい）",
     "explanation": "ふくらみが大きい凸レンズほど光を大きく曲げるので、焦点距離が短くなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-light-016",
@@ -285,6 +285,6 @@
     ],
     "answer": "色によって屈折する角度が少しずつちがうから",
     "explanation": "白色光はいろいろな色の光が混ざったもの。色ごとに屈折のしかたが少しちがうので、プリズムで分かれます。",
-    "checked": false
+    "checked": true
   }
 ]

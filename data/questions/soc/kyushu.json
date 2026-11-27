@@ -15,7 +15,7 @@
     ],
     "answer": "阿蘇山",
     "explanation": "阿蘇山には、噴火のあとがくぼんでできた巨大なカルデラがあり、その中に町や田畑があります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "桜島",
     "explanation": "桜島（御岳）は活発な火山で、鹿児島市には火山灰がふることがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "シラス台地",
     "explanation": "シラスは水を通しやすく、稲作には向かない土地です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "ぶた・肉牛・にわとりなどの畜産や、さつまいも・茶の栽培",
     "explanation": "水を通しやすいシラス台地では、畑作や畜産がさかんです。鹿児島県や宮崎県は畜産の産出額が多い県です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "促成栽培",
     "explanation": "ピーマンやきゅうりなどを、ほかの産地の出荷が少ない冬から春に出荷して、高い値段で売ります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "二毛作",
     "explanation": "同じ耕地で別の作物を年2回つくるのが二毛作。同じ作物（米）を年2回つくるのは二期作です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "北九州工業地帯（地域）",
     "explanation": "近くの筑豊炭田の石炭と、中国から輸入した鉄鉱石を使って鉄鋼業が発展しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "工場のけむりや排水による大気汚染・水質汚濁",
     "explanation": "市民・企業・行政が協力して環境を改善し、現在はリサイクル産業などに力を入れたエコタウンになっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "水俣病",
     "explanation": "工場の排水にふくまれた有機水銀が原因で起こった公害病で、四大公害病の一つです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-010",
@@ -177,7 +177,7 @@
     ],
     "answer": "環境モデル都市",
     "explanation": "ごみの分別やリサイクルなどにとり組み、環境モデル都市に選ばれました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-011",
@@ -195,7 +195,7 @@
     ],
     "answer": "大分県",
     "explanation": "大分県は温泉が多く、火山の熱を利用した地熱発電がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-012",
@@ -213,7 +213,7 @@
     ],
     "answer": "台風に備えて、家のまわりを石垣で囲み、屋根のかわらをしっくいで固めている",
     "explanation": "沖縄は台風がよく通るので、強い風から家を守る工夫がされています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-013",
@@ -231,7 +231,7 @@
     ],
     "answer": "約7割",
     "explanation": "日本にあるアメリカ軍専用施設の面積の約7割が沖縄県に集中しており、さまざまな課題があります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-014",
@@ -249,7 +249,7 @@
     ],
     "answer": "美しいさんご礁の海や、琉球王国の歴史・文化があるから",
     "explanation": "あたたかい気候と美しい自然、独自の文化を求めて、多くの観光客が訪れます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-015",
@@ -267,6 +267,6 @@
     ],
     "answer": "シリコンアイランド",
     "explanation": "ICは小さく高価なので、航空機や高速道路で運びやすい場所に工場がつくられました。",
-    "checked": false
+    "checked": true
   }
 ]

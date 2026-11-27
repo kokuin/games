@@ -15,7 +15,7 @@
     ],
     "answer": "面積が24cm²の長方形の、縦 x cm と横 y cm",
     "explanation": "縦 × 横 ＝ 24 なので y ＝ 24/x。x × y が一定になるのが反比例です。代金と周の長さは比例、残りのページは比例でも反比例でもありません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-002",
@@ -27,7 +27,7 @@
     "question": "y は x に反比例し、x ＝ 3 のとき y ＝ 8 です。比例定数を求めよう。",
     "answer": "24",
     "explanation": "反比例 y ＝ a/x では、比例定数 a ＝ x × y。3 × 8 ＝ 24。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-003",
@@ -45,7 +45,7 @@
     ],
     "answer": "y ＝ 12/x",
     "explanation": "a ＝ x × y ＝ 2 × 6 ＝ 12。反比例の式は y ＝ a/x なので y ＝ 12/x。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-004",
@@ -57,7 +57,7 @@
     "question": "y ＝ 12/x で、x ＝ 4 のときの y の値を求めよう。",
     "answer": "3",
     "explanation": "x に 4 を代入して y ＝ 12 ÷ 4 ＝ 3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-005",
@@ -73,7 +73,7 @@
       "－6"
     ],
     "explanation": "y ＝ －18 ÷ 3 ＝ －6。比例定数がマイナスのときは符号に注意。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-006",
@@ -89,7 +89,7 @@
       "－2"
     ],
     "explanation": "a ＝ (－2) × 5 ＝ －10 なので y ＝ －10/x。x ＝ 5 を代入して y ＝ －10 ÷ 5 ＝ －2。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-007",
@@ -107,7 +107,7 @@
     ],
     "answer": "双曲線",
     "explanation": "反比例のグラフは、原点について対称な2つのなめらかな曲線になります。これを双曲線といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-008",
@@ -125,7 +125,7 @@
     ],
     "answer": "(2, 3)",
     "explanation": "x ＝ 2 を代入すると y ＝ 6 ÷ 2 ＝ 3。x × y ＝ 6 になる点がグラフ上の点です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-009",
@@ -143,7 +143,7 @@
     ],
     "answer": "減少する",
     "explanation": "たとえば y ＝ 6/x で x が 1, 2, 3 と増えると y は 6, 3, 2 と減っていきます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-010",
@@ -161,7 +161,7 @@
     ],
     "answer": "左上と右下",
     "explanation": "比例定数がマイナスなので、x が正のとき y は負（右下）、x が負のとき y は正（左上）になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-011",
@@ -176,7 +176,7 @@
       "10日"
     ],
     "explanation": "人数 × 日数 ＝ 20 × 8 ＝ 160 で一定（反比例）。160 ÷ 16 ＝ 10日。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-012",
@@ -191,7 +191,7 @@
       "8回転"
     ],
     "explanation": "かみ合う歯車では「歯の数 × 回転数」が等しくなります。40 × 6 ＝ 240。240 ÷ 30 ＝ 8回転。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-013",
@@ -209,7 +209,7 @@
     ],
     "answer": "いつも a（一定）",
     "explanation": "y ＝ a/x の両辺に x をかけると xy ＝ a。反比例では x と y の積がいつも一定です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-inv-014",
@@ -221,6 +221,6 @@
     "question": "面積が18cm²の三角形で、底辺を x cm、高さを y cm とします。y を x の式で表したときの比例定数を求めよう。",
     "answer": "36",
     "explanation": "x × y ÷ 2 ＝ 18 より x × y ＝ 36。だから y ＝ 36/x で、比例定数は 36。",
-    "checked": false
+    "checked": true
   }
 ]

@@ -15,7 +15,7 @@
     ],
     "answer": "環太平洋造山帯",
     "explanation": "日本列島は、太平洋をとり囲む環太平洋造山帯にあります。そのため、地震や火山が多いのです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "奥羽山脈",
     "explanation": "日本アルプスは、飛驒山脈（北アルプス）・木曽山脈（中央アルプス）・赤石山脈（南アルプス）。奥羽山脈は東北地方の山脈です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "フォッサマグナ",
     "explanation": "フォッサマグナを境に、東と西では山地の向きなどの地形の特色がちがいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "扇状地",
     "explanation": "水はけがよいので、果樹園などに利用されます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "三角州",
     "explanation": "河口付近にできる平らな地形で、水田や都市に利用されます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "リアス海岸",
     "explanation": "波がおだやかで、養殖業に向いています。三陸海岸の南部や志摩半島などで見られます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "世界の大きな川に比べて、短くて流れが急",
     "explanation": "日本は国土がせまく山地が多いので、川は短く急です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "黒潮（日本海流）",
     "explanation": "黒潮は暖流、親潮は寒流です。日本海側には暖流の対馬海流が流れています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "潮目（潮境）",
     "explanation": "三陸海岸の沖には潮目があり、よい漁場になっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-010",
@@ -177,7 +177,7 @@
     ],
     "answer": "季節風（モンスーン）",
     "explanation": "季節風は日本の気候に大きなえいきょうをあたえています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-011",
@@ -195,7 +195,7 @@
     ],
     "answer": "日本海側の気候",
     "explanation": "冬の季節風が日本海で水分をふくみ、山地にぶつかって日本海側に多くの雪をふらせます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-012",
@@ -213,7 +213,7 @@
     ],
     "answer": "瀬戸内の気候",
     "explanation": "夏と冬の季節風を山地がさえぎるので、雨が少なくなります。ため池が多いのもそのためです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-013",
@@ -231,7 +231,7 @@
     ],
     "answer": "やませ",
     "explanation": "やませがふくと気温が上がらず、稲などが育たない冷害が起こることがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-014",
@@ -249,7 +249,7 @@
     ],
     "answer": "液状化",
     "explanation": "液状化が起こると、建物がかたむいたり、地中から水や砂がふき出したりします。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-015",
@@ -267,7 +267,7 @@
     ],
     "answer": "ハザードマップ（防災マップ）",
     "explanation": "住んでいる地域のハザードマップを確認しておくことが、防災・減災につながります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-016",
@@ -285,7 +285,7 @@
     ],
     "answer": "つぼ型",
     "explanation": "子どもが少なく高齢者が多い少子高齢化が進むと、すそがすぼまった「つぼ型」になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-017",
@@ -303,7 +303,7 @@
     ],
     "answer": "少子高齢化",
     "explanation": "日本は世界でも少子高齢化が特に進んでいる国です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-018",
@@ -321,7 +321,7 @@
     ],
     "answer": "過疎",
     "explanation": "山間部や離島などで過疎が進んでいます。反対に、人口が集中しすぎることを過密といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-019",
@@ -339,7 +339,7 @@
     ],
     "answer": "三大都市圏",
     "explanation": "日本の人口のおよそ半分が三大都市圏に集まっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-020",
@@ -357,7 +357,7 @@
     ],
     "answer": "サウジアラビア",
     "explanation": "日本は原油のほとんどを輸入にたより、その多くをサウジアラビアなど西アジアの国から輸入しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-021",
@@ -375,7 +375,7 @@
     ],
     "answer": "火力発電",
     "explanation": "日本の発電の中心は、石油・石炭・天然ガスを燃やす火力発電です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-022",
@@ -393,7 +393,7 @@
     ],
     "answer": "再生可能エネルギー",
     "explanation": "二酸化炭素をほとんど出さないため、利用を増やす取り組みが進んでいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-023",
@@ -411,7 +411,7 @@
     ],
     "answer": "太平洋ベルト",
     "explanation": "原料の輸入や製品の輸出に便利な、海沿いの地域に工業が集まっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-024",
@@ -429,7 +429,7 @@
     ],
     "answer": "小売業",
     "explanation": "第1次産業は農業・林業・漁業、第2次産業は製造業・建設業など、第3次産業は商業やサービス業などです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-025",
@@ -447,7 +447,7 @@
     ],
     "answer": "小型で高価な電子部品",
     "explanation": "航空機は速いが運賃が高いので、軽くて高価なものの輸送に向いています。重くてかさばるものは船で運びます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-026",
@@ -465,6 +465,6 @@
     ],
     "answer": "東海地方",
     "explanation": "7地方区分は、北海道・東北・関東・中部・近畿・中国四国（まとめて1つ）・九州。東海は中部地方をさらに分けたときの呼び名です。",
-    "checked": false
+    "checked": true
   }
 ]

@@ -15,7 +15,7 @@
     ],
     "answer": "北海道",
     "explanation": "北海道は日本の面積のおよそ5分の1をしめる、いちばん大きな都道府県です。2番目は岩手県です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-r-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "小・中学校",
     "explanation": "「文」の字の形で小・中学校を表します。高等学校は「文」を○で囲んだ記号です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-r-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "信濃川",
     "explanation": "信濃川は長野県・新潟県を流れる、日本でいちばん長い川です。流域面積がいちばん広いのは利根川です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-r-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "山地",
     "explanation": "日本は山がちな国で、国土のおよそ4分の3が山地です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-r-005",
@@ -87,6 +87,6 @@
     ],
     "answer": "択捉島",
     "explanation": "北のはしは択捉島、西のはしは与那国島、南のはしは沖ノ鳥島、東のはしは南鳥島です。",
-    "checked": false
+    "checked": true
   }
 ]

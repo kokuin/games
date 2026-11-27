@@ -9,7 +9,7 @@
     "question": "play の過去形を書こう。",
     "answer": "played",
     "explanation": "規則動詞は -ed をつけて過去形にします。play → played。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-002",
@@ -21,7 +21,7 @@
     "question": "study の過去形を書こう。",
     "answer": "studied",
     "explanation": "「子音字 ＋ y」で終わる動詞は、y を i にかえて -ed。study → studied。（play は「母音字 ＋ y」なので played）",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-003",
@@ -33,7 +33,7 @@
     "question": "stop の過去形を書こう。",
     "answer": "stopped",
     "explanation": "「短い母音 ＋ 子音字」で終わる動詞は、子音字を重ねて -ed。stop → stopped。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-004",
@@ -45,7 +45,7 @@
     "question": "live の過去形を書こう。",
     "answer": "lived",
     "explanation": "e で終わる動詞は -d だけをつけます。live → lived。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-005",
@@ -57,7 +57,7 @@
     "question": "go の過去形を書こう。",
     "answer": "went",
     "explanation": "go は不規則動詞。過去形は went です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-006",
@@ -69,7 +69,7 @@
     "question": "eat の過去形を書こう。",
     "answer": "ate",
     "explanation": "eat は不規則動詞。過去形は ate です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-007",
@@ -81,7 +81,7 @@
     "question": "see の過去形を書こう。",
     "answer": "saw",
     "explanation": "see は不規則動詞。過去形は saw です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-008",
@@ -93,7 +93,7 @@
     "question": "make の過去形を書こう。",
     "answer": "made",
     "explanation": "make は不規則動詞。過去形は made です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-009",
@@ -105,7 +105,7 @@
     "question": "have の過去形を書こう。",
     "answer": "had",
     "explanation": "have は不規則動詞。過去形は had です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-010",
@@ -117,7 +117,7 @@
     "question": "buy の過去形を書こう。",
     "answer": "bought",
     "explanation": "buy は不規則動詞。過去形は bought です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-011",
@@ -129,7 +129,7 @@
     "question": "come の過去形を書こう。",
     "answer": "came",
     "explanation": "come は不規則動詞。過去形は came です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-012",
@@ -141,7 +141,7 @@
     "question": "get の過去形を書こう。",
     "answer": "got",
     "explanation": "get は不規則動詞。過去形は got です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-013",
@@ -153,7 +153,7 @@
     "question": "write の過去形を書こう。",
     "answer": "wrote",
     "explanation": "write は不規則動詞。過去形は wrote です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-014",
@@ -165,7 +165,7 @@
     "question": "take の過去形を書こう。",
     "answer": "took",
     "explanation": "take は不規則動詞。過去形は took です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-015",
@@ -183,7 +183,7 @@
     ],
     "answer": "went",
     "explanation": "last summer（去年の夏）は過去のことなので、go の過去形 went を使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-016",
@@ -201,7 +201,7 @@
     ],
     "answer": "didn't",
     "explanation": "一般動詞の過去の否定文は did not（didn't）＋ 動詞の原形。主語が何でも didn't です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-017",
@@ -219,7 +219,7 @@
     ],
     "answer": "Did",
     "explanation": "一般動詞の過去の疑問文は Did で始め、動詞は原形にします。答えるときも did を使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-018",
@@ -237,7 +237,7 @@
     ],
     "answer": "didn't",
     "explanation": "Did 〜? で聞かれたら、did を使って答えます。No, he didn't.",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-019",
@@ -255,7 +255,7 @@
     ],
     "answer": "eat",
     "explanation": "didn't のあとの動詞は、いつも原形。ate（過去形）にしないように注意。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-020",
@@ -273,7 +273,7 @@
     ],
     "answer": "did",
     "explanation": "「何をしましたか」に過去形で答えます。do（する）の過去形は did。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-021",
@@ -298,7 +298,7 @@
       "yesterday"
     ],
     "explanation": "疑問詞 Where ＋ did ＋ 主語 ＋ 動詞の原形 の順。go は原形のまま（went にしない）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u9-022",
@@ -316,6 +316,6 @@
     ],
     "answer": "wanted",
     "explanation": "t や d で終わる動詞の -ed は［id］と発音します。wanted（ワンティッド）。played・lived は［d］、looked は［t］。",
-    "checked": false
+    "checked": true
   }
 ]

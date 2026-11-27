@@ -15,7 +15,7 @@
     ],
     "answer": "7/8",
     "explanation": "分母をそろえる（通分する）と 3/4 は 6/8。6/8 ＋ 1/8 ＝ 7/8 です。分母どうし・分子どうしをそのまま足すのはまちがい。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-r-002",
@@ -32,7 +32,7 @@
       "15平方センチメートル"
     ],
     "explanation": "三角形の面積は「底辺 × 高さ ÷ 2」。6 × 5 ÷ 2 ＝ 15 なので、15cm² です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-r-003",
@@ -46,7 +46,7 @@
       "0.3"
     ],
     "explanation": "6 × 5 ＝ 30。かける数とかけられる数の小数点以下のけた数を合わせて2けたなので、0.30 ＝ 0.3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-r-004",
@@ -61,7 +61,7 @@
       "120km"
     ],
     "explanation": "道のり ＝ 速さ × 時間。60 × 2 ＝ 120km。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-r-005",
@@ -77,6 +77,6 @@
       "28.26cm²"
     ],
     "explanation": "円の面積 ＝ 半径 × 半径 × 円周率。3 × 3 × 3.14 ＝ 28.26。",
-    "checked": false
+    "checked": true
   }
 ]

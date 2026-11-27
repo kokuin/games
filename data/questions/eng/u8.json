@@ -15,7 +15,7 @@
     ],
     "answer": "to buy",
     "explanation": "want to ＋ 動詞の原形 で「〜したい」。I want to buy a new bike. ＝「新しい自転車を買いたい」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "to be",
     "explanation": "want to be 〜 で「〜になりたい」。to のあとは動詞の原形なので、is ではなく be を使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "tries",
     "explanation": "try to 〜 で「〜しようとする」。主語の Ken は三人称単数で、今のことなので try に -es をつけて tries（y を i にかえて -es）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "happy",
     "explanation": "look ＋ 形容詞 で「〜に見える」。happy（うれしい）は形容詞。You look happy. ＝「あなたはうれしそうに見える」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "looks",
     "explanation": "「〜に見える」は look ＋ 形容詞。主語 The dog は三人称単数なので looks。see や watch は「見る」で、意味がちがいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "to eat",
     "explanation": "want to ＋ 動詞の原形。疑問詞 What を文の最初に置いて、What do you want to eat? とします。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-007",
@@ -132,7 +132,7 @@
       "in the future"
     ],
     "explanation": "want to be 〜「〜になりたい」。「将来」を表す in the future はふつう文の最後に置きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-008",
@@ -155,7 +155,7 @@
       "tired"
     ],
     "explanation": "look ＋ 形容詞（tired＝疲れた）。very は tired の前に置いて「とても」の意味をそえます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-009",
@@ -170,7 +170,7 @@
       "to study"
     ],
     "explanation": "「〜したい」は want to ＋ 動詞の原形。「学ぶ」は learn（study でも可）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-010",
@@ -188,7 +188,7 @@
     ],
     "answer": "do",
     "explanation": "Do you 〜? の疑問文には、do を使って Yes, I do. / No, I don't. と答えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-011",
@@ -206,7 +206,7 @@
     ],
     "answer": "to watch",
     "explanation": "否定文でも want to ＋ 動詞の原形 の形は同じ。doesn't want to watch ＝「見たくない」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-012",
@@ -224,7 +224,7 @@
     ],
     "answer": "He looks young.",
     "explanation": "look ＋ 形容詞（young）で「〜に見える」。主語 He なので looks。look like のあとには名詞がきます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-013",
@@ -242,7 +242,7 @@
     ],
     "answer": "like",
     "explanation": "look like ＋ 名詞 で「〜のように見える」。a fish は名詞なので like が必要です。形容詞なら like はいりません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-014",
@@ -260,7 +260,7 @@
     ],
     "answer": "to reduce",
     "explanation": "try to 〜「〜しようとする」が、現在進行形 are trying になった形。trying のあとも to ＋ 動詞の原形 です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u8-015",
@@ -272,6 +272,6 @@
     "question": "want を正しい形にして（　）に入れよう。\nEmi (　) to visit Kyoto.",
     "answer": "wants",
     "explanation": "主語 Emi は三人称単数で、今のことなので want に -s をつけて wants。",
-    "checked": false
+    "checked": true
   }
 ]

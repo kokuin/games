@@ -15,7 +15,7 @@
     ],
     "answer": "文節",
     "explanation": "文の成分は、主語・述語・修飾語・接続語・独立語の5つ。文節は文を区切った単位で、成分ではありません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "遊ぶ",
     "explanation": "述語は「どうする・どんなだ・何だ」にあたる文節。ふつう文の最後にあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "花が",
     "explanation": "「咲いた」のは「何が」と考えると「花が」。主語は1つの文節で答えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "ぼくも",
     "explanation": "「〜が」だけでなく、「〜も」「〜は」「〜こそ」の形でも主語になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "飛ぶ",
     "explanation": "「高く→飛ぶ」とつなげると意味が通ります。「どのように飛ぶ？」の答えが「高く」です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "独立語",
     "explanation": "応答（はい・いいえ）、呼びかけ（おい）、感動（ああ）などで、ほかの文節と直接関係しないものが独立語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "接続語",
     "explanation": "「〜ので」「〜から」「〜けれど」のように、あとの部分に理由や条件などをつなぐ文節は接続語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "接続語",
     "explanation": "「しかし」「だから」などの接続詞は、前の文とあとの文をつなぐ接続語になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "独立語",
     "explanation": "話題を最初に示す「提示」の言葉は独立語。主語は「それは」です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-010",
@@ -177,7 +177,7 @@
     ],
     "answer": "修飾語",
     "explanation": "「どんな犬？」→「白い」。ほかの文節をくわしくする文節は修飾語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-011",
@@ -195,7 +195,7 @@
     ],
     "answer": "風が → ふく",
     "explanation": "「何が・どうする」の関係が主・述の関係。「風が・ふく」です。「強く → ふく」は修飾・被修飾の関係。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-012",
@@ -213,7 +213,7 @@
     ],
     "answer": "木の",
     "explanation": "「大きな → 木の」とつなげると意味が通ります。「大きな下で」「大きな休む」では通じません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-013",
@@ -231,7 +231,7 @@
     ],
     "answer": "補助の関係",
     "explanation": "「いる」が「読んで」に意味をそえて「〜している」の意味にしています。このような関係を補助の関係といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-part-014",
@@ -249,6 +249,6 @@
     ],
     "answer": "並立の関係",
     "explanation": "二つの文節が対等に並んでいる関係を並立の関係といいます。入れかえても意味が変わりません。",
-    "checked": false
+    "checked": true
   }
 ]
