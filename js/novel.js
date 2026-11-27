@@ -6,6 +6,7 @@ import * as effects from './effects.js';
 import * as quiz from './quiz.js';
 import * as dead from './dead.js';
 import * as battle from './battle.js';
+import * as training from './training.js';
 import { charDelay } from './settings.js';
 import { $, showScreen, sleep, anyOverlayOpen, openOverlay, toast, escapeHtml, armAfter } from './ui.js';
 
@@ -412,10 +413,14 @@ async function doDead(id, my) {
   sound.bgm('stop');
   sound.se('death');
   effects.setBg('black');
-  const choice = await dead.show(id);
+  const choice = await dead.show(id, { deaths: g.deathCountAt[at] });
   if (my !== token) return;
   if (choice === 'retry') retryFromBarrier();
-  else exitToTitle();
+  else if (choice === 'train') {
+    // 救済：修行してから、結界からやり直す（経験値は残る）
+    stop();
+    training.open({ onExit: () => retryFromBarrier() });
+  } else exitToTitle();
 }
 
 function retryFromBarrier() {

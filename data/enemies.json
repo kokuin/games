@@ -1,11 +1,11 @@
 {
   "_説明": "敵の一覧です。物語の「@battle 敵のid」と id が対応します。",
   "_項目": {
-    "name": "画面に出る名前",
-    "look": "見た目（uro＝虚喰い、shade＝影）",
+    "name": "画面に出る名前（{ライバル} と書くとライバルの名前になる）",
+    "look": "見た目（uro＝虚喰い、shade＝影、rival＝ライバル）",
     "hp": "体力",
     "atk": "攻撃力（防御で外したときのダメージのもと）",
-    "weak": "弱点の系統（eng・math・sci・soc・jpn）。random にすると毎回ちがう",
+    "weak": "弱点の系統（eng・math・sci・soc・jpn）。random にすると毎回ちがう。null なら弱点なし",
     "part": "出す問題の部（0＝小学校の復習、4＝第四部…）",
     "boss": "true ならボス戦（戦う前に看破を宣告し、1問ごとに制限時間がある）",
     "timeLimit": "ボス戦の制限時間（秒）。書かなければ balance.json の bossTime",
@@ -54,6 +54,19 @@
       "timeLimit": 30,
       "taunts": "shade",
       "intro": "修練場の空気が凍りつく。ひときわ濃い影が、こちらを見下ろしていた。",
+      "bgm": "tension"
+    },
+    {
+      "id": "rival_spar",
+      "name": "{ライバル}",
+      "look": "rival",
+      "hp": 120,
+      "atk": 14,
+      "weak": null,
+      "part": 4,
+      "boss": false,
+      "taunts": "rival",
+      "intro": "{ライバル}が、刻印の浮かぶ右腕をかまえた。弱点の見えない、五色の紋。",
       "bgm": "tension"
     }
   ]

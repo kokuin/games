@@ -87,8 +87,10 @@ function line(set, key, vars, index = null) {
  * opts.mock：修行の模擬戦（負けても死なない。呼び出し側が扱う）
  */
 export async function run(id, opts = {}) {
-  const enemy = enemies[id];
   const g = S.game;
+  // 名前や文の {主人公} {ライバル} を置きかえた敵
+  const name = (s) => String(s || '').replaceAll('{主人公}', g.names.hero || '').replaceAll('{ライバル}', g.names.rival || '');
+  const enemy = { ...enemies[id], name: name(enemies[id].name), intro: name(enemies[id].intro) };
   const pools = makePools(enemy);
   const usable = SYSTEM_KEYS.filter((k) => pools[k].list.length);
   const tally = answer.newTally();
@@ -100,7 +102,7 @@ export async function run(id, opts = {}) {
 
   const st = {
     enemy,
-    weak: enemy.weak === 'random' ? usable[Math.floor(Math.random() * usable.length)] : enemy.weak,
+    weak: enemy.weak === 'random' ? usable[Math.floor(Math.random() * usable.length)] : (enemy.weak || null),
     weakKnown: false,
     ehp: enemy.hp,
     php: maxHp(g),
@@ -115,7 +117,7 @@ export async function run(id, opts = {}) {
   if (enemy.bgm) sound.bgm(enemy.bgm);
   view.setup(enemy, st, g);
   showScreen('battle');
-  sound.se('ghoul');
+  sound.se(enemy.look === 'rival' ? 'impact' : 'ghoul');
   await say(enemy.intro || `${enemy.name}が現れた。`, '');
   const intro = line(enemy.taunts, 'intro', {});
   if (intro) await say(intro);

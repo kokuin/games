@@ -22,6 +22,12 @@
     "cursePriority": 0.3
   },
 
+  "rescue": {
+    "_説明": "救済。同じ結界から hintAfter 回死ぬとヒント（endings.json の hint）、adviceAfter 回で修行を勧めるセリフ（data/rescue.json）が出る。",
+    "hintAfter": 3,
+    "adviceAfter": 5
+  },
+
   "battle": {
     "_説明": "バトル。最大HP ＝ hpBase ＋ hpPerLevel × 基礎力。防御 ＝ 基礎力 × defPerLevel。攻撃 ＝ atkBase ＋ atkPerLevel × 選んだ系統のLv。",
     "hpBase": 60,

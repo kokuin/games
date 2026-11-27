@@ -61,6 +61,7 @@ function home() {
     `忘却の呪いを解く（${curses.length}）</button>` +
     `<div class="row-btns tr-mock"><button class="btn" data-k="mock">模擬戦</button>` +
     `<button class="btn" data-k="mockboss">試練（制限時間）</button></div>` +
+    `<button class="btn" data-k="rival">${escapeHtml(g.names.rival || 'ライバル')}と手合わせ</button>` +
     `<p class="tr-hint">★は特異系統（経験値1.5倍）。系統を選ぶと単元を選べます。</p>` +
     `<button class="btn" data-k="back">${ctx.autosave ? 'タイトルへ' : '物語へ戻る'}</button>`;
   view().querySelectorAll('.tr-sys').forEach((b) =>
@@ -71,6 +72,7 @@ function home() {
   };
   view().querySelector('[data-k="mock"]').onclick = () => { sound.se('select'); mock('training_shade'); };
   view().querySelector('[data-k="mockboss"]').onclick = () => { sound.se('select'); mock('training_shade_boss'); };
+  view().querySelector('[data-k="rival"]').onclick = () => { sound.se('select'); mock('rival_spar'); };
   bindBack(() => ctx.onExit());
 }
 

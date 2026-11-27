@@ -178,3 +178,18 @@
   .bt-sprite.shade { width: 96px; height: 140px; }
   .bt-stage { min-height: 110px; }
 }
+
+/* ライバル：弱点のない、五色の紋をまとった人影 */
+.bt-sprite.rival {
+  width: 110px;
+  height: 180px;
+  border-radius: 50% 50% 30% 30% / 35% 35% 65% 65%;
+  background: radial-gradient(ellipse at 50% 22%, #0b0b12 0 16%, transparent 17%),
+              radial-gradient(ellipse at 50% 70%, #0b0b12 0 40%, rgba(200, 210, 230, 0.35) 55%, transparent 62%);
+  filter: drop-shadow(0 0 10px rgba(111, 168, 255, 0.5)) drop-shadow(0 0 14px rgba(79, 209, 165, 0.4)) drop-shadow(0 0 18px rgba(255, 107, 122, 0.3));
+  animation: shadeSway 3.5s ease-in-out infinite;
+}
+.bt-sprite.rival .eye { top: 18%; width: 12px; height: 3px; background: #e8f0ff; box-shadow: 0 0 8px #9fd0ff; }
+.bt-sprite.rival .eye.l { left: 32%; }
+.bt-sprite.rival .eye.r { right: 32%; }
+.bt-sprite.rival .mouth { display: none; }
