@@ -15,7 +15,7 @@
     ],
     "answer": "ルーペを目に近づけて持ち、花を前後に動かす",
     "explanation": "ルーペは目に近づけたまま。観察するものが動かせるときは、ものを前後に動かしてピントを合わせます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "ルーペで太陽を見る",
     "explanation": "太陽を見ると目をいためます。ルーペでも双眼鏡でも、太陽を直接見てはいけません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "ルーペを目に近づけたまま、顔を前後に動かす",
     "explanation": "観察するものが動かせないときは、ルーペを目に近づけたまま、自分が前後に動いてピントを合わせます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "細い線と点ではっきりかき、影はつけない",
     "explanation": "理科のスケッチは、よくけずった鉛筆で細い線と点を使い、かげはつけません。観察するものだけをかきます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "観察するものを立体的に見られる",
     "explanation": "双眼実体顕微鏡は両目で見るので、ものを立体的に観察できます。プレパラートを作らなくてもよいのが便利な点です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "日時・天気・場所・気づいたこと",
     "explanation": "いつ・どこで・どんな条件で観察したかを残すと、あとで比べたり考えたりできます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-001",
@@ -123,7 +123,7 @@
     ],
     "answer": "がく",
     "explanation": "外側から、がく → 花弁 → おしべ → めしべ の順に並んでいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-002",
@@ -141,7 +141,7 @@
     ],
     "answer": "柱頭",
     "explanation": "めしべの先は柱頭。花粉がつきやすいように、べたべたしていることが多いです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-003",
@@ -159,7 +159,7 @@
     ],
     "answer": "やく",
     "explanation": "おしべの先の「やく」に花粉が入っています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-004",
@@ -177,7 +177,7 @@
     ],
     "answer": "果実",
     "explanation": "子房 → 果実、胚珠 → 種子 になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-005",
@@ -195,7 +195,7 @@
     ],
     "answer": "種子",
     "explanation": "胚珠は種子に、子房は果実になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-006",
@@ -213,7 +213,7 @@
     ],
     "answer": "受粉",
     "explanation": "花粉が柱頭につくことを受粉といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-007",
@@ -231,7 +231,7 @@
     ],
     "answer": "被子植物",
     "explanation": "胚珠が子房に包まれている（被われている）ので被子植物。アブラナやサクラなどです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-008",
@@ -249,7 +249,7 @@
     ],
     "answer": "マツ",
     "explanation": "マツ・イチョウ・スギなどは子房がなく、胚珠がむき出しの裸子植物です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-009",
@@ -267,7 +267,7 @@
     ],
     "answer": "子房がないから",
     "explanation": "果実は子房が育ったもの。裸子植物には子房がないので果実はできず、種子だけができます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-010",
@@ -285,7 +285,7 @@
     ],
     "answer": "双子葉類",
     "explanation": "双子葉類：子葉2枚・網状脈・主根と側根。単子葉類：子葉1枚・平行脈・ひげ根。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-011",
@@ -303,7 +303,7 @@
     ],
     "answer": "ひげ根",
     "explanation": "単子葉類（イネ・トウモロコシなど）は、たくさんの細い根が広がるひげ根です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-012",
@@ -321,7 +321,7 @@
     ],
     "answer": "トウモロコシ",
     "explanation": "トウモロコシ・イネ・ユリなどは単子葉類。ほかの3つは双子葉類です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-013",
@@ -339,7 +339,7 @@
     ],
     "answer": "イヌワラビ",
     "explanation": "イヌワラビはシダ植物。シダ植物とコケ植物は胞子でふえます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-014",
@@ -357,7 +357,7 @@
     ],
     "answer": "シダ植物は根・茎・葉の区別があり、コケ植物にはない",
     "explanation": "どちらも胞子でふえますが、コケ植物には根・茎・葉の区別がなく、仮根でからだを固定します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-015",
@@ -375,7 +375,7 @@
     ],
     "answer": "からだを地面などに固定する",
     "explanation": "仮根はおもにからだを固定する役目。水はからだの表面全体から吸収します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-016",
@@ -393,7 +393,7 @@
     ],
     "answer": "胚珠",
     "explanation": "マツの雌花のりん片には胚珠がむき出しでついています。雄花のりん片には花粉のうがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-001",
@@ -411,7 +411,7 @@
     ],
     "answer": "セキツイ動物",
     "explanation": "背骨（セキツイ）がある動物がセキツイ動物。魚類・両生類・は虫類・鳥類・哺乳類の5つに分けます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-002",
@@ -429,7 +429,7 @@
     ],
     "answer": "胎生",
     "explanation": "哺乳類は胎生。ほかのセキツイ動物は卵で生まれる卵生です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-003",
@@ -447,7 +447,7 @@
     ],
     "answer": "両生類",
     "explanation": "カエルなどの両生類は、子（オタマジャクシ）は水中でえら呼吸、親は肺と皮膚で呼吸します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-004",
@@ -465,7 +465,7 @@
     ],
     "answer": "は虫類",
     "explanation": "トカゲやヘビなどのは虫類。からがあるので卵が陸上でもかわきにくいです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-005",
@@ -483,7 +483,7 @@
     ],
     "answer": "鳥類",
     "explanation": "羽毛は鳥類だけの特徴です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-006",
@@ -501,7 +501,7 @@
     ],
     "answer": "肺で呼吸し、胎生で子を産むから",
     "explanation": "すむ場所ではなく、呼吸のしかたや生まれ方で分類します。クジラは肺呼吸・胎生なので哺乳類です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-007",
@@ -519,7 +519,7 @@
     ],
     "answer": "前向きについていて、立体的に見える範囲が広い",
     "explanation": "獲物までのきょりをつかみやすいよう前向き。草食動物は横向きで、広い範囲を見張れます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-008",
@@ -537,7 +537,7 @@
     ],
     "answer": "門歯と臼歯が発達している",
     "explanation": "草を門歯で切り、臼歯ですりつぶします。肉食動物は犬歯が発達しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-009",
@@ -555,7 +555,7 @@
     ],
     "answer": "節足動物",
     "explanation": "昆虫類や甲殻類（エビ・カニ）は節足動物。外骨格でからだを守っています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-010",
@@ -573,7 +573,7 @@
     ],
     "answer": "軟体動物",
     "explanation": "背骨も節もなく、内臓が外とう膜に包まれているのが軟体動物です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-011",
@@ -591,7 +591,7 @@
     ],
     "answer": "頭部・胸部・腹部に分かれ、あしは胸部に6本",
     "explanation": "昆虫は3つに分かれ、胸部に6本のあし。8本あしはクモのなかまです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-012",
@@ -609,7 +609,7 @@
     ],
     "answer": "魚類と両生類",
     "explanation": "魚類・両生類は水中に殻のない卵。は虫類・鳥類は陸上に殻のある卵を産みます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-013",
@@ -627,7 +627,7 @@
     ],
     "answer": "無セキツイ動物",
     "explanation": "背骨がない動物は無セキツイ動物。節足動物や軟体動物などがふくまれます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-014",
@@ -645,6 +645,6 @@
     ],
     "answer": "鳥類と哺乳類",
     "explanation": "鳥類と哺乳類は恒温動物。ほかは、まわりの温度で体温が変わる変温動物です。",
-    "checked": false
+    "checked": true
   }
 ]

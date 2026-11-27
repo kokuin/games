@@ -12,7 +12,7 @@
       "5冊"
     ],
     "explanation": "ノートを x 冊とすると 120x＋80＝680。120x＝600、x＝5。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-002",
@@ -26,7 +26,7 @@
       "7"
     ],
     "explanation": "ある数を x とすると 3x＋5＝26。3x＝21、x＝7。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-003",
@@ -40,7 +40,7 @@
       "9"
     ],
     "explanation": "2(x−4)＝10。x−4＝5、x＝9。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-004",
@@ -55,7 +55,7 @@
       "200円"
     ],
     "explanation": "使った金額を x 円とすると 1000−x＝2(600−x)。1000−x＝1200−2x、x＝200。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-005",
@@ -70,7 +70,7 @@
       "12人"
     ],
     "explanation": "子どもを x 人とすると、えんぴつの本数は 3x＋8＝4x−4。x＝12。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-006",
@@ -85,7 +85,7 @@
       "44本"
     ],
     "explanation": "子どもは12人（3x＋8＝4x−4 より）。本数は 3×12＋8＝44本。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-007",
@@ -99,7 +99,7 @@
       "15"
     ],
     "explanation": "いちばん小さい数を x とすると x＋(x＋1)＋(x＋2)＝48。3x＋3＝48、x＝15。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-008",
@@ -115,7 +115,7 @@
       "6分後"
     ],
     "explanation": "兄が x 分後に追いつくとすると、進んだ道のりが等しいので 160x＝60(x＋10)。100x＝600、x＝6。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-009",
@@ -130,7 +130,7 @@
       "500円"
     ],
     "explanation": "定価を x 円とすると、2割引きは定価の0.8倍なので 0.8x＝400。x＝500。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-010",
@@ -145,7 +145,7 @@
       "18年後"
     ],
     "explanation": "x 年後とすると 42＋x＝2(12＋x)。42＋x＝24＋2x、x＝18。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-011",
@@ -160,7 +160,7 @@
       "6cm"
     ],
     "explanation": "横を x cm とすると縦は x＋3。2{x＋(x＋3)}＝30、4x＋6＝30、x＝6。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-012",
@@ -178,7 +178,7 @@
     ],
     "answer": "何を x にするかを決める",
     "explanation": "求めるものを x とし、等しい関係を見つけて方程式をつくります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-013",
@@ -196,7 +196,7 @@
     ],
     "answer": "人数が分数になるなど、問題に合わない解が出ることがあるから",
     "explanation": "方程式の解が、そのまま問題の答えになるとは限りません。人数や個数が負の数や分数になっていないか確かめます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-014",
@@ -211,7 +211,7 @@
       "6個"
     ],
     "explanation": "x 個とすると 500−70x＝80。70x＝420、x＝6。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-ratio-001",
@@ -227,7 +227,7 @@
       "x＝4"
     ],
     "explanation": "外側の積と内側の積は等しい：3x＝12、x＝4。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-ratio-002",
@@ -243,7 +243,7 @@
       "x＝15"
     ],
     "explanation": "4x＝5×12＝60、x＝15。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-ratio-003",
@@ -259,7 +259,7 @@
       "x＝4"
     ],
     "explanation": "9x＝3×12＝36、x＝4。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-ratio-004",
@@ -277,7 +277,7 @@
     ],
     "answer": "ad＝bc",
     "explanation": "比例式では、外側の項の積（a×d）と内側の項の積（b×c）が等しくなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-ratio-005",
@@ -293,7 +293,7 @@
       "x＝4"
     ],
     "explanation": "2(x＋2)＝12、x＋2＝6、x＝4。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-ratio-006",
@@ -308,7 +308,7 @@
       "120g"
     ],
     "explanation": "砂糖を x g とすると x：300＝2：5。5x＝600、x＝120。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-ratio-007",
@@ -323,7 +323,7 @@
       "15cm"
     ],
     "explanation": "x：20＝3：4。4x＝60、x＝15。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-ratio-008",
@@ -338,7 +338,7 @@
       "1500円"
     ],
     "explanation": "兄は全体の 5/(5＋3)＝5/8。2400×5/8＝1500円。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-001",
@@ -356,7 +356,7 @@
     ],
     "answer": "x の値を決めると、それにともなって y の値がただ1つに決まる",
     "explanation": "ともなって変わる2つの数量で、x を決めると y が1つに決まるとき、y は x の関数といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-002",
@@ -372,7 +372,7 @@
       "－6"
     ],
     "explanation": "y＝3×(−2)＝−6。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-003",
@@ -390,7 +390,7 @@
     ],
     "answer": "y＝3x",
     "explanation": "比例の式 y＝ax に代入：12＝4a、a＝3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-004",
@@ -406,7 +406,7 @@
       "－2"
     ],
     "explanation": "6＝a×(−3)、a＝−2。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-005",
@@ -424,7 +424,7 @@
     ],
     "answer": "原点を通る右下がりの直線",
     "explanation": "比例のグラフは原点を通る直線。比例定数が負なので右下がりです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-006",
@@ -442,7 +442,7 @@
     ],
     "answer": "原点（0, 0）",
     "explanation": "x＝0 のとき y＝0 なので、比例のグラフは必ず原点を通ります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-007",
@@ -460,7 +460,7 @@
     ],
     "answer": "2倍になる",
     "explanation": "比例では、x が2倍、3倍…になると、y も2倍、3倍…になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-008",
@@ -478,7 +478,7 @@
     ],
     "answer": "1個50円のりんごを x 個買ったときの代金 y 円",
     "explanation": "y＝50x と表せるので比例。面積一定の長方形は反比例です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-009",
@@ -496,7 +496,7 @@
     ],
     "answer": "原点から右へ2、下へ3の位置",
     "explanation": "（x座標, y座標）の順。x が2なので右へ2、y が −3 なので下へ3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-010",
@@ -512,7 +512,7 @@
       "－4"
     ],
     "explanation": "（x座標, y座標）の順に書くので、x 座標は −4。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-011",
@@ -530,7 +530,7 @@
     ],
     "answer": "0≦y≦10",
     "explanation": "x＝0 のとき y＝0、x＝5 のとき y＝10。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-012",
@@ -544,7 +544,7 @@
       "4"
     ],
     "explanation": "y＝2/3×6＝4。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-013",
@@ -562,7 +562,7 @@
     ],
     "answer": "y＝−2x",
     "explanation": "−6＝a×3 より a＝−2。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-014",
@@ -578,7 +578,7 @@
       "＋12"
     ],
     "explanation": "a＝−8÷2＝−4 なので y＝−4x。x＝−3 を代入して y＝12。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-015",
@@ -596,7 +596,7 @@
     ],
     "answer": "減少する",
     "explanation": "a＜0 のとき、グラフは右下がり。x が増えると y は減ります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-016",
@@ -614,7 +614,7 @@
     ],
     "answer": "y＝3x",
     "explanation": "1分で3L、x 分で 3x L。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-017",
@@ -632,7 +632,7 @@
     ],
     "answer": "y＝3x",
     "explanation": "面積＝底辺×高さ÷2＝6×x÷2＝3x。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-018",
@@ -648,6 +648,6 @@
       "－3"
     ],
     "explanation": "6＝a×(−2) より a＝−3。",
-    "checked": false
+    "checked": true
   }
 ]

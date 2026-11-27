@@ -15,7 +15,7 @@
     ],
     "answer": "つじつまが合わないこと",
     "explanation": "「どんな盾も通す矛」と「どんな矛も防ぐ盾」を同時に売った商人の話から生まれた言葉です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "よけいな付け足し",
     "explanation": "蛇の絵を早くかき終えた人が、ない足までかき足して負けた話からできた言葉です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "文章を何度も練り直すこと",
     "explanation": "詩の一字を「推す」にするか「敲く」にするか、ある詩人が深く迷った話から生まれました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "少しのちがいはあっても、本質は同じ",
     "explanation": "戦場で五十歩にげた者が百歩にげた者を笑ったが、にげたことに変わりはない、という話から。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "二者が争っているすきに、第三者が利益を横取りすること",
     "explanation": "シギとハマグリが争っている間に、漁師が両方ともつかまえた話から。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "古い習慣にこだわり、進歩がないこと",
     "explanation": "切り株にぶつかったウサギを一度手に入れた農民が、畑仕事をやめて株を見張り続けた話から。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "矛盾",
     "explanation": "言っていることのつじつまが合わない、という意味なので「矛盾」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "昔の中国の出来事や話をもとにできた言葉",
     "explanation": "故事（昔の出来事）から生まれた言葉なので故事成語といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-001",
@@ -159,7 +159,7 @@
     ],
     "answer": "中国から伝わった発音をもとにした読み方",
     "explanation": "音読みは中国の発音がもとになった読み、訓読みは漢字の意味に日本語をあてた読みです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-002",
@@ -177,7 +177,7 @@
     ],
     "answer": "やま",
     "explanation": "「やま」は訓読み。「さん（富士山）」は音読みです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-003",
@@ -195,7 +195,7 @@
     ],
     "answer": "せい",
     "explanation": "「せい・しょう」が音読み。「いきる・うまれる・なま」などは訓読みです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-004",
@@ -213,7 +213,7 @@
     ],
     "answer": "番組",
     "explanation": "番（バン・音）＋組（くみ・訓）。手本は湯桶読み、山道は訓＋訓、学校は音＋音です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-005",
@@ -231,7 +231,7 @@
     ],
     "answer": "手本",
     "explanation": "手（て・訓）＋本（ホン・音）。本屋は音＋訓で重箱読みです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-006",
@@ -249,7 +249,7 @@
     ],
     "answer": "熟字訓",
     "explanation": "「明日（あす）」「時計（とけい）」なども熟字訓です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-007",
@@ -267,7 +267,7 @@
     ],
     "answer": "修行",
     "explanation": "行列（ギョウれつ）と修行（しゅギョウ）は「ギョウ」。銀行・行進は「コウ」、行う（おこなう）は訓読みです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-008",
@@ -285,7 +285,7 @@
     ],
     "answer": "電車",
     "explanation": "電（デン）＋車（シャ）で音＋音。朝日は訓＋訓、荷物は訓＋音、雨具は訓＋音です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-001",
@@ -303,7 +303,7 @@
     ],
     "answer": "擬人法",
     "explanation": "人でない「月」を、人のように「見下ろしている」と表しているので擬人法です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-002",
@@ -321,7 +321,7 @@
     ],
     "answer": "直喩",
     "explanation": "「ような」を使って他のものにたとえているので直喩（明喩）です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-003",
@@ -339,7 +339,7 @@
     ],
     "answer": "隠喩",
     "explanation": "「ような」などを使わずに、言葉を「刃」にたとえているので隠喩（暗喩）です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-004",
@@ -357,7 +357,7 @@
     ],
     "answer": "反復",
     "explanation": "同じ言葉「進め」をくり返して、思いを強めています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-005",
@@ -375,7 +375,7 @@
     ],
     "answer": "倒置",
     "explanation": "ふつうは「あの夜の約束を　わすれない」。語順を入れかえて強調しているので倒置です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-006",
@@ -393,7 +393,7 @@
     ],
     "answer": "体言止め",
     "explanation": "最後を名詞（体言）「鐘の音」で終えて、余韻を残しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-007",
@@ -411,7 +411,7 @@
     ],
     "answer": "対句",
     "explanation": "組み立ての似た言葉を並べて、リズムと対比を生んでいるので対句です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-008",
@@ -429,7 +429,7 @@
     ],
     "answer": "口語自由詩",
     "explanation": "口語（今の言葉）＋自由詩（音数が自由）。中学校の教科書の詩の多くはこれです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-001",
@@ -447,7 +447,7 @@
     ],
     "answer": "宮沢賢治",
     "explanation": "『注文の多い料理店』『銀河鉄道の夜』などでも知られる作家です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-002",
@@ -465,7 +465,7 @@
     ],
     "answer": "ある牛飼い",
     "explanation": "物語は「ある牛飼い」が聞き手に語って聞かせる形で進みます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-003",
@@ -483,7 +483,7 @@
     ],
     "answer": "白い象",
     "explanation": "ふらりとやって来た白象を、オツベルは自分のものにしようとたくらみます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-004",
@@ -501,7 +501,7 @@
     ],
     "answer": "うまい言葉でだまし、重い仕事をさせ、えさを減らしていった",
     "explanation": "白象を利用して働かせ続ける、オツベルのずるさが描かれています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-005",
@@ -519,7 +519,7 @@
     ],
     "answer": "仲間の象たちに助けを求める手紙を書いた",
     "explanation": "手紙を受け取った仲間の象たちが、白象を助けに押し寄せます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-006",
@@ -537,7 +537,7 @@
     ],
     "answer": "助かった喜びだけでなく、争いの結果や自分の体験へのやりきれない思いもあった",
     "explanation": "単純な「めでたし」ではない終わり方が、読者に考える余地を残しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-007",
@@ -555,7 +555,7 @@
     ],
     "answer": "オノマトペ（擬音語・擬態語）",
     "explanation": "この作品は独特なオノマトペが多く、場面の様子を生き生きと伝えています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-008",
@@ -573,6 +573,6 @@
     ],
     "answer": "「第一日曜」「第二日曜」「第五日曜」と、日曜ごとに場面が分かれている",
     "explanation": "日曜ごとの区切りで、白象のあつかわれ方が変わっていく様子が分かります。",
-    "checked": false
+    "checked": true
   }
 ]
