@@ -23,6 +23,8 @@ const PRESETS = {
   festival:         { fog: [200, 100, 60], fogA: 0.1, part: [255, 190, 120], partN: 36, sigil: 0 },
   shrine:           { fog: [70, 80, 140], fogA: 0.16, part: [210, 220, 255], partN: 30, sigil: 0 },
   infirmary:        { fog: [180, 170, 190], fogA: 0.06, part: [255, 250, 235], partN: 10, sigil: 0 },
+  world_archive:    { fog: [60, 150, 160], fogA: 0.14, part: [170, 235, 240], partN: 44, sigil: 0.2, sigilY: 0.34 },
+  blank_room:       { fog: [210, 205, 195], fogA: 0.12, part: [240, 238, 230], partN: 30, sigil: 0 },
 };
 
 const MAX_PART = 80;

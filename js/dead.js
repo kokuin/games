@@ -1,5 +1,5 @@
 // DEAD END 画面と死亡図鑑。死亡の一覧は data/endings.json にある。
-import { S } from './state.js';
+import { S, SYSTEMS } from './state.js';
 import { fetchJson } from './scenario.js';
 import * as sound from './sound.js';
 import * as growth from './growth.js';
@@ -30,7 +30,8 @@ export function has(id) {
 
 function fill(s) {
   const g = S.game;
-  return String(s || '').replaceAll('{主人公}', g.names.hero).replaceAll('{ライバル}', g.names.rival);
+  return String(s || '').replaceAll('{主人公}', g.names.hero).replaceAll('{ライバル}', g.names.rival)
+    .replaceAll('{弱点}', SYSTEMS[growth.weakest(g)].name);
 }
 
 /**
