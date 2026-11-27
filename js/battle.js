@@ -60,10 +60,11 @@ function makePools(enemy, part = enemy.part) {
   }
   return pools;
 }
-function pickQuestion(pool) {
+/** 同じ戦いの中ではなるべく同じ問題を出さずに、刻印Lv に合った難易度の問題を選ぶ */
+function pickQuestion(pool, lv) {
   let rest = pool.list.filter((q) => !pool.used.includes(q.id));
   if (!rest.length) { pool.used = []; rest = pool.list; }
-  const q = Q.shuffle([...rest])[0];
+  const q = Q.pickByLevel(rest, lv, growth.balance.difficulty?.bands);
   pool.used.push(q.id);
   return q;
 }
@@ -158,16 +159,30 @@ export async function run(id, opts = {}) {
     }).finally(() => closeOverlay('quiz'));
   };
 
+  // 問題の難易度を決めるときの Lv（ボス戦は難しめ）
+  const lvFor = (k) => g.stats[k].lv + (enemy.boss ? (growth.balance.difficulty?.bossLvBonus || 0) : 0);
+  const levelRate = (q) => (B().levelRate || [1, 1, 1])[(q.level || 1) - 1] || 1;
+  const stars = (q) => '★'.repeat(q.level || 1);
+  // コマンドに出す「出やすい難しさ」（例：★〜★★）
+  st.diffLabel = (k) => {
+    const lv = lvFor(k);
+    const band = [...(growth.balance.difficulty?.bands || [])].sort((a, b) => b.minLv - a.minLv).find((b) => lv >= b.minLv);
+    const ls = band ? [1, 2, 3].filter((l) => band.weights[l - 1] > 0) : [1, 2, 3];
+    const lo = Math.min(...ls), hi = Math.max(...ls);
+    return lo === hi ? '★'.repeat(lo) : '★'.repeat(lo) + '〜' + '★'.repeat(hi);
+  };
+
   for (;;) {
     // ===== 攻撃ターン =====
     view.update(st, g);
     const choice = await view.command(st, g, usable, B().comboMax);
     const ougi = choice === 'ougi';
     const s = ougi ? (g.tokui && pools[g.tokui].list.length ? g.tokui : strongest(g, usable)) : choice;
-    const q = pickQuestion(pools[s]);
+    const q = pickQuestion(pools[s], lvFor(s));
     const ok = await ask1(q, (ougi ? '奥義：' : '攻撃：') + SYSTEMS[s].name, 'c-' + s);
     if (ok) {
-      let dmg = attackPower(g, s);
+      // 難しい問題ほど、強い術になる
+      let dmg = attackPower(g, s) * levelRate(q);
       const weakHit = s === st.weak;
       if (weakHit) dmg *= B().weakRate;
       if (s === g.tokui) dmg *= B().tokuiRate;
@@ -180,7 +195,7 @@ export async function run(id, opts = {}) {
       view.hitEnemy(dmg, weakHit);
       view.update(st, g);
       if (weakHit) st.weakKnown = true;
-      await say(`${ougi ? '領域奥義・' : ''}${SYSTEMS[s].name}が命中！　${dmg}のダメージ${weakHit ? '　――弱点を突いた！' : ''}`, '');
+      await say(`${ougi ? '領域奥義・' : ''}${SYSTEMS[s].name}${stars(q)}が命中！　${dmg}のダメージ${weakHit ? '　――弱点を突いた！' : ''}`, '');
     } else {
       st.combo = 0;
       view.update(st, g);
@@ -201,13 +216,13 @@ export async function run(id, opts = {}) {
     await say(st.streak > 0
       ? line(enemy.taunts, 'wrong', { s: target }, st.streak - 1) || line(enemy.taunts, 'kanpa', { s: target })
       : line(enemy.taunts, 'kanpa', { s: target }) || `${SYSTEMS[target].name}が狙われている！`);
-    const dq = pickQuestion(pools[target]);
+    const dq = pickQuestion(pools[target], lvFor(target));
     const dok = await ask1(dq, '防御：' + SYSTEMS[target].name, 'c-' + target);
     view.clearKanpa();
     if (dok) {
       st.streak = 0;
       st.combo = Math.min(B().comboMax, st.combo + 1);
-      const counter = Math.max(B().minDamage, Math.round(attackPower(g, target) * B().counterRate * dealtRate));
+      const counter = Math.max(B().minDamage, Math.round(attackPower(g, target) * levelRate(dq) * B().counterRate * dealtRate));
       st.ehp = Math.max(0, st.ehp - counter);
       sound.se('impact');
       view.hitEnemy(counter, false);

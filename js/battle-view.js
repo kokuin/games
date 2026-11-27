@@ -78,7 +78,7 @@ export function command(st, g, usable, comboMax) {
       const can = usable.includes(k);
       const weak = st.weakKnown && st.weak === k;
       return `<button class="btn c-${k}" data-c="${k}" ${can ? '' : 'disabled'}>` +
-        `<span>${SYSTEMS[k].name}</span><small>${SYSTEMS[k].subject} Lv${g.stats[k].lv}${g.tokui === k ? ' ★' : ''}${weak ? ' 弱点' : ''}${can ? '' : '（問題なし）'}</small></button>`;
+        `<span>${SYSTEMS[k].name}${g.tokui === k ? '（特異）' : ''}</span><small>Lv${g.stats[k].lv}・問題${st.diffLabel ? st.diffLabel(k) : ''}${weak ? '・弱点' : ''}${can ? '' : '（問題なし）'}</small></button>`;
     }).join('')}</div>`;
   return new Promise((resolve) => {
     const ready = armAfter(500);

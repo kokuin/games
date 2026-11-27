@@ -75,6 +75,29 @@ export function answerText(q) {
   return Array.isArray(q.answer) ? q.answer[0] : q.answer;
 }
 
+/**
+ * 刻印Lv に合わせて、難易度の重みで1問選ぶ。
+ * bands：[{ minLv, weights: [難1, 難2, 難3] }]（balance.json の difficulty.bands）
+ * pool に、その重みの難易度の問題がなければ、ある難易度の中から選ぶ。
+ */
+export function pickByLevel(pool, lv, bands) {
+  if (!pool.length) return null;
+  const band = [...(bands || [])].sort((a, b) => b.minLv - a.minLv).find((b) => lv >= b.minLv);
+  const weights = band ? band.weights : [1, 1, 1];
+  const have = [1, 2, 3].filter((l) => pool.some((q) => q.level === l));
+  let total = have.reduce((s, l) => s + (weights[l - 1] || 0), 0);
+  let level;
+  if (total <= 0) {
+    // 重みのある難易度の問題がない → いちばん近い（低い順に）難易度で補う
+    level = have[0];
+  } else {
+    let r = Math.random() * total;
+    level = have.find((l) => (r -= (weights[l - 1] || 0)) < 0) ?? have[have.length - 1];
+  }
+  const cand = pool.filter((q) => q.level === level);
+  return cand[Math.floor(Math.random() * cand.length)];
+}
+
 export function shuffle(a) {
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));

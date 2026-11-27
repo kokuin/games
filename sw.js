@@ -3,7 +3,7 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = 'f9698617a7';
+const VERSION = 'f4f1e30426';
 const FILES = [
   "./",
   "./assets/icons/favicon-32.png",

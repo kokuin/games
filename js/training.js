@@ -161,12 +161,23 @@ function pick(pool, n, curseMode) {
   const g = S.game;
   if (curseMode) return Q.shuffle([...pool]).slice(0, n);
   const cursed = Q.shuffle(pool.filter((q) => g.curses.includes(q.id)));
-  const rest = Q.shuffle(pool.filter((q) => !g.curses.includes(q.id)));
+  const rest = pool.filter((q) => !g.curses.includes(q.id));
   const nc = Math.min(cursed.length, Math.ceil(n * growth.balance.training.cursePriority));
-  const list = cursed.slice(0, nc).concat(rest.slice(0, n - nc));
+  // 呪い以外は、その系統の刻印Lvに合った難易度の割合で選ぶ（Lvが上がるほど難しい問題が増える）
+  const picked = [];
+  const left = [...rest];
+  while (picked.length < n - nc && left.length) {
+    const q = Q.pickByLevel(left, g.stats[q0(left).subject].lv, growth.balance.difficulty?.bands);
+    picked.push(q);
+    left.splice(left.indexOf(q), 1);
+  }
+  const list = cursed.slice(0, nc).concat(picked);
   if (list.length < n) list.push(...cursed.slice(nc, nc + n - list.length));
   return Q.shuffle(list);
 }
+
+// 単元の問題はどれも同じ系統なので、先頭の問題の系統を使う
+const q0 = (list) => list[0];
 
 async function run(pool, { title, subject, curseMode = false }) {
   const g = S.game;

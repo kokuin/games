@@ -113,7 +113,8 @@ function setHead(label, cls, progress) {
  *   戻り値 { html: 結果欄に足す文, silent: 正解・不正解の音を鳴らさない, wait: 「次へ」を押せるまでのミリ秒 }
  */
 export function ask(q, { label, cls, progress, onAnswer, timeLimit = 0 }) {
-  setHead(label, cls, progress);
+  // 難易度を★で表示（★＝やさしい、★★★＝難しい）
+  setHead(label + '　' + '★'.repeat(q.level || 1), cls, progress);
   const body = $('#quiz-body');
   body.scrollTop = 0;
   body.innerHTML = (timeLimit ? `<div class="q-timer"><i style="animation-duration:${timeLimit}s"></i></div>` : '') +

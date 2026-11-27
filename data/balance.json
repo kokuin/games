@@ -22,6 +22,16 @@
     "cursePriority": 0.3
   },
 
+  "difficulty": {
+    "_説明": "その系統の刻印Lvに合わせて、出る問題の難易度（1〜3）の割合を変える。bands は Lv の下限ごとの [難易度1, 難易度2, 難易度3] の重み。bossLvBonus はボス戦で Lv を何段上とみなすか（ボスは難しめ）。",
+    "bands": [
+      { "minLv": 1, "weights": [7, 3, 0] },
+      { "minLv": 5, "weights": [3, 5, 2] },
+      { "minLv": 10, "weights": [1, 5, 4] }
+    ],
+    "bossLvBonus": 3
+  },
+
   "rescue": {
     "_説明": "救済。同じ結界から hintAfter 回死ぬとヒント（endings.json の hint）、adviceAfter 回で修行を勧めるセリフ（data/rescue.json）が出る。",
     "hintAfter": 3,
@@ -36,6 +46,8 @@
     "atkBase": 8,
     "atkPerLevel": 2,
     "_倍率の説明": "weakRate＝敵の弱点を突いたとき、tokuiRate＝特異系統、ougiRate＝奥義、wrongDefenseRate＝防御で外したときの被ダメージ、counterRate＝防御で正解したときの反撃（攻撃の何倍か）",
+    "_難易度の説明": "levelRate は、正解した問題の難易度（1・2・3）ごとの攻撃の倍率。難しい問題ほど強い術になる。",
+    "levelRate": [1, 1.3, 1.7],
     "weakRate": 2,
     "tokuiRate": 1.5,
     "ougiRate": 3,
