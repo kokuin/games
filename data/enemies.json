@@ -123,6 +123,37 @@
       "bgm": "tension"
     },
     {
+      "id": "matsuri",
+      "name": "祭囃子の虚喰い",
+      "look": "uro",
+      "hp": 120,
+      "atk": 15,
+      "weak": "eng",
+      "part": 2,
+      "boss": false,
+      "recLv": 4,
+      "taunts": "matsuri",
+      "deadId": "dead_ch04_03",
+      "intro": "笛と太鼓の音が、ふいにねじれた。夜店の灯りの下から、お囃子にあわせて体をゆらす影が這い出してくる。",
+      "bgm": "tension"
+    },
+    {
+      "id": "kanpa_oni",
+      "name": "看破の虚喰い",
+      "look": "uro",
+      "hp": 230,
+      "atk": 19,
+      "weak": "soc",
+      "part": 2,
+      "boss": true,
+      "timeLimit": 30,
+      "recLv": 5,
+      "taunts": "kanpa_oni",
+      "deadId": "dead_ch04_04",
+      "intro": "顔じゅうに、いくつもの目がひらいていた。そのすべてが、こちらの紋の、いちばん細いところだけを見つめている。",
+      "bgm": "tension"
+    },
+    {
       "id": "training_shade",
       "name": "修練の影",
       "look": "shade",

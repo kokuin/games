@@ -7,7 +7,7 @@ export const BG_NAMES = [
   'stairs', 'rooftop', 'void', 'awaken', 'dawn',
   'academy_hall', 'archive', 'seal_door',
   'night_street', 'bookshop', 'moon_library',
-  'exam_hall',
+  'exam_hall', 'festival', 'shrine', 'infirmary',
 ];
 
 let currentBg = 'title';

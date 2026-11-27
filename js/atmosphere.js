@@ -19,6 +19,10 @@ const PRESETS = {
   night_street:     { fog: [70, 75, 120], fogA: 0.12, part: [220, 220, 255], partN: 14, sigil: 0 },
   bookshop:         { fog: [150, 100, 60], fogA: 0.1, part: [255, 220, 170], partN: 26, sigil: 0 },
   moon_library:     { fog: [120, 130, 200], fogA: 0.16, part: [235, 235, 255], partN: 50, sigil: 0.25, sigilY: 0.6 },
+  exam_hall:        { fog: [150, 60, 80], fogA: 0.1, part: [255, 200, 180], partN: 20, sigil: 0 },
+  festival:         { fog: [200, 100, 60], fogA: 0.1, part: [255, 190, 120], partN: 36, sigil: 0 },
+  shrine:           { fog: [70, 80, 140], fogA: 0.16, part: [210, 220, 255], partN: 30, sigil: 0 },
+  infirmary:        { fog: [180, 170, 190], fogA: 0.06, part: [255, 250, 235], partN: 10, sigil: 0 },
 };
 
 const MAX_PART = 80;

@@ -261,3 +261,62 @@
   transform-origin: bottom;
   opacity: 0.85;
 }
+
+/* ===== 第4章 ===== */
+/* 夏祭りの夜：並ぶ提灯と夜店の灯り */
+.bg-festival {
+  background:
+    radial-gradient(circle at 12% 22%, rgba(255, 120, 60, 0.75) 0 7px, rgba(255, 90, 40, 0.18) 16px, transparent 40px),
+    radial-gradient(circle at 30% 18%, rgba(255, 120, 60, 0.75) 0 7px, rgba(255, 90, 40, 0.18) 16px, transparent 40px),
+    radial-gradient(circle at 50% 16%, rgba(255, 120, 60, 0.75) 0 7px, rgba(255, 90, 40, 0.18) 16px, transparent 40px),
+    radial-gradient(circle at 70% 18%, rgba(255, 120, 60, 0.75) 0 7px, rgba(255, 90, 40, 0.18) 16px, transparent 40px),
+    radial-gradient(circle at 88% 22%, rgba(255, 120, 60, 0.75) 0 7px, rgba(255, 90, 40, 0.18) 16px, transparent 40px),
+    radial-gradient(ellipse 80% 30% at 50% 70%, rgba(255, 160, 80, 0.18), transparent 70%),
+    linear-gradient(180deg, #08061a 0%, #1a0f2a 45%, #2a1410 62%, #0b0606 100%);
+}
+.bg-festival::before { /* 夜店の屋根 */
+  left: -5%; right: -5%; top: 52%; height: 14%;
+  background: repeating-linear-gradient(90deg, rgba(150, 30, 30, 0.85) 0 30px, rgba(240, 230, 210, 0.7) 30px 60px);
+  clip-path: polygon(0 40%, 100% 40%, 100% 100%, 0 100%);
+  opacity: 0.6;
+}
+.bg-festival::after { /* 提灯をつなぐ紐 */
+  left: 0; right: 0; top: 14%; height: 12%;
+  border-top: 1px solid rgba(255, 200, 150, 0.25);
+  border-radius: 50% 50% 0 0 / 40% 40% 0 0;
+}
+
+/* 夜の神社：鳥居と石段 */
+.bg-shrine {
+  background:
+    radial-gradient(circle at 78% 14%, #f4f1e4 0 18px, rgba(220, 220, 200, 0.25) 22px, transparent 70px),
+    linear-gradient(180deg, #04050d 0%, #0b0d1e 55%, #070709 100%);
+}
+.bg-shrine::before { /* 鳥居 */
+  left: 50%; top: 22%; width: 220px; height: 220px;
+  margin-left: -110px;
+  background:
+    linear-gradient(#7a1a1a, #7a1a1a) 0 0 / 100% 14px no-repeat,
+    linear-gradient(#5e1414, #5e1414) 8% 26px / 84% 9px no-repeat,
+    linear-gradient(#6a1717, #6a1717) 20% 0 / 12px 100% no-repeat,
+    linear-gradient(#6a1717, #6a1717) 80% 0 / 12px 100% no-repeat;
+  filter: drop-shadow(0 0 12px rgba(200, 40, 40, 0.35));
+}
+.bg-shrine::after { /* 石段 */
+  left: 20%; right: 20%; bottom: 0; height: 22%;
+  background: repeating-linear-gradient(0deg, #1a1a20 0 6px, #0d0d12 6px 16px);
+  clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%);
+}
+
+/* 医務室：白い寝台と、窓からの朝の光 */
+.bg-infirmary {
+  background:
+    linear-gradient(120deg, transparent 35%, rgba(255, 245, 220, 0.12) 45%, transparent 60%),
+    linear-gradient(180deg, #1c1a22 0%, #24212a 60%, #121016 100%);
+}
+.bg-infirmary::before { /* 寝台 */
+  left: 18%; right: 18%; bottom: 14%; height: 16%;
+  background: linear-gradient(180deg, #d9d6e0 0 40%, #8f8a9a 40% 100%);
+  border-radius: 6px;
+  opacity: 0.5;
+}

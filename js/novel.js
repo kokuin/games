@@ -281,8 +281,8 @@ export function fill(s) {
     .replaceAll('{特異}', g.tokui ? SYSTEMS[g.tokui].name : '？？？')
     .replaceAll('{弱点}', SYSTEMS[growth.weakest(g)].name)
     .replaceAll('{基礎力}', String(growth.baseLevel(g)))
-    // そのほかの {名前} は、同じ名前のフラグの値（例：{試験点}）
-    .replace(/\{([^{}\s]+)\}/g, (m, k) => (k in g.flags ? String(g.flags[k]) : m));
+    // そのほかの {名前} は、同じ名前のフラグの値（例：{試験点}）や、系統のLv（例：{言霊術Lv}）、{呪い}
+    .replace(/\{([^{}\s]+)\}/g, (m, k) => (k in g.flags || /Lv$/.test(k) || k === '呪い' ? String(flagValue(k)) : m));
 }
 
 function showText(c, my) {
