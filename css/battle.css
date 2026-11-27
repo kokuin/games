@@ -193,3 +193,4 @@
 .bt-sprite.rival .eye.l { left: 32%; }
 .bt-sprite.rival .eye.r { right: 32%; }
 .bt-sprite.rival .mouth { display: none; }
+.bt-text { white-space: pre-wrap; }

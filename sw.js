@@ -3,7 +3,7 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = '742302a73a';
+const VERSION = 'f9698617a7';
 const FILES = [
   "./",
   "./assets/icons/favicon-32.png",
@@ -58,11 +58,14 @@ const FILES = [
   "./data/rescue.json",
   "./data/scenario/ch00.txt",
   "./data/scenario/ch01.txt",
+  "./data/scenario/ch02.txt",
   "./data/scenario/index.json",
   "./data/taunts/hanten.json",
+  "./data/taunts/mojikui.json",
   "./data/taunts/rival.json",
   "./data/taunts/shade.json",
   "./data/taunts/shimi.json",
+  "./data/taunts/tsukuyomi.json",
   "./data/taunts/uro.json",
   "./index.html",
   "./js/answer.js",

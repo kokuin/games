@@ -229,6 +229,17 @@ async function exec(c, g, my) {
       await doDead(e.deadId || 'dead_battle', my);
       return 'stop';
     }
+    case 'train': {
+      // 物語の途中で修行へ。終わったら次の行から続ける（自動では保存しない）
+      setSkip(false);
+      await new Promise((res) => training.open({ onExit: res }));
+      if (my !== token) return 'stop';
+      showScreen('novel');
+      effects.setBg(g.view.bg, true);
+      sound.bgm(g.view.bgm);
+      toast('修行の成果は、セーブすると記録されます');
+      return;
+    }
     case 'chapter': {
       // 「第一部「契約」\n第1章「刻印院」」なら、セーブ枠などに出す章の名前は最後の行の「第1章」
       const lines = c.arg.split('\\n');
@@ -255,7 +266,8 @@ export function fill(s) {
     .replaceAll('{主人公}', g.names.hero || '？？？')
     .replaceAll('{ライバル}', g.names.rival || '？？？')
     .replaceAll('{特異}', g.tokui ? SYSTEMS[g.tokui].name : '？？？')
-    .replaceAll('{弱点}', SYSTEMS[growth.weakest(g)].name);
+    .replaceAll('{弱点}', SYSTEMS[growth.weakest(g)].name)
+    .replaceAll('{基礎力}', String(growth.baseLevel(g)));
 }
 
 function showText(c, my) {
@@ -360,9 +372,18 @@ function applyOps(ops) {
   }
 }
 
+/**
+ * 条件で使える値。フラグのほかに、
+ * 特異（系統の名前）、基礎力（いちばん低いLv）、詠唱術Lv・演算術Lv・錬成術Lv・記録術Lv・言霊術Lv、呪い（数）。
+ */
 function flagValue(name) {
   const g = S.game;
   if (name === '特異') return g.tokui ? SYSTEMS[g.tokui].name : '';
+  if (name === '基礎力') return growth.baseLevel(g);
+  if (name === '呪い') return (g.curses || []).length;
+  for (const k of Object.keys(SYSTEMS)) {
+    if (name === SYSTEMS[k].name + 'Lv' || name === SYSTEMS[k].subject + 'Lv') return g.stats[k].lv;
+  }
   return g.flags[name] ?? 0;
 }
 

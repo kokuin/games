@@ -44,6 +44,13 @@
     "comboMax": 5,
     "_時間の説明": "ボス戦の1問あたりの制限時間（秒）。敵ごとに enemies.json の timeLimit で変えられる。",
     "bossTime": 30,
-    "minDamage": 1
+    "minDamage": 1,
+    "_Lv差の説明": "敵の推奨Lv（enemies.json の recLv）と自分の基礎力の差。足りないLvごとに、受けるダメージが takenPerLv 増え、与えるダメージが dealtPerLv 減る。上回るときは逆に楽になる。差は maxGap まで数える。",
+    "takenPerLv": 0.15,
+    "dealtPerLv": 0.1,
+    "maxGap": 5,
+    "_呪いの説明": "ボス戦では、忘却の呪い1つにつき、ボスの体力と攻撃力が cursePerOne 増える（上限 curseMax）。",
+    "cursePerOne": 0.02,
+    "curseMax": 0.5
   }
 }

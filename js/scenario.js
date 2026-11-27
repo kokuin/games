@@ -28,7 +28,7 @@ export async function fetchJson(path) {
   return res.json();
 }
 
-const SIMPLE = ['bg', 'bgm', 'se', 'jump', 'save', 'dead', 'end', 'wait', 'fx', 'chapter'];
+const SIMPLE = ['bg', 'bgm', 'se', 'jump', 'save', 'dead', 'end', 'wait', 'fx', 'chapter', 'train'];
 
 export function parse(text, file) {
   const lines = text.replace(/^﻿/, '').replace(/\r/g, '').split('\n');
@@ -69,7 +69,7 @@ export function parse(text, file) {
       if (!cur) { err(ln, '@scene より前に命令があります'); continue; }
 
       if (SIMPLE.includes(cmd)) {
-        if (!arg && cmd !== 'end') err(ln, `@${cmd} のあとに名前や数字が必要です`);
+        if (!arg && cmd !== 'end' && cmd !== 'train') err(ln, `@${cmd} のあとに名前や数字が必要です`);
         if (cmd === 'end') {
           // @end 表示する文 -> 次の章の最初の場面（省略可）
           const mm = arg.match(/^(.*?)\s*(?:->|→)\s*(\S+)$/);

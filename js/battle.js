@@ -91,6 +91,20 @@ export async function run(id, opts = {}) {
   // 名前や文の {主人公} {ライバル} を置きかえた敵
   const name = (s) => String(s || '').replaceAll('{主人公}', g.names.hero || '').replaceAll('{ライバル}', g.names.rival || '');
   const enemy = { ...enemies[id], name: name(enemies[id].name), intro: name(enemies[id].intro) };
+
+  // ボスは、忘却の呪いが多いほど強くなる
+  const curses = (g.curses || []).length;
+  const curseBoost = enemy.boss ? Math.min(B().curseMax, B().cursePerOne * curses) : 0;
+  if (curseBoost > 0) {
+    enemy.hp = Math.round(enemy.hp * (1 + curseBoost));
+    enemy.atk = Math.round(enemy.atk * (1 + curseBoost));
+  }
+  // 推奨Lv（基礎力）との差：足りないほど苦しく、上回るほど楽になる
+  const base = growth.baseLevel(g);
+  const gap = enemy.recLv ? Math.max(-B().maxGap, Math.min(B().maxGap, enemy.recLv - base)) : 0;
+  const takenRate = Math.max(0.4, 1 + B().takenPerLv * gap);
+  const dealtRate = Math.max(0.3, 1 - B().dealtPerLv * gap);
+
   const pools = makePools(enemy, opts.part ?? enemy.part);
   const usable = SYSTEM_KEYS.filter((k) => pools[k].list.length);
   const tally = answer.newTally();
@@ -121,6 +135,13 @@ export async function run(id, opts = {}) {
   await say(enemy.intro || `${enemy.name}が現れた。`, '');
   const intro = line(enemy.taunts, 'intro', {});
   if (intro) await say(intro);
+  if (enemy.recLv) {
+    await say(`推奨 基礎力 Lv${enemy.recLv}（いまの基礎力 Lv${base}）` +
+      (gap > 0 ? '\n……紋が細い。敵の力に押されている。' : gap < 0 ? '\n……紋に余裕がある。' : ''), '');
+  }
+  if (curseBoost > 0) {
+    await say(`忘却の呪い（${curses}）が、${enemy.name}に力を与えている……`, '');
+  }
 
   // ボスは戦う前に弱点を宣告する
   if (enemy.boss) {
@@ -151,7 +172,7 @@ export async function run(id, opts = {}) {
       if (weakHit) dmg *= B().weakRate;
       if (s === g.tokui) dmg *= B().tokuiRate;
       if (ougi) dmg *= B().ougiRate;
-      dmg = Math.max(B().minDamage, Math.round(dmg));
+      dmg = Math.max(B().minDamage, Math.round(dmg * dealtRate));
       st.ehp = Math.max(0, st.ehp - dmg);
       st.combo = ougi ? 0 : Math.min(B().comboMax, st.combo + 1);
       if (ougi) { effects.fx('kokuin'); sound.se('awaken'); await sleep(500); }
@@ -186,7 +207,7 @@ export async function run(id, opts = {}) {
     if (dok) {
       st.streak = 0;
       st.combo = Math.min(B().comboMax, st.combo + 1);
-      const counter = Math.max(B().minDamage, Math.round(attackPower(g, target) * B().counterRate));
+      const counter = Math.max(B().minDamage, Math.round(attackPower(g, target) * B().counterRate * dealtRate));
       st.ehp = Math.max(0, st.ehp - counter);
       sound.se('impact');
       view.hitEnemy(counter, false);
@@ -196,7 +217,7 @@ export async function run(id, opts = {}) {
       if (st.ehp <= 0) return finish('win');
     } else {
       st.combo = 0;
-      const dmg = Math.max(B().minDamage, enemy.atk - defense(g)) * B().wrongDefenseRate;
+      const dmg = Math.round(Math.max(B().minDamage, enemy.atk - defense(g)) * B().wrongDefenseRate * takenRate);
       st.php = Math.max(0, st.php - dmg);
       sound.se('impact');
       effects.fx('redflash');

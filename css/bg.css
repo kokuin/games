@@ -185,3 +185,61 @@
     radial-gradient(circle at 90% 50%, #d1ad66 0 7px, transparent 8px);
   filter: drop-shadow(0 0 6px #ff9a3a);
 }
+
+/* ===== 第2章 ===== */
+
+/* 夜の商店街：シャッターの列と、ぽつんとした街灯 */
+.bg-night_street {
+  background:
+    radial-gradient(circle at 72% 30%, rgba(255, 220, 150, 0.55) 0 6px, rgba(255, 200, 120, 0.18) 18px, transparent 90px),
+    linear-gradient(180deg, #05060d 0%, #0e1020 45%, #161420 62%, #08070b 62.3%, #050407 100%);
+}
+.bg-night_street::before { /* 両側の店とシャッター */
+  left: 0; right: 0; top: 30%; height: 33%;
+  background:
+    repeating-linear-gradient(0deg, rgba(60, 60, 75, 0.5) 0 2px, transparent 2px 7px),
+    repeating-linear-gradient(90deg, #0d0c13 0 70px, #08070c 70px 78px);
+  opacity: 0.85;
+}
+.bg-night_street::after { /* 道 */
+  left: -20%; right: -20%; top: 62%; bottom: 0;
+  background: repeating-linear-gradient(90deg, transparent 0 46%, rgba(200, 200, 230, 0.08) 46% 54%, transparent 54% 100%);
+  transform: perspective(250px) rotateX(50deg);
+  transform-origin: top;
+}
+
+/* 古書店：あたたかい灯りと、ぎっしりの古本 */
+.bg-bookshop {
+  background:
+    radial-gradient(ellipse 50% 35% at 50% 20%, rgba(255, 190, 110, 0.28), transparent 70%),
+    linear-gradient(180deg, #1a100a 0%, #120a07 60%, #0a0605 100%);
+}
+.bg-bookshop::before { /* 本棚 */
+  left: 4%; right: 4%; top: 12%; bottom: 18%;
+  background:
+    repeating-linear-gradient(0deg, #2a1a0f 0 5px, transparent 5px 54px),
+    repeating-linear-gradient(90deg, rgba(120, 70, 40, 0.75) 0 6px, rgba(80, 50, 30, 0.75) 6px 10px, rgba(150, 110, 60, 0.6) 10px 13px, rgba(60, 40, 50, 0.7) 13px 18px, transparent 18px 19px);
+  box-shadow: inset 0 0 50px #000;
+}
+.bg-bookshop::after { /* 帳場（カウンター） */
+  left: 0; right: 0; bottom: 0; height: 20%;
+  background: linear-gradient(180deg, #2c1a10, #120a06);
+  border-top: 3px solid #3d2616;
+}
+
+/* 月の書庫：月光の差す、宙に浮かぶ書架 */
+.bg-moon_library {
+  background:
+    radial-gradient(circle at 50% 18%, #fdfbf0 0 34px, rgba(230, 230, 200, 0.35) 40px, rgba(160, 170, 220, 0.12) 120px, transparent 220px),
+    linear-gradient(180deg, #050816 0%, #0d1230 50%, #070814 100%);
+}
+.bg-moon_library::before { /* 浮かぶ書架 */
+  left: 8%; right: 8%; top: 45%; height: 30%;
+  background:
+    repeating-linear-gradient(90deg, rgba(200, 210, 255, 0.12) 0 4px, rgba(80, 90, 150, 0.35) 4px 9px, transparent 9px 11px),
+    repeating-linear-gradient(0deg, rgba(200, 210, 255, 0.2) 0 2px, transparent 2px 36px);
+  transform: perspective(300px) rotateX(18deg);
+  animation: libFloat 6s ease-in-out infinite;
+}
+@keyframes libFloat { 50% { transform: perspective(300px) rotateX(18deg) translateY(-8px); } }
+@media (prefers-reduced-motion: reduce) { .bg-moon_library::before { animation: none; } }

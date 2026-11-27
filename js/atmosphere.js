@@ -16,6 +16,9 @@ const PRESETS = {
   academy_hall:     { fog: [150, 90, 60], fogA: 0.12, part: [255, 210, 150], partN: 40, sigil: 0.35, sigilY: 0.2 },
   archive:          { fog: [90, 60, 40], fogA: 0.16, part: [220, 190, 150], partN: 30, sigil: 0 },
   seal_door:        { fog: [130, 30, 50], fogA: 0.14, part: [255, 170, 110], partN: 24, sigil: 0 },
+  night_street:     { fog: [70, 75, 120], fogA: 0.12, part: [220, 220, 255], partN: 14, sigil: 0 },
+  bookshop:         { fog: [150, 100, 60], fogA: 0.1, part: [255, 220, 170], partN: 26, sigil: 0 },
+  moon_library:     { fog: [120, 130, 200], fogA: 0.16, part: [235, 235, 255], partN: 50, sigil: 0.25, sigilY: 0.6 },
 };
 
 const MAX_PART = 80;

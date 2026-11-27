@@ -12,7 +12,8 @@
     "taunts": "煽りセリフのファイル名（data/taunts/○○.json）",
     "deadId": "負けたときのDEAD END（data/endings.json の id）",
     "intro": "戦いのはじめの文",
-    "bgm": "戦闘中のBGM"
+    "bgm": "戦闘中のBGM",
+    "recLv": "推奨Lv（基礎力）。足りないと受けるダメージが増え、与えるダメージが減る（balance.json の takenPerLv など）。書かなければLv差なし"
   },
   "enemies": [
     {
@@ -27,7 +28,8 @@
       "taunts": "uro",
       "deadId": "dead_ch00_05",
       "intro": "影が、ふたたび形を成した。",
-      "bgm": "tension"
+      "bgm": "tension",
+      "recLv": 1
     },
     {
       "id": "shimi",
@@ -41,7 +43,8 @@
       "taunts": "shimi",
       "deadId": "dead_ch01_03",
       "intro": "書架のすき間から、白い紙きれのような影が、いくつも這い出してきた。",
-      "bgm": "tension"
+      "bgm": "tension",
+      "recLv": 1
     },
     {
       "id": "hanten",
@@ -56,6 +59,38 @@
       "taunts": "hanten",
       "deadId": "dead_ch01_04",
       "intro": "扉の奥の闇が、裏返るようにふくらんだ。上と下が、右と左が、ゆっくりと入れかわっていく。",
+      "bgm": "tension",
+      "recLv": 2
+    },
+    {
+      "id": "mojikui",
+      "name": "文字喰いの虚喰い",
+      "look": "uro",
+      "hp": 80,
+      "atk": 13,
+      "weak": "soc",
+      "part": 1,
+      "boss": false,
+      "recLv": 2,
+      "taunts": "mojikui",
+      "deadId": "dead_ch02_02",
+      "intro": "写本の頁から、黒いしみのような影がにじみ出し、文字をすすりながら形をとった。",
+      "bgm": "tension"
+    },
+    {
+      "id": "tsukuyomi",
+      "name": "月詠みの虚喰い",
+      "look": "uro",
+      "hp": 190,
+      "atk": 17,
+      "weak": "jpn",
+      "part": 1,
+      "boss": true,
+      "timeLimit": 30,
+      "recLv": 3,
+      "taunts": "tsukuyomi",
+      "deadId": "dead_ch02_03",
+      "intro": "月の光が、ひとつの影に吸いこまれていく。十二単の裾のような闇をひきずって、それは静かに顔を上げた。",
       "bgm": "tension"
     },
     {
