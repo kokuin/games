@@ -1,0 +1,648 @@
+[
+  {
+    "id": "soc-afr-001",
+    "subject": "soc",
+    "unit": "アフリカ州",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "アフリカ大陸の北部に広がる、世界最大の砂漠は？",
+    "choices": [
+      "サハラ砂漠",
+      "ゴビ砂漠",
+      "アタカマ砂漠",
+      "カラハリ砂漠"
+    ],
+    "answer": "サハラ砂漠",
+    "explanation": "サハラ砂漠はアフリカ北部に広がる世界最大の砂漠です。",
+    "checked": false
+  },
+  {
+    "id": "soc-afr-002",
+    "subject": "soc",
+    "unit": "アフリカ州",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "アフリカ大陸の東部を北へ流れ、地中海に注ぐ世界最長級の川は？",
+    "choices": [
+      "ナイル川",
+      "アマゾン川",
+      "ミシシッピ川",
+      "コンゴ川"
+    ],
+    "answer": "ナイル川",
+    "explanation": "ナイル川は世界最長級の川。流域ではむかしから農業がさかんです。",
+    "checked": false
+  },
+  {
+    "id": "soc-afr-003",
+    "subject": "soc",
+    "unit": "アフリカ州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "アフリカの国境に、直線の部分が多いのはなぜ？",
+    "choices": [
+      "植民地時代にヨーロッパの国々が緯線や経線などをもとに境界を引いたから",
+      "川や山脈がまったくないから",
+      "住民の話し合いで決めたから",
+      "砂漠の形にそって引いたから"
+    ],
+    "answer": "植民地時代にヨーロッパの国々が緯線や経線などをもとに境界を引いたから",
+    "explanation": "民族の分布を考えずに引かれた境界が、今の国境に残っています。",
+    "checked": false
+  },
+  {
+    "id": "soc-afr-004",
+    "subject": "soc",
+    "unit": "アフリカ州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "ギニア湾岸の国々で栽培がさかんな、チョコレートの原料は？",
+    "choices": [
+      "カカオ",
+      "コーヒー",
+      "茶",
+      "綿花"
+    ],
+    "answer": "カカオ",
+    "explanation": "コートジボワールやガーナなどでカカオの栽培がさかんです。",
+    "checked": false
+  },
+  {
+    "id": "soc-afr-005",
+    "subject": "soc",
+    "unit": "アフリカ州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "特定の農産物や鉱産資源の輸出にたよる経済を何という？",
+    "choices": [
+      "モノカルチャー経済",
+      "市場経済",
+      "計画経済",
+      "自給自足経済"
+    ],
+    "answer": "モノカルチャー経済",
+    "explanation": "天候や国際価格の変化で収入が大きく変わり、経済が不安定になりやすいという課題があります。",
+    "checked": false
+  },
+  {
+    "id": "soc-afr-006",
+    "subject": "soc",
+    "unit": "アフリカ州",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "レアメタル（希少金属）について正しいものはどれ？",
+    "choices": [
+      "電子機器などに使われ、アフリカ南部などで多く産出される",
+      "どこでも大量にとれる金属",
+      "食料の一種",
+      "アフリカではまったくとれない"
+    ],
+    "answer": "電子機器などに使われ、アフリカ南部などで多く産出される",
+    "explanation": "コバルトやクロムなどのレアメタルは、スマートフォンなどの電子機器に欠かせません。",
+    "checked": false
+  },
+  {
+    "id": "soc-afr-007",
+    "subject": "soc",
+    "unit": "アフリカ州",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "サハラ砂漠の南のふちで、砂漠が広がっている現象を何という？",
+    "choices": [
+      "砂漠化",
+      "温暖化",
+      "都市化",
+      "高齢化"
+    ],
+    "answer": "砂漠化",
+    "explanation": "サヘルとよばれる地域で、干ばつや過放牧・過耕作により砂漠化が進んでいます。",
+    "checked": false
+  },
+  {
+    "id": "soc-nam-001",
+    "subject": "soc",
+    "unit": "北アメリカ州",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "北アメリカ大陸の西部に連なる、けわしい山脈は？",
+    "choices": [
+      "ロッキー山脈",
+      "アンデス山脈",
+      "アパラチア山脈",
+      "アルプス山脈"
+    ],
+    "answer": "ロッキー山脈",
+    "explanation": "西部にロッキー山脈、東部にはなだらかなアパラチア山脈があります。",
+    "checked": false
+  },
+  {
+    "id": "soc-nam-002",
+    "subject": "soc",
+    "unit": "北アメリカ州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "アメリカで、地域の気候や土に合った農作物を集中してつくることを何という？",
+    "choices": [
+      "適地適作",
+      "二期作",
+      "焼畑農業",
+      "遊牧"
+    ],
+    "answer": "適地適作",
+    "explanation": "小麦・とうもろこし・綿花など、それぞれの地域に合った作物を大規模に栽培しています。",
+    "checked": false
+  },
+  {
+    "id": "soc-nam-003",
+    "subject": "soc",
+    "unit": "北アメリカ州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "北緯37度より南の、先端技術産業などが発達した地域を何という？",
+    "choices": [
+      "サンベルト",
+      "プレーリー",
+      "グレートプレーンズ",
+      "フィヨルド"
+    ],
+    "answer": "サンベルト",
+    "explanation": "温暖で土地が広く、労働力も得やすいため、新しい工業が発達しました。",
+    "checked": false
+  },
+  {
+    "id": "soc-nam-004",
+    "subject": "soc",
+    "unit": "北アメリカ州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "サンフランシスコ近郊の、IT関連企業が集まる地域は？",
+    "choices": [
+      "シリコンバレー",
+      "ハリウッド",
+      "ウォール街",
+      "デトロイト"
+    ],
+    "answer": "シリコンバレー",
+    "explanation": "半導体の材料（シリコン）にちなんだよび名です。",
+    "checked": false
+  },
+  {
+    "id": "soc-nam-005",
+    "subject": "soc",
+    "unit": "北アメリカ州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "メキシコや中南米からアメリカに移り住んだ、スペイン語を話す人々を何という？",
+    "choices": [
+      "ヒスパニック",
+      "アボリジニ",
+      "マオリ",
+      "イヌイット"
+    ],
+    "answer": "ヒスパニック",
+    "explanation": "ヒスパニックは農場や工場などで重要な働き手になっています。",
+    "checked": false
+  },
+  {
+    "id": "soc-nam-006",
+    "subject": "soc",
+    "unit": "北アメリカ州",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "アメリカの農業の特徴として正しいものはどれ？",
+    "choices": [
+      "大型機械を使い、少ない人数で広い農地を経営する",
+      "家族だけで小さな畑を手作業で耕す",
+      "農産物の輸出はほとんどない",
+      "米づくりが中心"
+    ],
+    "answer": "大型機械を使い、少ない人数で広い農地を経営する",
+    "explanation": "企業的な大規模農業で、多くの農産物を世界に輸出しています（「世界の食料庫」）。",
+    "checked": false
+  },
+  {
+    "id": "soc-nam-007",
+    "subject": "soc",
+    "unit": "北アメリカ州",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "大量生産・大量消費の生活様式の問題点として考えられるものは？",
+    "choices": [
+      "大量のごみやエネルギー消費による環境への負担",
+      "人口が急に減ること",
+      "農業ができなくなること",
+      "川がなくなること"
+    ],
+    "answer": "大量のごみやエネルギー消費による環境への負担",
+    "explanation": "便利な暮らしの一方で、資源の使いすぎや環境への影響が課題になっています。",
+    "checked": false
+  },
+  {
+    "id": "soc-sam-001",
+    "subject": "soc",
+    "unit": "南アメリカ州",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "南アメリカ大陸の西部を南北に連なる山脈は？",
+    "choices": [
+      "アンデス山脈",
+      "ロッキー山脈",
+      "ヒマラヤ山脈",
+      "ウラル山脈"
+    ],
+    "answer": "アンデス山脈",
+    "explanation": "アンデス山脈は大陸の西側に南北に長く連なっています。",
+    "checked": false
+  },
+  {
+    "id": "soc-sam-002",
+    "subject": "soc",
+    "unit": "南アメリカ州",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "流域面積が世界最大の、南アメリカの川は？",
+    "choices": [
+      "アマゾン川",
+      "ナイル川",
+      "長江",
+      "ミシシッピ川"
+    ],
+    "answer": "アマゾン川",
+    "explanation": "アマゾン川の流域には、広大な熱帯雨林が広がっています。",
+    "checked": false
+  },
+  {
+    "id": "soc-sam-003",
+    "subject": "soc",
+    "unit": "南アメリカ州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "ブラジルでおもに使われている言語は？",
+    "choices": [
+      "ポルトガル語",
+      "スペイン語",
+      "英語",
+      "フランス語"
+    ],
+    "answer": "ポルトガル語",
+    "explanation": "ブラジルはポルトガルの植民地だったため。南アメリカの多くの国ではスペイン語が使われます。",
+    "checked": false
+  },
+  {
+    "id": "soc-sam-004",
+    "subject": "soc",
+    "unit": "南アメリカ州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "さとうきびなどからつくる、自動車の燃料などに使われるアルコール燃料は？",
+    "choices": [
+      "バイオエタノール",
+      "石油",
+      "石炭",
+      "天然ガス"
+    ],
+    "answer": "バイオエタノール",
+    "explanation": "ブラジルではさとうきびからバイオエタノールをつくり、自動車の燃料にしています。",
+    "checked": false
+  },
+  {
+    "id": "soc-sam-005",
+    "subject": "soc",
+    "unit": "南アメリカ州",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "アマゾンの熱帯雨林が減っている理由として正しいものはどれ？",
+    "choices": [
+      "農地や牧場の開発、道路建設などで森林が切られているから",
+      "雪が多く降るから",
+      "海の水があふれたから",
+      "人口がまったくいないから"
+    ],
+    "answer": "農地や牧場の開発、道路建設などで森林が切られているから",
+    "explanation": "開発と環境保全をどう両立させるか（持続可能な開発）が課題です。",
+    "checked": false
+  },
+  {
+    "id": "soc-sam-006",
+    "subject": "soc",
+    "unit": "南アメリカ州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "チリで産出量が多く、日本も多く輸入している鉱産資源は？",
+    "choices": [
+      "銅",
+      "金",
+      "ダイヤモンド",
+      "石炭"
+    ],
+    "answer": "銅",
+    "explanation": "チリは世界有数の銅の産出国です。",
+    "checked": false
+  },
+  {
+    "id": "soc-sam-007",
+    "subject": "soc",
+    "unit": "南アメリカ州",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "森林を焼いて、その灰を肥料にして作物をつくる農業を何という？",
+    "choices": [
+      "焼畑農業",
+      "適地適作",
+      "混合農業",
+      "酪農"
+    ],
+    "answer": "焼畑農業",
+    "explanation": "アマゾン川流域などで行われてきた伝統的な農業です。",
+    "checked": false
+  },
+  {
+    "id": "soc-oce-001",
+    "subject": "soc",
+    "unit": "オセアニア州",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "オーストラリアの先住民を何という？",
+    "choices": [
+      "アボリジニ",
+      "マオリ",
+      "イヌイット",
+      "ヒスパニック"
+    ],
+    "answer": "アボリジニ",
+    "explanation": "オーストラリアの先住民はアボリジニ。ニュージーランドの先住民はマオリです。",
+    "checked": false
+  },
+  {
+    "id": "soc-oce-002",
+    "subject": "soc",
+    "unit": "オセアニア州",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "ニュージーランドの先住民を何という？",
+    "choices": [
+      "マオリ",
+      "アボリジニ",
+      "イヌイット",
+      "ヒスパニック"
+    ],
+    "answer": "マオリ",
+    "explanation": "マオリの文化は、ニュージーランドの言葉や行事などに受けつがれています。",
+    "checked": false
+  },
+  {
+    "id": "soc-oce-003",
+    "subject": "soc",
+    "unit": "オセアニア州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "地表をけずって鉱物をほり出す方法を何という？",
+    "choices": [
+      "露天掘り",
+      "坑道掘り",
+      "養殖",
+      "干拓"
+    ],
+    "answer": "露天掘り",
+    "explanation": "オーストラリアでは鉄鉱石や石炭を露天掘りで大量にほり出しています。",
+    "checked": false
+  },
+  {
+    "id": "soc-oce-004",
+    "subject": "soc",
+    "unit": "オセアニア州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "オーストラリアの北西部で多く産出され、日本も多く輸入している資源は？",
+    "choices": [
+      "鉄鉱石",
+      "石油",
+      "銅",
+      "金"
+    ],
+    "answer": "鉄鉱石",
+    "explanation": "北西部で鉄鉱石、東部で石炭が多くとれます。",
+    "checked": false
+  },
+  {
+    "id": "soc-oce-005",
+    "subject": "soc",
+    "unit": "オセアニア州",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "オーストラリアがかつて行っていた、ヨーロッパ系以外の移民を制限する政策を何という？",
+    "choices": [
+      "白豪主義",
+      "多文化主義",
+      "モノカルチャー",
+      "適地適作"
+    ],
+    "answer": "白豪主義",
+    "explanation": "この政策をやめたあと、アジアからの移民が増え、今は多文化社会をめざしています。",
+    "checked": false
+  },
+  {
+    "id": "soc-oce-006",
+    "subject": "soc",
+    "unit": "オセアニア州",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "現在のオーストラリアとの貿易で、つながりが強くなっている地域は？",
+    "choices": [
+      "アジア",
+      "南極",
+      "アフリカ西部",
+      "北極"
+    ],
+    "answer": "アジア",
+    "explanation": "かつてはイギリスとのつながりが強かったですが、今は中国や日本などアジアとの貿易が中心です。",
+    "checked": false
+  },
+  {
+    "id": "soc-oce-007",
+    "subject": "soc",
+    "unit": "オセアニア州",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "南太平洋の島国で心配されている、地球温暖化による問題は？",
+    "choices": [
+      "海面の上昇で国土が水没するおそれ",
+      "寒さで海がこおる",
+      "人口が急に増えすぎる",
+      "火山が増える"
+    ],
+    "answer": "海面の上昇で国土が水没するおそれ",
+    "explanation": "ツバルなど海抜の低い島国では、海面上昇が深刻な問題になっています。",
+    "checked": false
+  },
+  {
+    "id": "soc-res-001",
+    "subject": "soc",
+    "unit": "地域調査の手法",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "地域調査で、最初にすることはどれ？",
+    "choices": [
+      "調査テーマを決める",
+      "まとめの発表をする",
+      "結論を書く",
+      "地図をしまう"
+    ],
+    "answer": "調査テーマを決める",
+    "explanation": "テーマを決める → 仮説を立てる → 調べる → まとめる → 発表する、の順に進めます。",
+    "checked": false
+  },
+  {
+    "id": "soc-res-002",
+    "subject": "soc",
+    "unit": "地域調査の手法",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "「なぜそうなるのか」を調べる前に立てる、予想の答えを何という？",
+    "choices": [
+      "仮説",
+      "結論",
+      "統計",
+      "凡例"
+    ],
+    "answer": "仮説",
+    "explanation": "仮説を立ててから調べると、何を確かめればよいかがはっきりします。",
+    "checked": false
+  },
+  {
+    "id": "soc-res-003",
+    "subject": "soc",
+    "unit": "地域調査の手法",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "実際にその場所へ行って調べることを何という？",
+    "choices": [
+      "野外調査（フィールドワーク）",
+      "文献調査",
+      "聞き取りだけ",
+      "インターネット調査"
+    ],
+    "answer": "野外調査（フィールドワーク）",
+    "explanation": "現地を歩いて観察し、写真やメモで記録します。",
+    "checked": false
+  },
+  {
+    "id": "soc-res-004",
+    "subject": "soc",
+    "unit": "地域調査の手法",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "地形図の地図記号「卍」が表すものは？",
+    "choices": [
+      "寺院",
+      "神社",
+      "郵便局",
+      "病院"
+    ],
+    "answer": "寺院",
+    "explanation": "卍は寺院、鳥居の形（⛩）は神社です。",
+    "checked": false
+  },
+  {
+    "id": "soc-res-005",
+    "subject": "soc",
+    "unit": "地域調査の手法",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "縮尺2万5千分の1の地形図で、地図上の4cmは実際の何m？（数字だけ）",
+    "answer": [
+      "1000",
+      "1000m",
+      "1km"
+    ],
+    "explanation": "4cm×25000＝100000cm＝1000m。",
+    "checked": false
+  },
+  {
+    "id": "soc-res-006",
+    "subject": "soc",
+    "unit": "地域調査の手法",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "地形図で、等高線の間隔がせまいところはどんな土地？",
+    "choices": [
+      "かたむきが急",
+      "かたむきがゆるやか",
+      "平らな土地",
+      "海の中"
+    ],
+    "answer": "かたむきが急",
+    "explanation": "等高線の間隔がせまいほど傾斜が急、広いほどゆるやかです。",
+    "checked": false
+  },
+  {
+    "id": "soc-res-007",
+    "subject": "soc",
+    "unit": "地域調査の手法",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "聞き取り調査をするときのマナーとして正しいものはどれ？",
+    "choices": [
+      "前もって約束を取り、終わったらお礼を伝える",
+      "約束なしで急に訪ねる",
+      "相手の話をさえぎって質問する",
+      "許可なく録音して公開する"
+    ],
+    "answer": "前もって約束を取り、終わったらお礼を伝える",
+    "explanation": "相手の時間をいただくので、事前の連絡とお礼が大切です。",
+    "checked": false
+  },
+  {
+    "id": "soc-res-008",
+    "subject": "soc",
+    "unit": "地域調査の手法",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "変化の様子（年ごとの人口の移り変わりなど）を表すのに向いているグラフは？",
+    "choices": [
+      "折れ線グラフ",
+      "円グラフ",
+      "帯グラフ",
+      "地図記号"
+    ],
+    "answer": "折れ線グラフ",
+    "explanation": "移り変わりは折れ線グラフ、割合は円グラフや帯グラフが向いています。",
+    "checked": false
+  }
+]

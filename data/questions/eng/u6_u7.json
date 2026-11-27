@@ -1,0 +1,636 @@
+[
+  {
+    "id": "eng-u6-001",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "「私は彼を知っています。」\nI know (　).",
+    "choices": [
+      "him",
+      "he",
+      "his",
+      "he's"
+    ],
+    "answer": "him",
+    "explanation": "動詞のあと（目的語）には「〜を」の形を使います。he → him。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-002",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "「これは彼女のかばんです。」\nThis is (　) bag.",
+    "choices": [
+      "her",
+      "she",
+      "hers",
+      "herself"
+    ],
+    "answer": "her",
+    "explanation": "名詞の前で「〜の」は her。hers は「彼女のもの」で、名詞の前には置きません。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-003",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "「これらは私たちの本です。」\nThese are (　) books.",
+    "choices": [
+      "our",
+      "we",
+      "us",
+      "ours"
+    ],
+    "answer": "our",
+    "explanation": "「私たちの」は our。we（私たちは）・us（私たちを）・ours（私たちのもの）と使い分けます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-004",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "Do you know Tom and Ken?\n― Yes, I know (　) well.",
+    "choices": [
+      "them",
+      "they",
+      "their",
+      "theirs"
+    ],
+    "answer": "them",
+    "explanation": "Tom and Ken（2人）を「彼らを」で受けるので them。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-005",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "「このペンは私のものです。」\nThis pen is (　).",
+    "choices": [
+      "mine",
+      "my",
+      "me",
+      "I"
+    ],
+    "answer": "mine",
+    "explanation": "「私のもの」は mine。1語で「私の〜」の意味になります。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-006",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "(　) notebook is this?\n― It's Aya's.",
+    "choices": [
+      "Whose",
+      "Who",
+      "Which",
+      "What"
+    ],
+    "answer": "Whose",
+    "explanation": "「だれの」は Whose。持ち主を答えるときは Aya's のように 's をつけます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-007",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "Whose bike is this?\n― It's (　).（彼のもの）",
+    "choices": [
+      "his",
+      "him",
+      "he",
+      "he's"
+    ],
+    "answer": "his",
+    "explanation": "「彼のもの」は his。his は「彼の」と「彼のもの」の両方の意味があります。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-008",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "(　) do you like, cats or dogs?\n― I like dogs.",
+    "choices": [
+      "Which",
+      "What",
+      "Who",
+      "Whose"
+    ],
+    "answer": "Which",
+    "explanation": "「AとBのどちら」は Which 〜, A or B? でたずねます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-009",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "Which is your umbrella, the red one or the blue one?\n― (　) one.",
+    "choices": [
+      "The blue",
+      "Yes, the blue",
+      "It's blue",
+      "Blue is"
+    ],
+    "answer": "The blue",
+    "explanation": "どちらかを選んで答えます。The blue one.（青いほうです）one は umbrella のくり返しをさける言葉。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-010",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "My father (　) a car.",
+    "choices": [
+      "has",
+      "have",
+      "haves",
+      "having"
+    ],
+    "answer": "has",
+    "explanation": "主語が三人称単数で現在のことなので、have は has になります。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-011",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "it（それ）の「それの」を表す形を書こう。",
+    "answer": [
+      "its"
+    ],
+    "explanation": "「それの」は its。アポストロフィのある it's は it is の短い形なので注意。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-012",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 2,
+    "type": "order",
+    "question": "「これはだれのかばんですか。」となるように並べよう。",
+    "choices": [
+      "Whose",
+      "bag",
+      "is",
+      "this"
+    ],
+    "answer": [
+      "Whose",
+      "bag",
+      "is",
+      "this"
+    ],
+    "explanation": "Whose ＋ 名詞 を文の最初に置き、そのあとに is this と疑問文の形を続けます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-013",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "正しい英文の組み合わせはどれ？",
+    "choices": [
+      "Is this your cap? ― No, it's not mine. It's my brother's.",
+      "Is this your cap? ― No, it's not my. It's my brother.",
+      "Is this you cap? ― No, it's not mine. It's my brother's.",
+      "Is this your cap? ― No, it's not me. It's my brother's."
+    ],
+    "answer": "Is this your cap? ― No, it's not mine. It's my brother's.",
+    "explanation": "「私のもの」は mine、「兄のもの」は my brother's。your（あなたの）も確認しよう。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-014",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "They are my friends. I like (　) very much.",
+    "choices": [
+      "them",
+      "they",
+      "their",
+      "theirs"
+    ],
+    "answer": "them",
+    "explanation": "like のあと（〜を）なので、they → them。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-015",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "Which subject do you like, math or science?\n― (　)",
+    "choices": [
+      "I like science.",
+      "Yes, I do.",
+      "It's math and science.",
+      "I don't like."
+    ],
+    "answer": "I like science.",
+    "explanation": "Which の疑問文には Yes / No ではなく、どちらかを選んで答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-016",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "「私たちのもの」を英語1語で書こう。",
+    "answer": [
+      "ours"
+    ],
+    "explanation": "we の「〜のもの」は ours。mine・yours・his・hers・ours・theirs とセットで覚えよう。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-017",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "Ken and I (　) good friends.",
+    "choices": [
+      "are",
+      "am",
+      "is",
+      "be"
+    ],
+    "answer": "are",
+    "explanation": "Ken and I（ケンと私）は2人＝複数なので、be動詞は are。",
+    "checked": false
+  },
+  {
+    "id": "eng-u6-018",
+    "subject": "eng",
+    "unit": "Unit 6 代名詞・Which・Whose",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "(　) cap is that?\n― It's Mr. Brown's.",
+    "choices": [
+      "Whose",
+      "Who",
+      "Which",
+      "Where"
+    ],
+    "answer": "Whose",
+    "explanation": "持ち主を聞いているので「だれの」の Whose。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-001",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "I (　) studying now.",
+    "choices": [
+      "am",
+      "is",
+      "are",
+      "do"
+    ],
+    "answer": "am",
+    "explanation": "現在進行形は be動詞 ＋ 〜ing。主語が I なので am。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-002",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "They (　) playing soccer.",
+    "choices": [
+      "are",
+      "is",
+      "am",
+      "do"
+    ],
+    "answer": "are",
+    "explanation": "主語が They（複数）なので are playing。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-003",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "run の ing形を書こう。",
+    "answer": [
+      "running"
+    ],
+    "explanation": "「短い母音 ＋ 子音字」で終わるので、n を重ねて running。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-004",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "write の ing形を書こう。",
+    "answer": [
+      "writing"
+    ],
+    "explanation": "e で終わる動詞は e をとって ing。write → writing。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-005",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "sit の ing形を書こう。",
+    "answer": [
+      "sitting"
+    ],
+    "explanation": "「短い母音 ＋ 子音字」で終わるので、t を重ねて sitting。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-006",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "(　) you watching TV?\n― Yes, I am.",
+    "choices": [
+      "Are",
+      "Do",
+      "Is",
+      "Am"
+    ],
+    "answer": "Are",
+    "explanation": "現在進行形の疑問文は be動詞を主語の前に。主語 you なので Are。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-007",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "Is Ken reading a book?\n― No, he (　).",
+    "choices": [
+      "isn't",
+      "doesn't",
+      "aren't",
+      "don't"
+    ],
+    "answer": "isn't",
+    "explanation": "Is 〜? で聞かれたら、is / isn't で答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-008",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "What are you doing?\n― I'm (　) a letter.",
+    "choices": [
+      "writing",
+      "write",
+      "writes",
+      "wrote"
+    ],
+    "answer": "writing",
+    "explanation": "I'm（I am）のあとは ing形。「手紙を書いています」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-009",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "What is she doing?\n― (　)",
+    "choices": [
+      "She is cooking.",
+      "Yes, she is.",
+      "She cooks.",
+      "No, she isn't."
+    ],
+    "answer": "She is cooking.",
+    "explanation": "「今何をしているか」を聞かれているので、現在進行形で答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-010",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "「私は今、眠っていません。」\nI'm not (　) now.",
+    "choices": [
+      "sleeping",
+      "sleep",
+      "sleeps",
+      "slept"
+    ],
+    "answer": "sleeping",
+    "explanation": "現在進行形の否定文は be動詞 ＋ not ＋ ing形。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-011",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "I usually walk to school, but today I (　) the bus.",
+    "choices": [
+      "am taking",
+      "take",
+      "takes",
+      "taking"
+    ],
+    "answer": "am taking",
+    "explanation": "usually（ふだん）は現在形、today（今日だけ・今）は現在進行形で表します。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-012",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "「私は彼女の名前を知っています。」\nI (　) her name.",
+    "choices": [
+      "know",
+      "am knowing",
+      "knowing",
+      "knows"
+    ],
+    "answer": "know",
+    "explanation": "know（知っている）は状態を表す動詞なので、ふつう現在進行形にしません。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-013",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 2,
+    "type": "order",
+    "question": "「彼らは公園で走っています。」となるように並べよう。",
+    "choices": [
+      "They",
+      "are",
+      "running",
+      "in the park"
+    ],
+    "answer": [
+      "They",
+      "are",
+      "running",
+      "in the park"
+    ],
+    "explanation": "主語 ＋ are ＋ ing形 のあとに、場所を続けます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-014",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "dance の ing形を書こう。",
+    "answer": [
+      "dancing"
+    ],
+    "explanation": "e で終わる動詞は e をとって ing。dance → dancing。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-015",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "Look! A bird (　) in the sky.",
+    "choices": [
+      "is flying",
+      "flies",
+      "fly",
+      "are flying"
+    ],
+    "answer": "is flying",
+    "explanation": "Look!（見て！）は「今まさに」のこと。主語が A bird なので is flying。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-016",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "Who is singing?\n― Aya (　).",
+    "choices": [
+      "is",
+      "does",
+      "sings",
+      "singing"
+    ],
+    "answer": "is",
+    "explanation": "Who is 〜ing? には「人 ＋ is.」で答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-017",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "Where are you going?\n― I'm (　) to the library.",
+    "choices": [
+      "going",
+      "go",
+      "goes",
+      "went"
+    ],
+    "answer": "going",
+    "explanation": "I'm going to 〜.「〜へ行くところです」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u7-018",
+    "subject": "eng",
+    "unit": "Unit 7 現在進行形",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "正しい英文はどれ？",
+    "choices": [
+      "My brother is having lunch now.",
+      "My brother is have lunch now.",
+      "My brother having lunch now.",
+      "My brother are having lunch now."
+    ],
+    "answer": "My brother is having lunch now.",
+    "explanation": "have は「持っている」の意味では進行形にしませんが、「食べる」の意味なら is having lunch とできます。",
+    "checked": false
+  }
+]

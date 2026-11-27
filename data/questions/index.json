@@ -48,6 +48,11 @@
     "math/hard.json",
     "sci/hard.json",
     "soc/hard.json",
-    "jpn/hard.json"
+    "jpn/hard.json",
+    "eng/u6_u7.json",
+    "math/part3.json",
+    "sci/part3.json",
+    "soc/part3.json",
+    "jpn/part3.json"
   ]
 }

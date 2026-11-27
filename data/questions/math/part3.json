@@ -1,0 +1,653 @@
+[
+  {
+    "id": "math-app-001",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "1冊120円のノートを何冊かと、80円のえんぴつを1本買ったら、代金は680円でした。ノートは何冊？（数字だけ）",
+    "answer": [
+      "5",
+      "5冊"
+    ],
+    "explanation": "ノートを x 冊とすると 120x＋80＝680。120x＝600、x＝5。",
+    "checked": false
+  },
+  {
+    "id": "math-app-002",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 1,
+    "type": "input",
+    "question": "ある数の3倍に5をたすと26になります。ある数は？",
+    "answer": [
+      "7"
+    ],
+    "explanation": "ある数を x とすると 3x＋5＝26。3x＝21、x＝7。",
+    "checked": false
+  },
+  {
+    "id": "math-app-003",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "ある数から4をひいて、それを2倍すると10になります。ある数は？",
+    "answer": [
+      "9"
+    ],
+    "explanation": "2(x−4)＝10。x−4＝5、x＝9。",
+    "checked": false
+  },
+  {
+    "id": "math-app-004",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "姉は1000円、妹は600円持っています。2人が同じ金額ずつ使ったら、姉の残りは妹の残りの2倍になりました。1人いくら使った？（数字だけ）",
+    "answer": [
+      "200",
+      "200円"
+    ],
+    "explanation": "使った金額を x 円とすると 1000−x＝2(600−x)。1000−x＝1200−2x、x＝200。",
+    "checked": false
+  },
+  {
+    "id": "math-app-005",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "何人かの子どもにえんぴつを配ります。1人3本ずつだと8本余り、1人4本ずつだと4本足りません。子どもは何人？（数字だけ）",
+    "answer": [
+      "12",
+      "12人"
+    ],
+    "explanation": "子どもを x 人とすると、えんぴつの本数は 3x＋8＝4x−4。x＝12。",
+    "checked": false
+  },
+  {
+    "id": "math-app-006",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "何人かの子どもにえんぴつを配ります。1人3本ずつだと8本余り、1人4本ずつだと4本足りません。えんぴつは全部で何本？（数字だけ）",
+    "answer": [
+      "44",
+      "44本"
+    ],
+    "explanation": "子どもは12人（3x＋8＝4x−4 より）。本数は 3×12＋8＝44本。",
+    "checked": false
+  },
+  {
+    "id": "math-app-007",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "連続する3つの整数の和が48です。いちばん小さい数は？",
+    "answer": [
+      "15"
+    ],
+    "explanation": "いちばん小さい数を x とすると x＋(x＋1)＋(x＋2)＝48。3x＋3＝48、x＝15。",
+    "checked": false
+  },
+  {
+    "id": "math-app-008",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "弟が分速60mで家を出発しました。その10分後に、兄が分速160mで同じ道を追いかけました。兄は家を出てから何分後に弟に追いつく？（数字だけ）",
+    "answer": [
+      "6",
+      "6分",
+      "6分後"
+    ],
+    "explanation": "兄が x 分後に追いつくとすると、進んだ道のりが等しいので 160x＝60(x＋10)。100x＝600、x＝6。",
+    "checked": false
+  },
+  {
+    "id": "math-app-009",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "ある品物を定価の2割引きで買うと400円でした。定価は何円？（数字だけ）",
+    "answer": [
+      "500",
+      "500円"
+    ],
+    "explanation": "定価を x 円とすると、2割引きは定価の0.8倍なので 0.8x＝400。x＝500。",
+    "checked": false
+  },
+  {
+    "id": "math-app-010",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "父は42歳、子は12歳です。父の年齢が子の年齢の2倍になるのは何年後？（数字だけ）",
+    "answer": [
+      "18",
+      "18年後"
+    ],
+    "explanation": "x 年後とすると 42＋x＝2(12＋x)。42＋x＝24＋2x、x＝18。",
+    "checked": false
+  },
+  {
+    "id": "math-app-011",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "周の長さが30cmの長方形で、縦は横より3cm長いです。横の長さは何cm？（数字だけ）",
+    "answer": [
+      "6",
+      "6cm"
+    ],
+    "explanation": "横を x cm とすると縦は x＋3。2{x＋(x＋3)}＝30、4x＋6＝30、x＝6。",
+    "checked": false
+  },
+  {
+    "id": "math-app-012",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "方程式を使って文章題を解くとき、最初にすることはどれ？",
+    "choices": [
+      "何を x にするかを決める",
+      "答えを予想して書く",
+      "すぐに計算を始める",
+      "図をかかずに式だけ書く"
+    ],
+    "answer": "何を x にするかを決める",
+    "explanation": "求めるものを x とし、等しい関係を見つけて方程式をつくります。",
+    "checked": false
+  },
+  {
+    "id": "math-app-013",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "方程式の解が、問題に合っているか確かめるのはなぜ？",
+    "choices": [
+      "人数が分数になるなど、問題に合わない解が出ることがあるから",
+      "計算をまちがえることは絶対にないから",
+      "答えは必ず整数になるから",
+      "方程式の解は2つあるから"
+    ],
+    "answer": "人数が分数になるなど、問題に合わない解が出ることがあるから",
+    "explanation": "方程式の解が、そのまま問題の答えになるとは限りません。人数や個数が負の数や分数になっていないか確かめます。",
+    "checked": false
+  },
+  {
+    "id": "math-app-014",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 1,
+    "type": "input",
+    "question": "500円で1個70円のパンを何個か買ったら、おつりは80円でした。パンは何個？（数字だけ）",
+    "answer": [
+      "6",
+      "6個"
+    ],
+    "explanation": "x 個とすると 500−70x＝80。70x＝420、x＝6。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-001",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 1,
+    "type": "input",
+    "question": "比例式を解こう。x の値を答えよう。\nx：6＝2：3",
+    "answer": [
+      "4",
+      "x=4",
+      "x＝4"
+    ],
+    "explanation": "外側の積と内側の積は等しい：3x＝12、x＝4。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-002",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 1,
+    "type": "input",
+    "question": "比例式を解こう。x の値を答えよう。\n4：5＝12：x",
+    "answer": [
+      "15",
+      "x=15",
+      "x＝15"
+    ],
+    "explanation": "4x＝5×12＝60、x＝15。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-003",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "比例式を解こう。x の値を答えよう。\n3：x＝9：12",
+    "answer": [
+      "4",
+      "x=4",
+      "x＝4"
+    ],
+    "explanation": "9x＝3×12＝36、x＝4。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-004",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "比例式 a：b＝c：d のとき、いつも成り立つものはどれ？",
+    "choices": [
+      "ad＝bc",
+      "ab＝cd",
+      "ac＝bd",
+      "a＋d＝b＋c"
+    ],
+    "answer": "ad＝bc",
+    "explanation": "比例式では、外側の項の積（a×d）と内側の項の積（b×c）が等しくなります。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-005",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "比例式を解こう。x の値を答えよう。\n(x＋2)：3＝4：2",
+    "answer": [
+      "4",
+      "x=4",
+      "x＝4"
+    ],
+    "explanation": "2(x＋2)＝12、x＋2＝6、x＝4。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-006",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "砂糖と小麦粉を 2：5 の割合で混ぜます。小麦粉が300gのとき、砂糖は何g？（数字だけ）",
+    "answer": [
+      "120",
+      "120g"
+    ],
+    "explanation": "砂糖を x g とすると x：300＝2：5。5x＝600、x＝120。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-007",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "縦と横の長さの比が 3：4 の長方形で、横が20cmのとき、縦は何cm？（数字だけ）",
+    "answer": [
+      "15",
+      "15cm"
+    ],
+    "explanation": "x：20＝3：4。4x＝60、x＝15。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-008",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "兄と弟の所持金の比は 5：3 で、2人の所持金の合計は2400円です。兄の所持金は何円？（数字だけ）",
+    "answer": [
+      "1500",
+      "1500円"
+    ],
+    "explanation": "兄は全体の 5/(5＋3)＝5/8。2400×5/8＝1500円。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-001",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "「y は x の関数である」とは、どういうこと？",
+    "choices": [
+      "x の値を決めると、それにともなって y の値がただ1つに決まる",
+      "x と y の和がいつも一定",
+      "x と y がいつも等しい",
+      "x の値に関係なく y が決まっている"
+    ],
+    "answer": "x の値を決めると、それにともなって y の値がただ1つに決まる",
+    "explanation": "ともなって変わる2つの数量で、x を決めると y が1つに決まるとき、y は x の関数といいます。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-002",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 1,
+    "type": "input",
+    "question": "y＝3x で、x＝−2 のときの y の値を求めよう。",
+    "answer": [
+      "-6",
+      "−6",
+      "－6"
+    ],
+    "explanation": "y＝3×(−2)＝−6。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-003",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "y は x に比例し、x＝4 のとき y＝12 です。y を x の式で表すとどれ？",
+    "choices": [
+      "y＝3x",
+      "y＝4x",
+      "y＝12x",
+      "y＝x/3"
+    ],
+    "answer": "y＝3x",
+    "explanation": "比例の式 y＝ax に代入：12＝4a、a＝3。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-004",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "y は x に比例し、x＝−3 のとき y＝6 です。比例定数を求めよう。",
+    "answer": [
+      "-2",
+      "−2",
+      "－2"
+    ],
+    "explanation": "6＝a×(−3)、a＝−2。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-005",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "y＝−2x のグラフはどれ？",
+    "choices": [
+      "原点を通る右下がりの直線",
+      "原点を通る右上がりの直線",
+      "原点を通らない直線",
+      "双曲線"
+    ],
+    "answer": "原点を通る右下がりの直線",
+    "explanation": "比例のグラフは原点を通る直線。比例定数が負なので右下がりです。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-006",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "比例 y＝ax のグラフが、必ず通る点はどれ？",
+    "choices": [
+      "原点（0, 0）",
+      "点（1, 1）",
+      "点（0, 1）",
+      "点（1, 0）"
+    ],
+    "answer": "原点（0, 0）",
+    "explanation": "x＝0 のとき y＝0 なので、比例のグラフは必ず原点を通ります。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-007",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "y＝4x で、x の値が2倍になると、y の値はどうなる？",
+    "choices": [
+      "2倍になる",
+      "4倍になる",
+      "半分になる",
+      "変わらない"
+    ],
+    "answer": "2倍になる",
+    "explanation": "比例では、x が2倍、3倍…になると、y も2倍、3倍…になります。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-008",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "y が x に比例するものはどれ？",
+    "choices": [
+      "1個50円のりんごを x 個買ったときの代金 y 円",
+      "面積が12cm²の長方形の縦 x cm と横 y cm",
+      "x 歳の人の身長 y cm",
+      "100円のうち x 円使った残り y 円"
+    ],
+    "answer": "1個50円のりんごを x 個買ったときの代金 y 円",
+    "explanation": "y＝50x と表せるので比例。面積一定の長方形は反比例です。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-009",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "座標が（2, −3）の点は、どこにある？",
+    "choices": [
+      "原点から右へ2、下へ3の位置",
+      "原点から左へ2、上へ3の位置",
+      "原点から右へ3、下へ2の位置",
+      "原点から上へ2、右へ3の位置"
+    ],
+    "answer": "原点から右へ2、下へ3の位置",
+    "explanation": "（x座標, y座標）の順。x が2なので右へ2、y が −3 なので下へ3。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-010",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 1,
+    "type": "input",
+    "question": "点（−4, 5）の x 座標を答えよう。",
+    "answer": [
+      "-4",
+      "−4",
+      "－4"
+    ],
+    "explanation": "（x座標, y座標）の順に書くので、x 座標は −4。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-011",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "y＝2x で、x の変域が 0≦x≦5 のとき、y の変域はどれ？",
+    "choices": [
+      "0≦y≦10",
+      "0≦y≦5",
+      "2≦y≦10",
+      "0≦y≦7"
+    ],
+    "answer": "0≦y≦10",
+    "explanation": "x＝0 のとき y＝0、x＝5 のとき y＝10。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-012",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "y＝(2/3)x で、x＝6 のときの y の値を求めよう。",
+    "answer": [
+      "4"
+    ],
+    "explanation": "y＝2/3×6＝4。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-013",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "グラフが点（3, −6）を通る比例の式はどれ？",
+    "choices": [
+      "y＝−2x",
+      "y＝2x",
+      "y＝−3x",
+      "y＝−x/2"
+    ],
+    "answer": "y＝−2x",
+    "explanation": "−6＝a×3 より a＝−2。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-014",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "y は x に比例し、x＝2 のとき y＝−8 です。x＝−3 のときの y の値を求めよう。",
+    "answer": [
+      "12",
+      "+12",
+      "＋12"
+    ],
+    "explanation": "a＝−8÷2＝−4 なので y＝−4x。x＝−3 を代入して y＝12。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-015",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "比例 y＝ax で a が負の数のとき、x の値が増加すると y の値はどうなる？",
+    "choices": [
+      "減少する",
+      "増加する",
+      "変わらない",
+      "0になる"
+    ],
+    "answer": "減少する",
+    "explanation": "a＜0 のとき、グラフは右下がり。x が増えると y は減ります。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-016",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "水そうに毎分3Lずつ水を入れます。x 分後の水の量を y L とするときの式はどれ？（はじめは空）",
+    "choices": [
+      "y＝3x",
+      "y＝x/3",
+      "y＝3/x",
+      "y＝x＋3"
+    ],
+    "answer": "y＝3x",
+    "explanation": "1分で3L、x 分で 3x L。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-017",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "底辺が6cm、高さが x cm の三角形の面積を y cm² とするときの式はどれ？",
+    "choices": [
+      "y＝3x",
+      "y＝6x",
+      "y＝x/6",
+      "y＝12/x"
+    ],
+    "answer": "y＝3x",
+    "explanation": "面積＝底辺×高さ÷2＝6×x÷2＝3x。",
+    "checked": false
+  },
+  {
+    "id": "math-prop-018",
+    "subject": "math",
+    "unit": "関数・比例",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "y＝ax のグラフが点（−2, 6）を通ります。a の値を求めよう。",
+    "answer": [
+      "-3",
+      "−3",
+      "－3"
+    ],
+    "explanation": "6＝a×(−2) より a＝−3。",
+    "checked": false
+  }
+]

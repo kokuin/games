@@ -1,0 +1,650 @@
+[
+  {
+    "id": "sci-obs-001",
+    "subject": "sci",
+    "unit": "観察のしかた",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "ルーペで、手に持った花を観察するときの正しい使い方はどれ？",
+    "choices": [
+      "ルーペを目に近づけて持ち、花を前後に動かす",
+      "ルーペを花に近づけ、顔を前後に動かす",
+      "ルーペを目から離して持ち、花を動かさない",
+      "ルーペで太陽を見てから花を見る"
+    ],
+    "answer": "ルーペを目に近づけて持ち、花を前後に動かす",
+    "explanation": "ルーペは目に近づけたまま。観察するものが動かせるときは、ものを前後に動かしてピントを合わせます。",
+    "checked": false
+  },
+  {
+    "id": "sci-obs-002",
+    "subject": "sci",
+    "unit": "観察のしかた",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "ルーペでぜったいにしてはいけないことはどれ？",
+    "choices": [
+      "ルーペで太陽を見る",
+      "ルーペで葉を見る",
+      "ルーペで指を見る",
+      "ルーペで石を見る"
+    ],
+    "answer": "ルーペで太陽を見る",
+    "explanation": "太陽を見ると目をいためます。ルーペでも双眼鏡でも、太陽を直接見てはいけません。",
+    "checked": false
+  },
+  {
+    "id": "sci-obs-003",
+    "subject": "sci",
+    "unit": "観察のしかた",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "動かせないもの（木の幹など）をルーペで観察するときは？",
+    "choices": [
+      "ルーペを目に近づけたまま、顔を前後に動かす",
+      "ルーペだけを前後に動かす",
+      "ルーペを目から離して持つ",
+      "ルーペを使わない"
+    ],
+    "answer": "ルーペを目に近づけたまま、顔を前後に動かす",
+    "explanation": "観察するものが動かせないときは、ルーペを目に近づけたまま、自分が前後に動いてピントを合わせます。",
+    "checked": false
+  },
+  {
+    "id": "sci-obs-004",
+    "subject": "sci",
+    "unit": "観察のしかた",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "スケッチのかき方として正しいものはどれ？",
+    "choices": [
+      "細い線と点ではっきりかき、影はつけない",
+      "太い線で何度もなぞってかく",
+      "影をつけて立体的にかく",
+      "まわりの景色もすべてかく"
+    ],
+    "answer": "細い線と点ではっきりかき、影はつけない",
+    "explanation": "理科のスケッチは、よくけずった鉛筆で細い線と点を使い、かげはつけません。観察するものだけをかきます。",
+    "checked": false
+  },
+  {
+    "id": "sci-obs-005",
+    "subject": "sci",
+    "unit": "観察のしかた",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "双眼実体顕微鏡の特徴として正しいものはどれ？",
+    "choices": [
+      "観察するものを立体的に見られる",
+      "プレパラートを必ず作る",
+      "倍率は1000倍以上",
+      "片方の目だけで見る"
+    ],
+    "answer": "観察するものを立体的に見られる",
+    "explanation": "双眼実体顕微鏡は両目で見るので、ものを立体的に観察できます。プレパラートを作らなくてもよいのが便利な点です。",
+    "checked": false
+  },
+  {
+    "id": "sci-obs-006",
+    "subject": "sci",
+    "unit": "観察のしかた",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "観察の記録に書いておくとよいことの組み合わせはどれ？",
+    "choices": [
+      "日時・天気・場所・気づいたこと",
+      "自分の好きな色・友だちの名前",
+      "答えの予想だけ",
+      "観察した感想だけ"
+    ],
+    "answer": "日時・天気・場所・気づいたこと",
+    "explanation": "いつ・どこで・どんな条件で観察したかを残すと、あとで比べたり考えたりできます。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-001",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "花のつくりで、いちばん外側にあるものはどれ？",
+    "choices": [
+      "がく",
+      "花弁",
+      "おしべ",
+      "めしべ"
+    ],
+    "answer": "がく",
+    "explanation": "外側から、がく → 花弁 → おしべ → めしべ の順に並んでいます。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-002",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "めしべの先の部分を何という？",
+    "choices": [
+      "柱頭",
+      "やく",
+      "子房",
+      "胚珠"
+    ],
+    "answer": "柱頭",
+    "explanation": "めしべの先は柱頭。花粉がつきやすいように、べたべたしていることが多いです。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-003",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "花粉が入っている、おしべの先のふくろを何という？",
+    "choices": [
+      "やく",
+      "柱頭",
+      "子房",
+      "がく"
+    ],
+    "answer": "やく",
+    "explanation": "おしべの先の「やく」に花粉が入っています。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-004",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "受粉したあと、子房は成長して何になる？",
+    "choices": [
+      "果実",
+      "種子",
+      "花弁",
+      "根"
+    ],
+    "answer": "果実",
+    "explanation": "子房 → 果実、胚珠 → 種子 になります。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-005",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "受粉したあと、胚珠は成長して何になる？",
+    "choices": [
+      "種子",
+      "果実",
+      "やく",
+      "葉"
+    ],
+    "answer": "種子",
+    "explanation": "胚珠は種子に、子房は果実になります。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-006",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "花粉がめしべの柱頭につくことを何という？",
+    "choices": [
+      "受粉",
+      "受精",
+      "発芽",
+      "蒸散"
+    ],
+    "answer": "受粉",
+    "explanation": "花粉が柱頭につくことを受粉といいます。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-007",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "胚珠が子房の中にある植物のなかまを何という？",
+    "choices": [
+      "被子植物",
+      "裸子植物",
+      "シダ植物",
+      "コケ植物"
+    ],
+    "answer": "被子植物",
+    "explanation": "胚珠が子房に包まれている（被われている）ので被子植物。アブラナやサクラなどです。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-008",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "裸子植物のなかまはどれ？",
+    "choices": [
+      "マツ",
+      "アブラナ",
+      "サクラ",
+      "トウモロコシ"
+    ],
+    "answer": "マツ",
+    "explanation": "マツ・イチョウ・スギなどは子房がなく、胚珠がむき出しの裸子植物です。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-009",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "裸子植物に「果実」ができないのはなぜ？",
+    "choices": [
+      "子房がないから",
+      "胚珠がないから",
+      "花粉がないから",
+      "根がないから"
+    ],
+    "answer": "子房がないから",
+    "explanation": "果実は子房が育ったもの。裸子植物には子房がないので果実はできず、種子だけができます。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-010",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "葉脈が網目状で、根が主根と側根からなる植物のなかまは？",
+    "choices": [
+      "双子葉類",
+      "単子葉類",
+      "シダ植物",
+      "コケ植物"
+    ],
+    "answer": "双子葉類",
+    "explanation": "双子葉類：子葉2枚・網状脈・主根と側根。単子葉類：子葉1枚・平行脈・ひげ根。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-011",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "単子葉類の根のようすはどれ？",
+    "choices": [
+      "ひげ根",
+      "主根と側根",
+      "根がない",
+      "仮根"
+    ],
+    "answer": "ひげ根",
+    "explanation": "単子葉類（イネ・トウモロコシなど）は、たくさんの細い根が広がるひげ根です。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-012",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "単子葉類のなかまはどれ？",
+    "choices": [
+      "トウモロコシ",
+      "アブラナ",
+      "タンポポ",
+      "アサガオ"
+    ],
+    "answer": "トウモロコシ",
+    "explanation": "トウモロコシ・イネ・ユリなどは単子葉類。ほかの3つは双子葉類です。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-013",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "種子をつくらず、胞子でふえる植物はどれ？",
+    "choices": [
+      "イヌワラビ",
+      "マツ",
+      "イネ",
+      "アブラナ"
+    ],
+    "answer": "イヌワラビ",
+    "explanation": "イヌワラビはシダ植物。シダ植物とコケ植物は胞子でふえます。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-014",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "シダ植物とコケ植物のちがいとして正しいものはどれ？",
+    "choices": [
+      "シダ植物は根・茎・葉の区別があり、コケ植物にはない",
+      "コケ植物は種子でふえる",
+      "シダ植物は花をさかせる",
+      "コケ植物には胞子がない"
+    ],
+    "answer": "シダ植物は根・茎・葉の区別があり、コケ植物にはない",
+    "explanation": "どちらも胞子でふえますが、コケ植物には根・茎・葉の区別がなく、仮根でからだを固定します。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-015",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "コケ植物の「仮根」のおもな役目は？",
+    "choices": [
+      "からだを地面などに固定する",
+      "水を大量に吸い上げる",
+      "種子をつくる",
+      "花粉をつくる"
+    ],
+    "answer": "からだを地面などに固定する",
+    "explanation": "仮根はおもにからだを固定する役目。水はからだの表面全体から吸収します。",
+    "checked": false
+  },
+  {
+    "id": "sci-plant-016",
+    "subject": "sci",
+    "unit": "植物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "マツの雌花のりん片にあるのはどれ？",
+    "choices": [
+      "胚珠",
+      "花粉のう",
+      "子房",
+      "やく"
+    ],
+    "answer": "胚珠",
+    "explanation": "マツの雌花のりん片には胚珠がむき出しでついています。雄花のりん片には花粉のうがあります。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-001",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "背骨をもつ動物をまとめて何という？",
+    "choices": [
+      "セキツイ動物",
+      "無セキツイ動物",
+      "節足動物",
+      "軟体動物"
+    ],
+    "answer": "セキツイ動物",
+    "explanation": "背骨（セキツイ）がある動物がセキツイ動物。魚類・両生類・は虫類・鳥類・哺乳類の5つに分けます。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-002",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "子が母親の体内である程度育ってから生まれる生まれ方を何という？",
+    "choices": [
+      "胎生",
+      "卵生",
+      "分裂",
+      "発芽"
+    ],
+    "answer": "胎生",
+    "explanation": "哺乳類は胎生。ほかのセキツイ動物は卵で生まれる卵生です。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-003",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "子はえらで、親は肺と皮膚で呼吸するなかまはどれ？",
+    "choices": [
+      "両生類",
+      "魚類",
+      "は虫類",
+      "鳥類"
+    ],
+    "answer": "両生類",
+    "explanation": "カエルなどの両生類は、子（オタマジャクシ）は水中でえら呼吸、親は肺と皮膚で呼吸します。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-004",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "からだがうろこでおおわれ、陸上にからのある卵を産むなかまは？",
+    "choices": [
+      "は虫類",
+      "魚類",
+      "両生類",
+      "哺乳類"
+    ],
+    "answer": "は虫類",
+    "explanation": "トカゲやヘビなどのは虫類。からがあるので卵が陸上でもかわきにくいです。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-005",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "からだが羽毛でおおわれているなかまは？",
+    "choices": [
+      "鳥類",
+      "は虫類",
+      "哺乳類",
+      "両生類"
+    ],
+    "answer": "鳥類",
+    "explanation": "羽毛は鳥類だけの特徴です。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-006",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "クジラが魚類ではなく哺乳類である理由はどれ？",
+    "choices": [
+      "肺で呼吸し、胎生で子を産むから",
+      "海で暮らしているから",
+      "ひれがあるから",
+      "からだが大きいから"
+    ],
+    "answer": "肺で呼吸し、胎生で子を産むから",
+    "explanation": "すむ場所ではなく、呼吸のしかたや生まれ方で分類します。クジラは肺呼吸・胎生なので哺乳類です。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-007",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "肉食動物の目のつき方の特徴はどれ？",
+    "choices": [
+      "前向きについていて、立体的に見える範囲が広い",
+      "横向きについていて、見える範囲が広い",
+      "目が1つしかない",
+      "目がない"
+    ],
+    "answer": "前向きについていて、立体的に見える範囲が広い",
+    "explanation": "獲物までのきょりをつかみやすいよう前向き。草食動物は横向きで、広い範囲を見張れます。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-008",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "草食動物の歯の特徴はどれ？",
+    "choices": [
+      "門歯と臼歯が発達している",
+      "犬歯が大きくするどい",
+      "歯がない",
+      "すべての歯がとがっている"
+    ],
+    "answer": "門歯と臼歯が発達している",
+    "explanation": "草を門歯で切り、臼歯ですりつぶします。肉食動物は犬歯が発達しています。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-009",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "からだの外側をおおうかたい殻（外骨格）をもち、からだや足に節がある動物は？",
+    "choices": [
+      "節足動物",
+      "軟体動物",
+      "哺乳類",
+      "両生類"
+    ],
+    "answer": "節足動物",
+    "explanation": "昆虫類や甲殻類（エビ・カニ）は節足動物。外骨格でからだを守っています。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-010",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "イカ・タコ・アサリなど、外とう膜で内臓が包まれている動物は？",
+    "choices": [
+      "軟体動物",
+      "節足動物",
+      "セキツイ動物",
+      "は虫類"
+    ],
+    "answer": "軟体動物",
+    "explanation": "背骨も節もなく、内臓が外とう膜に包まれているのが軟体動物です。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-011",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "昆虫のからだのつくりとして正しいものはどれ？",
+    "choices": [
+      "頭部・胸部・腹部に分かれ、あしは胸部に6本",
+      "頭胸部と腹部に分かれ、あしは8本",
+      "からだに節がない",
+      "背骨がある"
+    ],
+    "answer": "頭部・胸部・腹部に分かれ、あしは胸部に6本",
+    "explanation": "昆虫は3つに分かれ、胸部に6本のあし。8本あしはクモのなかまです。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-012",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 3,
+    "type": "choice",
+    "question": "水中に殻のない卵を産むなかまの組み合わせはどれ？",
+    "choices": [
+      "魚類と両生類",
+      "は虫類と鳥類",
+      "鳥類と哺乳類",
+      "は虫類と哺乳類"
+    ],
+    "answer": "魚類と両生類",
+    "explanation": "魚類・両生類は水中に殻のない卵。は虫類・鳥類は陸上に殻のある卵を産みます。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-013",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "背骨をもたない動物をまとめて何という？",
+    "choices": [
+      "無セキツイ動物",
+      "セキツイ動物",
+      "哺乳類",
+      "鳥類"
+    ],
+    "answer": "無セキツイ動物",
+    "explanation": "背骨がない動物は無セキツイ動物。節足動物や軟体動物などがふくまれます。",
+    "checked": false
+  },
+  {
+    "id": "sci-anim-014",
+    "subject": "sci",
+    "unit": "動物のなかま",
+    "part": 3,
+    "level": 2,
+    "type": "choice",
+    "question": "まわりの温度が変わっても体温がほぼ一定に保たれる動物の組み合わせは？",
+    "choices": [
+      "鳥類と哺乳類",
+      "魚類と両生類",
+      "は虫類と両生類",
+      "魚類とは虫類"
+    ],
+    "answer": "鳥類と哺乳類",
+    "explanation": "鳥類と哺乳類は恒温動物。ほかは、まわりの温度で体温が変わる変温動物です。",
+    "checked": false
+  }
+]
