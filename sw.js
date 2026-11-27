@@ -1,0 +1,112 @@
+// オフライン用の仕組み（サービスワーカー）。
+// 一度開いたら、ゲームのファイルを端末に保存しておき、電波がなくても遊べるようにする。
+// 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
+
+// BUILD:START
+const VERSION = 'fe34b1e739';
+const FILES = [
+  "./",
+  "./assets/icons/favicon-32.png",
+  "./assets/icons/icon-180.png",
+  "./assets/icons/icon-192.png",
+  "./assets/icons/icon-512.png",
+  "./assets/icons/icon-maskable-512.png",
+  "./css/base.css",
+  "./css/battle.css",
+  "./css/bg.css",
+  "./css/novel.css",
+  "./css/screens.css",
+  "./css/training.css",
+  "./data/balance.json",
+  "./data/endings.json",
+  "./data/enemies.json",
+  "./data/questions/eng/progressive.json",
+  "./data/questions/eng/review.json",
+  "./data/questions/eng/u8.json",
+  "./data/questions/eng/u9.json",
+  "./data/questions/index.json",
+  "./data/questions/jpn/jukugo.json",
+  "./data/questions/jpn/reading.json",
+  "./data/questions/jpn/review.json",
+  "./data/questions/jpn/sentence_parts.json",
+  "./data/questions/math/construct.json",
+  "./data/questions/math/inverse.json",
+  "./data/questions/math/plane.json",
+  "./data/questions/math/review.json",
+  "./data/questions/math/solid.json",
+  "./data/questions/sci/force.json",
+  "./data/questions/sci/light.json",
+  "./data/questions/sci/review.json",
+  "./data/questions/sci/sound.json",
+  "./data/questions/soc/japan_features.json",
+  "./data/questions/soc/kyushu.json",
+  "./data/questions/soc/review.json",
+  "./data/rescue.json",
+  "./data/scenario/ch00.txt",
+  "./data/scenario/index.json",
+  "./data/taunts/rival.json",
+  "./data/taunts/shade.json",
+  "./data/taunts/uro.json",
+  "./index.html",
+  "./js/answer.js",
+  "./js/atmosphere.js",
+  "./js/battle-view.js",
+  "./js/battle.js",
+  "./js/dead.js",
+  "./js/effects.js",
+  "./js/growth.js",
+  "./js/main.js",
+  "./js/names.js",
+  "./js/novel.js",
+  "./js/pwa.js",
+  "./js/questions.js",
+  "./js/quiz.js",
+  "./js/save.js",
+  "./js/scenario.js",
+  "./js/settings.js",
+  "./js/sound.js",
+  "./js/state.js",
+  "./js/storage.js",
+  "./js/title.js",
+  "./js/training.js",
+  "./js/ui.js",
+  "./manifest.json"
+];
+// BUILD:END
+
+const CACHE = 'kokuin-' + VERSION;
+
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)));
+  // 新しい版は、画面の「更新」ボタンが押されるまで待つ
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil((async () => {
+    for (const key of await caches.keys()) {
+      if (key.startsWith('kokuin-') && key !== CACHE) await caches.delete(key);
+    }
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('message', (e) => {
+  if (e.data === 'skipWaiting') self.skipWaiting();
+});
+
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  e.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    // ページを開くときは、保存しておいた index.html を使う
+    const hit = await cache.match(req, { ignoreSearch: true }) ||
+      (req.mode === 'navigate' ? await cache.match('./index.html') : null);
+    if (hit) return hit;
+    try {
+      return await fetch(req);
+    } catch (err) {
+      return new Response('オフラインのため読み込めません', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+    }
+  })());
+});

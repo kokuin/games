@@ -13,3 +13,4 @@
 | 霧・粒子・紋様 | canvasで描画（`js/atmosphere.js`） |
 | 効果音・BGM | Web Audio API でその場で合成（`js/sound.js`） |
 | フォント | 端末の標準フォント（ヒラギノ明朝、游明朝など）。Webフォントは読み込んでいません |
+| アイコン（`assets/icons/`） | `tools/make_icons.py` でプログラムが描いた紋様（Python の Pillow を使用） |

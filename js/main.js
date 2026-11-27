@@ -14,10 +14,12 @@ import * as title from './title.js';
 import * as growth from './growth.js';
 import * as training from './training.js';
 import * as battle from './battle.js';
+import * as pwa from './pwa.js';
 import { S } from './state.js';
 import { $, closeOverlay, openOverlay, confirm, toast } from './ui.js';
 
 async function boot() {
+  pwa.init();
   atmosphere.init();
   settings.init();
   names.init();
