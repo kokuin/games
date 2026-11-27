@@ -123,3 +123,31 @@
   .msg-text { font-size: 17px; line-height: 1.75; }
   .choices { bottom: calc(var(--sab) + 180px); }
 }
+
+/* 章の始まりの章題 */
+.chapter-card {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  pointer-events: none;
+  animation: fadeIn 0.8s ease;
+  transition: opacity 0.6s;
+}
+.chapter-card.out { opacity: 0; }
+.chapter-card p {
+  white-space: pre-wrap;
+  font-family: var(--serif);
+  font-size: 24px;
+  letter-spacing: 0.25em;
+  text-indent: 0.25em;
+  color: #f2e6ec;
+  text-shadow: 0 0 14px rgba(220, 40, 70, 0.7);
+  text-align: center;
+  line-height: 2;
+  animation: chapterIn 2.8s ease both;
+}
+@keyframes chapterIn { 0% { opacity: 0; letter-spacing: 0.6em; filter: blur(6px); } 40% { opacity: 1; letter-spacing: 0.25em; filter: blur(0); } }

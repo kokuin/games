@@ -8,7 +8,7 @@ import * as Q from './questions.js';
 import * as answer from './answer.js';
 import * as battle from './battle.js';
 import { ask } from './quiz.js';
-import { $, showScreen, openOverlay, closeOverlay, escapeHtml, toast, armAfter } from './ui.js';
+import { $, showScreen, openOverlay, closeOverlay, escapeHtml, toast, armAfter, dialog } from './ui.js';
 
 let ctx = null; // { onExit, autosave } 修行に入ったときの情報
 let count = null;
@@ -78,7 +78,15 @@ function home() {
 
 // ----- 模擬戦：第四部の確認済み問題でバトルする。負けても死なない -----
 async function mock(enemyId) {
-  const result = await battle.run(enemyId, { mock: true });
+  // 範囲（部）を選ぶ。確認済みの問題がある部が2つ以上あるときだけ聞く
+  const parts = [...new Set(Q.filter().filter((q) => q.part > 0).map((q) => q.part))].sort((a, b) => b - a);
+  let part = parts[0];
+  if (parts.length > 1) {
+    part = await dialog('どの範囲の問題で戦う？',
+      parts.map((p, i) => ({ label: Q.partName(p), value: p, primary: i === 0 })).concat([{ label: 'やめる', value: null }]));
+    if (part == null) return;
+  }
+  const result = await battle.run(enemyId, { mock: true, part });
   showScreen('training');
   effects.setBg('title', true);
   sound.bgm('calm');
@@ -99,8 +107,13 @@ function cursedPool() {
 // ----- 単元と問題数を選ぶ -----
 function units(subject) {
   const all = Q.filter({ subject, checkedOnly: false }).filter((q) => q.part > 0);
-  const names = [];
-  for (const q of all) if (!names.includes(q.unit)) names.push(q.unit);
+  // 単元を部ごとにまとめる（新しい範囲を上に）
+  const parts = [...new Set(all.map((q) => q.part))].sort((a, b) => b - a);
+  const byPart = parts.map((p) => {
+    const us = [];
+    for (const q of all) if (q.part === p && !us.includes(q.unit)) us.push(q.unit);
+    return { p, us };
+  });
   let chosen = null; // null ＝ すべての単元
   const okCount = (u) => Q.filter({ subject, unit: u || undefined }).filter((q) => q.part > 0).length;
   const waitCount = (u) => all.filter((q) => (!u || q.unit === u) && !q.checked).length;
@@ -115,7 +128,9 @@ function units(subject) {
     view().innerHTML =
       `<h2 class="screen-head c-${subject}">${sysName(subject)}の修行</h2>` +
       `<p class="tr-sub">単元を選んでください</p>` +
-      `<div class="tr-list">${item(null, 'すべての単元から')}${names.map((u) => item(u, u)).join('')}</div>` +
+      `<div class="tr-list">${item(null, 'すべての単元から')}` +
+      byPart.map(({ p, us }) => `<p class="tr-part">${escapeHtml(Q.partName(p))}</p>` + us.map((u) => item(u, u)).join('')).join('') +
+      `</div>` +
       `<p class="tr-sub">問題の数</p>` +
       `<div class="seg tr-count">${growth.balance.training.counts.map((c) =>
         `<button data-c="${c}" class="${c === count ? 'on' : ''}">${c}問</button>`).join('')}</div>` +

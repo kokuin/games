@@ -1,0 +1,182 @@
+[
+  {
+    "id": "jpn-bushu-001",
+    "subject": "jpn",
+    "unit": "漢字の部首",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「海」「池」「流」に共通する部首の名前はどれ？",
+    "choices": [
+      "さんずい",
+      "にすい",
+      "てへん",
+      "きへん"
+    ],
+    "answer": "さんずい",
+    "explanation": "さんずい（氵）は水に関係のある漢字につく部首です。",
+    "checked": false
+  },
+  {
+    "id": "jpn-bushu-002",
+    "subject": "jpn",
+    "unit": "漢字の部首",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「休」「体」「作」に共通する部首の名前はどれ？",
+    "choices": [
+      "にんべん",
+      "ぎょうにんべん",
+      "きへん",
+      "てへん"
+    ],
+    "answer": "にんべん",
+    "explanation": "にんべん（亻）は人に関係のある漢字につく部首です。",
+    "checked": false
+  },
+  {
+    "id": "jpn-bushu-003",
+    "subject": "jpn",
+    "unit": "漢字の部首",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「語」「話」「読」に共通する部首の名前はどれ？",
+    "choices": [
+      "ごんべん",
+      "いとへん",
+      "しめすへん",
+      "のぎへん"
+    ],
+    "answer": "ごんべん",
+    "explanation": "ごんべん（言）は言葉に関係のある漢字につく部首です。",
+    "checked": false
+  },
+  {
+    "id": "jpn-bushu-004",
+    "subject": "jpn",
+    "unit": "漢字の部首",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「道」「近」「送」に共通する部首の名前はどれ？",
+    "choices": [
+      "しんにょう（しんにゅう）",
+      "えんにょう",
+      "そうにょう",
+      "まだれ"
+    ],
+    "answer": "しんにょう（しんにゅう）",
+    "explanation": "しんにょう（辶）は、道や進むことに関係のある漢字につく部首です。",
+    "checked": false
+  },
+  {
+    "id": "jpn-bushu-005",
+    "subject": "jpn",
+    "unit": "漢字の部首",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "「頭」「顔」「題」に共通する部首の名前はどれ？",
+    "choices": [
+      "おおがい",
+      "おおざと",
+      "ほこづくり",
+      "おのづくり"
+    ],
+    "answer": "おおがい",
+    "explanation": "おおがい（頁）は、頭や顔に関係のある漢字につく部首です。",
+    "checked": false
+  },
+  {
+    "id": "jpn-bushu-006",
+    "subject": "jpn",
+    "unit": "漢字の部首",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "「刻」「判」「別」に共通する部首の名前はどれ？",
+    "choices": [
+      "りっとう",
+      "りっしんべん",
+      "ちから",
+      "ほこづくり"
+    ],
+    "answer": "りっとう",
+    "explanation": "りっとう（刂）は、刀や切ることに関係のある漢字につく部首です。「刻印」の「刻」もりっとうです。",
+    "checked": false
+  },
+  {
+    "id": "jpn-bushu-007",
+    "subject": "jpn",
+    "unit": "漢字の部首",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "「院」「階」「陽」の左側にある部首の名前はどれ？",
+    "choices": [
+      "こざとへん",
+      "おおざと",
+      "りっしんべん",
+      "ぎょうにんべん"
+    ],
+    "answer": "こざとへん",
+    "explanation": "左側にある「阝」はこざとへん。同じ形でも右側にあるとおおざとになります。",
+    "checked": false
+  },
+  {
+    "id": "jpn-bushu-008",
+    "subject": "jpn",
+    "unit": "漢字の部首",
+    "part": 1,
+    "level": 3,
+    "type": "choice",
+    "question": "「都」「部」「郡」の右側にある部首の名前はどれ？",
+    "choices": [
+      "おおざと",
+      "こざとへん",
+      "ふしづくり",
+      "りっとう"
+    ],
+    "answer": "おおざと",
+    "explanation": "右側にある「阝」はおおざと。村や地域に関係のある漢字につきます。",
+    "checked": false
+  },
+  {
+    "id": "jpn-bushu-009",
+    "subject": "jpn",
+    "unit": "漢字の部首",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "「思」「感」「悲」に共通する部首の名前はどれ？",
+    "choices": [
+      "こころ",
+      "したごころ",
+      "れっか",
+      "ひとあし"
+    ],
+    "answer": "こころ",
+    "explanation": "こころ（心）は、気持ちに関係のある漢字につく部首です。",
+    "checked": false
+  },
+  {
+    "id": "jpn-bushu-010",
+    "subject": "jpn",
+    "unit": "漢字の部首",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "部首の位置の名前で「かんむり」はどこにある部分？",
+    "choices": [
+      "漢字の上の部分",
+      "漢字の下の部分",
+      "漢字の左の部分",
+      "漢字の右の部分"
+    ],
+    "answer": "漢字の上の部分",
+    "explanation": "上が「かんむり」、下が「あし」、左が「へん」、右が「つくり」です。",
+    "checked": false
+  }
+]

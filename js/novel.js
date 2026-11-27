@@ -7,6 +7,8 @@ import * as quiz from './quiz.js';
 import * as dead from './dead.js';
 import * as battle from './battle.js';
 import * as training from './training.js';
+import * as growth from './growth.js';
+import * as Q from './questions.js';
 import { charDelay } from './settings.js';
 import { $, showScreen, sleep, anyOverlayOpen, openOverlay, toast, escapeHtml, armAfter } from './ui.js';
 
@@ -191,6 +193,12 @@ async function exec(c, g, my) {
       return 'stop';
     case 'quiz': {
       setSkip(false);
+      // 物語の謎解きに使う問題も、本編には確認済みのものだけを出す。未確認なら解けたことにして進む
+      const q = Q.bank.byId[c.name];
+      if (q && !q.checked) {
+        await showText({ speaker: '', text: '（この問題はまだ確認されていないため、解けたことにして進みます）', system: true }, my);
+        return c.ok ? { goto: c.ok } : undefined;
+      }
       el.box.classList.add('hidden');
       const result = await quiz.run(c.name);
       el.box.classList.remove('hidden');
@@ -221,9 +229,18 @@ async function exec(c, g, my) {
       await doDead(e.deadId || 'dead_battle', my);
       return 'stop';
     }
-    case 'end':
-      await showEnd(c.arg || '（つづく）', my);
+    case 'chapter': {
+      // 「第一部「契約」\n第1章「刻印院」」なら、セーブ枠などに出す章の名前は最後の行の「第1章」
+      const lines = c.arg.split('\\n');
+      g.chapter = lines[lines.length - 1].replace(/[「（].*$/, '').trim() || c.arg;
+      await showChapter(fill(lines.join('\n')), my);
+      return;
+    }
+    case 'end': {
+      const next = await showEnd(c.arg || '（つづく）', c.next, my);
+      if (next) return { goto: next };
       return 'stop';
+    }
     default:
       console.warn('実行できない命令:', c);
   }
@@ -231,13 +248,14 @@ async function exec(c, g, my) {
 
 // ----- 文章 -----
 
-/** {主人公} {ライバル} {特異} を置き換える */
+/** {主人公} {ライバル} {特異} {弱点} を置き換える（{弱点}＝いまいちばんLvが低い系統） */
 export function fill(s) {
   const g = S.game;
   return String(s)
     .replaceAll('{主人公}', g.names.hero || '？？？')
     .replaceAll('{ライバル}', g.names.rival || '？？？')
-    .replaceAll('{特異}', g.tokui ? SYSTEMS[g.tokui].name : '？？？');
+    .replaceAll('{特異}', g.tokui ? SYSTEMS[g.tokui].name : '？？？')
+    .replaceAll('{弱点}', SYSTEMS[growth.weakest(g)].name);
 }
 
 function showText(c, my) {
@@ -443,22 +461,48 @@ function retryFromBarrier() {
 
 // ----- 章の終わり -----
 
-function showEnd(text, my) {
+/**
+ * 章の終わりの画面。next（次の章の最初の場面）があれば「次の章へ進む」を出し、
+ * 押されたら next を返す。タイトルへ戻るときは null。
+ */
+function showEnd(text, next, my) {
   sound.bgm('stop');
   effects.setBg('black');
   $('#end-text').textContent = fill(text).replaceAll('\\n', '\n');
+  const nextBtn = document.querySelector('[data-act="end-next"]');
+  nextBtn.hidden = !next;
   showScreen('end');
   return new Promise((resolve) => {
     const btn = document.querySelector('[data-act="end-title"]');
     const ready = armAfter(3000); // ボタンが見えるまでは押せない
+    const done = () => { btn.onclick = null; nextBtn.onclick = null; sound.se('select'); };
     btn.onclick = () => {
       if (!ready()) return;
-      btn.onclick = null;
-      sound.se('select');
-      resolve();
+      done();
+      resolve(null);
       if (my === token) exitToTitle();
     };
+    nextBtn.onclick = () => {
+      if (!ready()) return;
+      done();
+      showScreen('novel');
+      resolve(next);
+    };
   });
+}
+
+/** 章の始まり：章題を大きく出す */
+async function showChapter(text, my) {
+  const app = document.getElementById('app');
+  const card = document.createElement('div');
+  card.className = 'chapter-card';
+  card.innerHTML = `<p>${escapeHtml(text)}</p>`;
+  app.appendChild(card);
+  sound.se('barrier');
+  await sleep(skip ? 600 : 3200);
+  card.classList.add('out');
+  await sleep(600);
+  card.remove();
 }
 
 // ----- ログ -----

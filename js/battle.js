@@ -51,11 +51,11 @@ function attackPower(g, s) {
 // ----- 問題の選び方 -----
 // 本編には確認済みの問題だけを出す。ただし「小学校の復習」（part 0）だけは、
 // 確認済みがないときに未確認の問題で補う（序章を遊べなくならないように。適性診断と同じ扱い）。
-function makePools(enemy) {
+function makePools(enemy, part = enemy.part) {
   const pools = {};
   for (const k of SYSTEM_KEYS) {
-    let list = Q.filter({ subject: k, part: enemy.part });
-    if (!list.length && enemy.part === 0) list = Q.filter({ subject: k, part: 0, checkedOnly: false });
+    let list = Q.filter({ subject: k, part });
+    if (!list.length && part === 0) list = Q.filter({ subject: k, part: 0, checkedOnly: false });
     pools[k] = { list, used: [] };
   }
   return pools;
@@ -91,7 +91,7 @@ export async function run(id, opts = {}) {
   // 名前や文の {主人公} {ライバル} を置きかえた敵
   const name = (s) => String(s || '').replaceAll('{主人公}', g.names.hero || '').replaceAll('{ライバル}', g.names.rival || '');
   const enemy = { ...enemies[id], name: name(enemies[id].name), intro: name(enemies[id].intro) };
-  const pools = makePools(enemy);
+  const pools = makePools(enemy, opts.part ?? enemy.part);
   const usable = SYSTEM_KEYS.filter((k) => pools[k].list.length);
   const tally = answer.newTally();
 

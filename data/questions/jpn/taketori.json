@@ -1,0 +1,179 @@
+[
+  {
+    "id": "jpn-take-001",
+    "subject": "jpn",
+    "unit": "竹取物語",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "『竹取物語』は、日本で最も古い何といわれている？",
+    "choices": [
+      "物語",
+      "和歌集",
+      "随筆",
+      "日記"
+    ],
+    "answer": "物語",
+    "explanation": "平安時代の初めごろに書かれたとされ、「物語の出で来はじめの祖（おや）」と呼ばれます。",
+    "checked": false
+  },
+  {
+    "id": "jpn-take-002",
+    "subject": "jpn",
+    "unit": "竹取物語",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "『竹取物語』の作者はだれ？",
+    "choices": [
+      "わかっていない",
+      "紫式部",
+      "清少納言",
+      "紀貫之"
+    ],
+    "answer": "わかっていない",
+    "explanation": "『竹取物語』の作者は、はっきりわかっていません。",
+    "checked": false
+  },
+  {
+    "id": "jpn-take-003",
+    "subject": "jpn",
+    "unit": "竹取物語",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "冒頭の「今は昔」の意味として正しいものはどれ？",
+    "choices": [
+      "今となっては昔のことだが",
+      "今も昔も同じように",
+      "今から昔へもどって",
+      "昔は今よりも"
+    ],
+    "answer": "今となっては昔のことだが",
+    "explanation": "「今は昔、竹取の翁といふものありけり。」は物語の書き出しのきまり文句です。",
+    "checked": false
+  },
+  {
+    "id": "jpn-take-004",
+    "subject": "jpn",
+    "unit": "竹取物語",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「竹取の翁といふものありけり。」の「翁」の意味はどれ？",
+    "choices": [
+      "おじいさん",
+      "おばあさん",
+      "子ども",
+      "若者"
+    ],
+    "answer": "おじいさん",
+    "explanation": "「翁（おきな）」は年をとった男性、おじいさんのことです。",
+    "checked": false
+  },
+  {
+    "id": "jpn-take-005",
+    "subject": "jpn",
+    "unit": "竹取物語",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "「野山にまじりて竹を取りつつ、よろづのことに使ひけり。」の「よろづの」の意味はどれ？",
+    "choices": [
+      "いろいろな",
+      "一万の",
+      "少しの",
+      "古い"
+    ],
+    "answer": "いろいろな",
+    "explanation": "「よろづ」はここでは「さまざまな、いろいろな」という意味です。",
+    "checked": false
+  },
+  {
+    "id": "jpn-take-006",
+    "subject": "jpn",
+    "unit": "竹取物語",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "「よろづのことに使ひけり」の「使ひ」を、現代仮名遣いに直そう。",
+    "answer": [
+      "使い",
+      "つかい"
+    ],
+    "explanation": "語の頭以外の「ひ」は「い」と読みます。使ひ → 使い。",
+    "checked": false
+  },
+  {
+    "id": "jpn-take-007",
+    "subject": "jpn",
+    "unit": "竹取物語",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "物語の最後に、かぐや姫が帰っていったところはどこ？",
+    "choices": [
+      "月の都",
+      "竹林",
+      "海の底",
+      "天の川"
+    ],
+    "answer": "月の都",
+    "explanation": "かぐや姫は月の都の人で、最後は迎えに来た天人とともに月へ帰っていきます。",
+    "checked": false
+  },
+  {
+    "id": "jpn-take-008",
+    "subject": "jpn",
+    "unit": "竹取物語",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "かぐや姫に結婚を申しこんだ貴公子は何人？",
+    "choices": [
+      "5人",
+      "3人",
+      "7人",
+      "10人"
+    ],
+    "answer": "5人",
+    "explanation": "かぐや姫は5人の貴公子に、それぞれ手に入れるのがむずかしい宝物を持ってくるよう求めました。",
+    "checked": false
+  },
+  {
+    "id": "jpn-take-009",
+    "subject": "jpn",
+    "unit": "竹取物語",
+    "part": 1,
+    "level": 3,
+    "type": "choice",
+    "question": "かぐや姫が帝に残したもので、帝が天にいちばん近い山の頂上で焼かせたものはどれ？",
+    "choices": [
+      "不死の薬（と手紙）",
+      "竹",
+      "着物",
+      "鏡"
+    ],
+    "answer": "不死の薬（と手紙）",
+    "explanation": "かぐや姫のいない世で長生きしても意味がないと、帝は手紙と不死の薬を山の頂上で焼かせました。",
+    "checked": false
+  },
+  {
+    "id": "jpn-take-010",
+    "subject": "jpn",
+    "unit": "竹取物語",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "不死の薬を焼いた山の名前の由来とされているものはどれ？",
+    "choices": [
+      "富士山",
+      "比叡山",
+      "浅間山",
+      "阿蘇山"
+    ],
+    "answer": "富士山",
+    "explanation": "物語では、たくさんの兵士（士）が山に登ったことから「ふじの山」と名づけたと書かれています。「不死（ふし）」の薬にちなむという説もあります。",
+    "checked": false
+  }
+]

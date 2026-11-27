@@ -125,3 +125,63 @@
 @media (prefers-reduced-motion: reduce) {
   .bg-void::before, .bg-awaken { animation: none; }
 }
+
+/* ===== 第1章：刻印院 ===== */
+
+/* 刻印院の大広間：左右にそびえる本棚と、天井の光 */
+.bg-academy_hall {
+  background:
+    radial-gradient(ellipse 60% 40% at 50% 8%, rgba(230, 190, 120, 0.25), transparent 70%),
+    linear-gradient(180deg, #120a10 0%, #1c1018 45%, #0c070b 100%);
+}
+.bg-academy_hall::before, .bg-academy_hall::after { /* 本棚（左右） */
+  top: 0; bottom: 0; width: 30%;
+  background:
+    repeating-linear-gradient(0deg, #2a1610 0 4px, transparent 4px 46px),
+    repeating-linear-gradient(90deg, rgba(110, 40, 40, 0.55) 0 5px, rgba(70, 50, 30, 0.55) 5px 9px, rgba(40, 30, 60, 0.55) 9px 13px, transparent 13px 15px),
+    linear-gradient(180deg, #1a0e0c, #0b0607);
+  box-shadow: inset 0 0 40px #000;
+}
+.bg-academy_hall::before { left: 0; transform: perspective(400px) rotateY(35deg); transform-origin: left; }
+.bg-academy_hall::after { right: 0; transform: perspective(400px) rotateY(-35deg); transform-origin: right; }
+
+/* 地下書庫：低い天井、つらなる書架、暗がり */
+.bg-archive {
+  background:
+    radial-gradient(ellipse 40% 30% at 50% 55%, rgba(200, 150, 80, 0.12), transparent 70%),
+    linear-gradient(180deg, #050405 0%, #0f0a0b 50%, #060405 100%);
+}
+.bg-archive::before { /* 奥へ続く書架 */
+  left: -10%; right: -10%; top: 25%; bottom: 20%;
+  background:
+    repeating-linear-gradient(90deg, rgba(60, 35, 25, 0.9) 0 26px, transparent 26px 60px),
+    repeating-linear-gradient(0deg, rgba(20, 12, 10, 0.95) 0 3px, transparent 3px 22px);
+  transform: perspective(300px) rotateX(-8deg);
+  opacity: 0.7;
+  -webkit-mask-image: radial-gradient(ellipse at 50% 50%, #000 30%, transparent 75%);
+  mask-image: radial-gradient(ellipse at 50% 50%, #000 30%, transparent 75%);
+}
+
+/* 封印の扉：円い扉と三つの錠 */
+.bg-seal_door {
+  background: radial-gradient(circle at 50% 42%, #1a0b10 0 20%, #0b0508 45%, #030203 100%);
+}
+.bg-seal_door::before { /* 扉の輪 */
+  left: 50%; top: 42%; width: 280px; height: 280px;
+  margin: -140px 0 0 -140px;
+  border-radius: 50%;
+  border: 6px double rgba(200, 160, 90, 0.45);
+  box-shadow: 0 0 30px rgba(200, 40, 60, 0.35), inset 0 0 50px rgba(0, 0, 0, 0.9);
+  background:
+    radial-gradient(circle, transparent 0 36%, rgba(200, 160, 90, 0.25) 36.5% 37.5%, transparent 38%),
+    conic-gradient(from 0deg, rgba(60, 30, 30, 0.7), rgba(20, 10, 15, 0.7), rgba(60, 30, 30, 0.7));
+}
+.bg-seal_door::after { /* 三つの錠 */
+  left: 50%; top: 42%; width: 200px; height: 20px;
+  margin: -10px 0 0 -100px;
+  background:
+    radial-gradient(circle at 10% 50%, #d1ad66 0 7px, transparent 8px),
+    radial-gradient(circle at 50% 50%, #d1ad66 0 7px, transparent 8px),
+    radial-gradient(circle at 90% 50%, #d1ad66 0 7px, transparent 8px);
+  filter: drop-shadow(0 0 6px #ff9a3a);
+}

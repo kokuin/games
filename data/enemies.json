@@ -30,6 +30,35 @@
       "bgm": "tension"
     },
     {
+      "id": "shimi",
+      "name": "紙魚の虚喰い",
+      "look": "uro",
+      "hp": 55,
+      "atk": 11,
+      "weak": "eng",
+      "part": 1,
+      "boss": false,
+      "taunts": "shimi",
+      "deadId": "dead_ch01_03",
+      "intro": "書架のすき間から、白い紙きれのような影が、いくつも這い出してきた。",
+      "bgm": "tension"
+    },
+    {
+      "id": "hanten",
+      "name": "反転の虚喰い",
+      "look": "uro",
+      "hp": 150,
+      "atk": 15,
+      "weak": "math",
+      "part": 1,
+      "boss": true,
+      "timeLimit": 30,
+      "taunts": "hanten",
+      "deadId": "dead_ch01_04",
+      "intro": "扉の奥の闇が、裏返るようにふくらんだ。上と下が、右と左が、ゆっくりと入れかわっていく。",
+      "bgm": "tension"
+    },
+    {
       "id": "training_shade",
       "name": "修練の影",
       "look": "shade",

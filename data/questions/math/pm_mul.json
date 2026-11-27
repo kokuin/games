@@ -1,0 +1,162 @@
+[
+  {
+    "id": "math-pm-mul-001",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−3)×(＋4)",
+    "answer": [
+      "-12",
+      "−12",
+      "－12"
+    ],
+    "explanation": "符号がちがう2数の積は負。絶対値の積 3×4＝12 に − をつけて −12。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-mul-002",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−5)×(−6)",
+    "answer": [
+      "30",
+      "+30",
+      "＋30"
+    ],
+    "explanation": "同じ符号の2数の積は正。5×6＝30 なので ＋30。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-mul-003",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "次の計算をしよう。\n(＋7)×(−1)",
+    "answer": [
+      "-7",
+      "−7",
+      "－7"
+    ],
+    "explanation": "−1 をかけると、符号だけが変わります。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-mul-004",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−2)×(−3)×(−4)",
+    "answer": [
+      "-24",
+      "−24",
+      "－24"
+    ],
+    "explanation": "負の数が3個（奇数個）なので積は負。2×3×4＝24 で −24。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-mul-005",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "負の数を奇数個（1個、3個、5個…）かけたときの積の符号はどれ？",
+    "choices": [
+      "−（負）",
+      "＋（正）",
+      "0になる",
+      "決まらない"
+    ],
+    "answer": "−（負）",
+    "explanation": "負の数が偶数個なら積は正、奇数個なら負になります。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-mul-006",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−4)²",
+    "answer": [
+      "16",
+      "+16",
+      "＋16"
+    ],
+    "explanation": "(−4)² は (−4)×(−4)。負×負＝正 で 16。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-mul-007",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 3,
+    "type": "input",
+    "question": "次の計算をしよう。\n−4²",
+    "answer": [
+      "-16",
+      "−16",
+      "－16"
+    ],
+    "explanation": "−4² は −(4×4) の意味。かっこがないので − は2乗されず、答えは −16。(−4)² とのちがいに注意。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-mul-008",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−1)×(−1)×(−1)×(−1)",
+    "answer": [
+      "1",
+      "+1",
+      "＋1"
+    ],
+    "explanation": "負の数が4個（偶数個）なので積は正。答えは 1。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-mul-009",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "次の計算をしよう。\n0×(−8)",
+    "answer": [
+      "0"
+    ],
+    "explanation": "どんな数に 0 をかけても 0 です。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-mul-010",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−0.5)×(＋6)",
+    "answer": [
+      "-3",
+      "−3",
+      "－3"
+    ],
+    "explanation": "符号がちがうので負。0.5×6＝3 で −3。",
+    "checked": false
+  }
+]

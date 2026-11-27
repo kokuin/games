@@ -1,0 +1,320 @@
+[
+  {
+    "id": "soc-japan-001",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "東京のおよその緯度はどれ？",
+    "choices": [
+      "北緯35度",
+      "北緯10度",
+      "北緯60度",
+      "南緯35度"
+    ],
+    "answer": "北緯35度",
+    "explanation": "日本はおよそ北緯20度〜46度の間にあり、東京は北緯35度くらいです。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-002",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "日本列島の東側に広がっている海洋はどれ？",
+    "choices": [
+      "太平洋",
+      "大西洋",
+      "インド洋",
+      "北極海"
+    ],
+    "answer": "太平洋",
+    "explanation": "日本の東には太平洋、西には日本海や東シナ海が広がっています。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-003",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "日本の国土の面積はおよそどれくらい？",
+    "choices": [
+      "約38万km²",
+      "約3.8万km²",
+      "約380万km²",
+      "約3800万km²"
+    ],
+    "answer": "約38万km²",
+    "explanation": "日本の面積はおよそ38万km²です。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-004",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "国の主権がおよぶ範囲（領域）にふくまれないものはどれ？",
+    "choices": [
+      "排他的経済水域",
+      "領土",
+      "領海",
+      "領空"
+    ],
+    "answer": "排他的経済水域",
+    "explanation": "領域は領土・領海・領空。排他的経済水域は、水産資源や鉱産資源を自分の国のものにできる海域で、領域ではありません。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-005",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "日本の標準時を決める経線（標準時子午線）はどれ？",
+    "choices": [
+      "東経135度",
+      "東経0度",
+      "西経135度",
+      "東経90度"
+    ],
+    "answer": "東経135度",
+    "explanation": "日本の標準時子午線は東経135度で、兵庫県明石市などを通ります。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-006",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "経度が何度ちがうごとに、1時間の時差が生まれる？",
+    "choices": [
+      "15度",
+      "10度",
+      "30度",
+      "1度"
+    ],
+    "answer": "15度",
+    "explanation": "地球は24時間で360度回るので、360÷24＝15。経度15度で1時間の時差です。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-007",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "日本（東経135度が基準）と、ロンドン（経度0度が基準）の時差は何時間？（数字だけ）",
+    "answer": [
+      "9",
+      "9時間"
+    ],
+    "explanation": "経度の差は135度。135÷15＝9時間です。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-008",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 3,
+    "type": "choice",
+    "question": "日本が1月1日の午前10時のとき、ロンドンは何日の何時？（時差は9時間）",
+    "choices": [
+      "1月1日の午前1時",
+      "1月1日の午後7時",
+      "12月31日の午後7時",
+      "1月1日の午前10時"
+    ],
+    "answer": "1月1日の午前1時",
+    "explanation": "東にある日本のほうが時刻が進んでいます。ロンドンは日本より9時間おそいので、午前10時−9時間＝午前1時。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-009",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 3,
+    "type": "choice",
+    "question": "日付変更線を、東から西へこえるときはどうする？",
+    "choices": [
+      "日付を1日進める",
+      "日付を1日もどす",
+      "日付は変えない",
+      "日付を2日進める"
+    ],
+    "answer": "日付を1日進める",
+    "explanation": "日付変更線の西側（日本側）のほうが日付が先に進んでいるので、西へこえるときは1日進めます。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-010",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "日本の都道府県の数はいくつ？（数字だけ）",
+    "answer": [
+      "47",
+      "47都道府県"
+    ],
+    "explanation": "1都（東京都）・1道（北海道）・2府（大阪府・京都府）・43県で、合わせて47です。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-011",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "日本の南のはしの島はどれ？",
+    "choices": [
+      "沖ノ鳥島",
+      "与那国島",
+      "南鳥島",
+      "択捉島"
+    ],
+    "answer": "沖ノ鳥島",
+    "explanation": "南のはしは沖ノ鳥島（東京都）。西は与那国島、東は南鳥島、北は択捉島です。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-012",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "沖ノ鳥島で、島のまわりを固める護岸工事が行われたのはなぜ？",
+    "choices": [
+      "島が波にけずられてなくなると、周りの排他的経済水域を失うから",
+      "観光客を増やすため",
+      "大きな空港をつくるため",
+      "島に人が住むため"
+    ],
+    "answer": "島が波にけずられてなくなると、周りの排他的経済水域を失うから",
+    "explanation": "沖ノ鳥島の周りには、日本の国土面積より広い排他的経済水域があります。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-013",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "排他的経済水域は、海岸線から何海里までの範囲？（領海をのぞく）",
+    "choices": [
+      "200海里",
+      "12海里",
+      "100海里",
+      "50海里"
+    ],
+    "answer": "200海里",
+    "explanation": "排他的経済水域は200海里（約370km）まで。領海は12海里までです。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-014",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "領海は、海岸線から何海里までの範囲？",
+    "choices": [
+      "12海里",
+      "200海里",
+      "3海里",
+      "100海里"
+    ],
+    "answer": "12海里",
+    "explanation": "日本の領海は、海岸線から12海里（約22km）までです。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-015",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "北方領土にふくまれない島はどれ？",
+    "choices": [
+      "佐渡島",
+      "択捉島",
+      "国後島",
+      "色丹島"
+    ],
+    "answer": "佐渡島",
+    "explanation": "北方領土は、択捉島・国後島・色丹島・歯舞群島。佐渡島は新潟県の島です。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-016",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "県名と県庁所在地の名前がちがう県はどれ？",
+    "choices": [
+      "愛知県（名古屋市）",
+      "静岡県（静岡市）",
+      "福岡県（福岡市）",
+      "岡山県（岡山市）"
+    ],
+    "answer": "愛知県（名古屋市）",
+    "explanation": "愛知県の県庁所在地は名古屋市。県名と県庁所在地名がちがう例です。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-017",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 3,
+    "type": "choice",
+    "question": "7地方区分で、中部地方にふくまれる県はどれ？",
+    "choices": [
+      "長野県",
+      "三重県",
+      "滋賀県",
+      "山口県"
+    ],
+    "answer": "長野県",
+    "explanation": "三重県・滋賀県は近畿地方、山口県は中国・四国地方です。",
+    "checked": false
+  },
+  {
+    "id": "soc-japan-018",
+    "subject": "soc",
+    "unit": "日本の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "日本の東のはしの島はどれ？",
+    "choices": [
+      "南鳥島",
+      "沖ノ鳥島",
+      "与那国島",
+      "択捉島"
+    ],
+    "answer": "南鳥島",
+    "explanation": "東のはしは南鳥島（東京都）です。",
+    "checked": false
+  }
+]

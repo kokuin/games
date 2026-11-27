@@ -1,0 +1,178 @@
+[
+  {
+    "id": "jpn-kana-001",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "歴史的仮名遣いの「いふ」を、現代仮名遣い（ひらがな）に直そう。",
+    "answer": [
+      "いう"
+    ],
+    "explanation": "語の頭以外の「ふ」は「う」と読みます。いふ → いう。",
+    "checked": false
+  },
+  {
+    "id": "jpn-kana-002",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "歴史的仮名遣いの「をかし」を、現代仮名遣い（ひらがな）に直そう。",
+    "answer": [
+      "おかし"
+    ],
+    "explanation": "「を」は「お」と読みます。をかし → おかし（趣がある、の意味）。",
+    "checked": false
+  },
+  {
+    "id": "jpn-kana-003",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "歴史的仮名遣いの「なほ」を、現代仮名遣い（ひらがな）に直そう。",
+    "answer": [
+      "なお"
+    ],
+    "explanation": "語の頭以外の「ほ」は「お」と読みます。なほ → なお。",
+    "checked": false
+  },
+  {
+    "id": "jpn-kana-004",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "歴史的仮名遣いの「あはれ」を、現代仮名遣い（ひらがな）に直そう。",
+    "answer": [
+      "あわれ"
+    ],
+    "explanation": "語の頭以外の「は」は「わ」と読みます。あはれ → あわれ。",
+    "checked": false
+  },
+  {
+    "id": "jpn-kana-005",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "歴史的仮名遣いの「ゐる」を、現代仮名遣い（ひらがな）に直そう。",
+    "answer": [
+      "いる"
+    ],
+    "explanation": "「ゐ」は「い」と読みます。ゐる → いる。",
+    "checked": false
+  },
+  {
+    "id": "jpn-kana-006",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "歴史的仮名遣いの「こゑ」を、現代仮名遣い（ひらがな）に直そう。",
+    "answer": [
+      "こえ"
+    ],
+    "explanation": "「ゑ」は「え」と読みます。こゑ → こえ（声）。",
+    "checked": false
+  },
+  {
+    "id": "jpn-kana-007",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 3,
+    "type": "input",
+    "question": "歴史的仮名遣いの「てふてふ」を、現代仮名遣い（ひらがな）に直そう。",
+    "answer": [
+      "ちょうちょう"
+    ],
+    "explanation": "「てふ」は「ちょう」と読みます。てふてふ → ちょうちょう（蝶々）。",
+    "checked": false
+  },
+  {
+    "id": "jpn-kana-008",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 3,
+    "type": "input",
+    "question": "歴史的仮名遣いの「やうやう」を、現代仮名遣い（ひらがな）に直そう。",
+    "answer": [
+      "ようよう"
+    ],
+    "explanation": "「やう」は「よう」と読みます。やうやう → ようよう（だんだん）。",
+    "checked": false
+  },
+  {
+    "id": "jpn-kana-009",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 3,
+    "type": "input",
+    "question": "歴史的仮名遣いの「まうす」を、現代仮名遣い（ひらがな）に直そう。",
+    "answer": [
+      "もうす"
+    ],
+    "explanation": "「まう」は「もう」と読みます。まうす → もうす（申す）。",
+    "checked": false
+  },
+  {
+    "id": "jpn-kana-010",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "歴史的仮名遣いで、語の頭以外にある「は・ひ・ふ・へ・ほ」は、どう読む？",
+    "choices": [
+      "わ・い・う・え・お",
+      "は・ひ・ふ・へ・ほのまま",
+      "ば・び・ぶ・べ・ぼ",
+      "読まない"
+    ],
+    "answer": "わ・い・う・え・お",
+    "explanation": "たとえば「いふ」は「いう」、「あはれ」は「あわれ」と読みます。",
+    "checked": false
+  },
+  {
+    "id": "jpn-kana-011",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "歴史的仮名遣いの「よろづ」を、現代仮名遣い（ひらがな）に直そう。",
+    "answer": [
+      "よろず"
+    ],
+    "explanation": "「づ」は「ず」と書きます。よろづ → よろず。",
+    "checked": false
+  },
+  {
+    "id": "jpn-kana-012",
+    "subject": "jpn",
+    "unit": "歴史的仮名遣い",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "次のうち、歴史的仮名遣いで書かれているものはどれ？",
+    "choices": [
+      "けふ",
+      "きょう",
+      "こんにちは",
+      "ありがとう"
+    ],
+    "answer": "けふ",
+    "explanation": "「けふ」は「きょう（今日）」の歴史的仮名遣いです。",
+    "checked": false
+  }
+]

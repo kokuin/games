@@ -1,0 +1,223 @@
+[
+  {
+    "id": "eng-u2-001",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "近くにあるものを指して「これは〜です」と言うときの始め方はどれ？",
+    "choices": [
+      "This is",
+      "That is",
+      "It are",
+      "These is"
+    ],
+    "answer": "This is",
+    "explanation": "近くのものは This（これ）、遠くのものは That（あれ）を使います。",
+    "checked": false
+  },
+  {
+    "id": "eng-u2-002",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "となりにいる人を紹介する。\n(　) is my sister, Aya.",
+    "choices": [
+      "This",
+      "That",
+      "He",
+      "It"
+    ],
+    "answer": "This",
+    "explanation": "人を紹介するときは「こちらは〜です」の意味で This is 〜. を使います。",
+    "checked": false
+  },
+  {
+    "id": "eng-u2-003",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "Who is that girl?\n― (　) is my friend.",
+    "choices": [
+      "She",
+      "He",
+      "It",
+      "This"
+    ],
+    "answer": "She",
+    "explanation": "女の子（girl）のことは She で受けて答えます。男の子なら He です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u2-004",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "What is this?\n― (　) is a dictionary.",
+    "choices": [
+      "It",
+      "This",
+      "That",
+      "He"
+    ],
+    "answer": "It",
+    "explanation": "What is this [that]? と聞かれたら、答えるときは It is 〜. を使います。",
+    "checked": false
+  },
+  {
+    "id": "eng-u2-005",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "Is this your bag?\n― No, (　).",
+    "choices": [
+      "it isn't",
+      "this isn't",
+      "it is",
+      "I'm not"
+    ],
+    "answer": "it isn't",
+    "explanation": "Is this 〜? の答えも it を使います。「いいえ」は No, it isn't.（it is not）",
+    "checked": false
+  },
+  {
+    "id": "eng-u2-006",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「彼は先生です。」を表す英文はどれ？",
+    "choices": [
+      "He is a teacher.",
+      "He are a teacher.",
+      "He am a teacher.",
+      "He is teacher."
+    ],
+    "answer": "He is a teacher.",
+    "explanation": "主語が He（彼は）のとき、be動詞は is。1人の先生なので a teacher と a をつけます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u2-007",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nI can (　) fast.",
+    "choices": [
+      "run",
+      "runs",
+      "running",
+      "to run"
+    ],
+    "answer": "run",
+    "explanation": "can のあとの動詞は、いつも原形（もとの形）です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u2-008",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）you swim?\n― Yes, I can.",
+    "choices": [
+      "Can",
+      "Do",
+      "Are",
+      "Is"
+    ],
+    "answer": "Can",
+    "explanation": "「〜できますか」は Can を主語の前に出します。答えにも can を使います。",
+    "checked": false
+  },
+  {
+    "id": "eng-u2-009",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nKen can't (　) the guitar.",
+    "choices": [
+      "play",
+      "plays",
+      "playing",
+      "to play"
+    ],
+    "answer": "play",
+    "explanation": "can't（can not）のあとも動詞は原形。主語が Ken でも plays にはしません。",
+    "checked": false
+  },
+  {
+    "id": "eng-u2-010",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "How do you come to school?\n― (　)",
+    "choices": [
+      "By bike.",
+      "Yes, I do.",
+      "I'm fine.",
+      "It's ten."
+    ],
+    "answer": "By bike.",
+    "explanation": "How は「どうやって」。来る方法を聞いているので By bike.（自転車で）と答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u2-011",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "What do you do on Sundays?\n― (　)",
+    "choices": [
+      "I play tennis.",
+      "Yes, I do.",
+      "It's Sunday.",
+      "I can."
+    ],
+    "answer": "I play tennis.",
+    "explanation": "「日曜日に何をしますか」と聞かれているので、することを答えます。疑問詞の疑問文には Yes / No で答えません。",
+    "checked": false
+  },
+  {
+    "id": "eng-u2-012",
+    "subject": "eng",
+    "unit": "Unit 2 This/That・疑問詞・can",
+    "part": 1,
+    "level": 1,
+    "type": "order",
+    "question": "「私は速く泳ぐことができます。」となるように並べよう。",
+    "choices": [
+      "I",
+      "can",
+      "swim",
+      "fast"
+    ],
+    "answer": [
+      "I",
+      "can",
+      "swim",
+      "fast"
+    ],
+    "explanation": "主語 ＋ can ＋ 動詞の原形。fast（速く）は動詞のあとに置きます。",
+    "checked": false
+  }
+]

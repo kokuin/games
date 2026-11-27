@@ -28,7 +28,7 @@ export async function fetchJson(path) {
   return res.json();
 }
 
-const SIMPLE = ['bg', 'bgm', 'se', 'jump', 'save', 'dead', 'end', 'wait', 'fx'];
+const SIMPLE = ['bg', 'bgm', 'se', 'jump', 'save', 'dead', 'end', 'wait', 'fx', 'chapter'];
 
 export function parse(text, file) {
   const lines = text.replace(/^﻿/, '').replace(/\r/g, '').split('\n');
@@ -70,7 +70,13 @@ export function parse(text, file) {
 
       if (SIMPLE.includes(cmd)) {
         if (!arg && cmd !== 'end') err(ln, `@${cmd} のあとに名前や数字が必要です`);
-        cur.cmds.push({ type: cmd, arg, ln });
+        if (cmd === 'end') {
+          // @end 表示する文 -> 次の章の最初の場面（省略可）
+          const mm = arg.match(/^(.*?)\s*(?:->|→)\s*(\S+)$/);
+          cur.cmds.push({ type: 'end', arg: mm ? mm[1] : arg, next: mm ? mm[2] : null, ln });
+        } else {
+          cur.cmds.push({ type: cmd, arg, ln });
+        }
       } else if (cmd === 'flag') {
         const ops = parseFlagOps(arg);
         if (!ops.length) err(ln, `@flag の書き方が読めません：${arg}`);
@@ -161,6 +167,7 @@ export function validate({ deadIds, quizNames, enemyExists, bgNames, bgmNames, s
       if (c.type === 'se' && !seNames.includes(c.arg)) bad(`効果音「${c.arg}」はありません`);
       if (c.type === 'fx' && !fxNames.includes(c.arg)) bad(`演出「${c.arg}」はありません`);
       if (c.type === 'wait' && !isNum(c.arg)) bad('@wait のあとはミリ秒の数字です');
+      if (c.type === 'end' && c.next && !has(c.next)) bad(`次の章の場面「${c.next}」がありません`);
       if (c.type === 'battle') {
         if (!enemyExists(c.name)) bad(`敵「${c.name}」が data/enemies.json にありません`);
         if (c.win && !has(c.win)) bad(`飛び先「${c.win}」がありません`);

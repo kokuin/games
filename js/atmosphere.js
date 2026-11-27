@@ -13,6 +13,9 @@ const PRESETS = {
   void:             { fog: [120, 10, 50], fogA: 0.3,  part: [255, 50, 90],  partN: 60, sigil: 0 },
   awaken:           { fog: [255, 120, 60], fogA: 0.18, part: [255, 210, 140], partN: 70, sigil: 1, sigilY: 0.42 },
   dawn:             { fog: [200, 130, 140], fogA: 0.1, part: [255, 220, 200], partN: 16, sigil: 0 },
+  academy_hall:     { fog: [150, 90, 60], fogA: 0.12, part: [255, 210, 150], partN: 40, sigil: 0.35, sigilY: 0.2 },
+  archive:          { fog: [90, 60, 40], fogA: 0.16, part: [220, 190, 150], partN: 30, sigil: 0 },
+  seal_door:        { fog: [130, 30, 50], fogA: 0.14, part: [255, 170, 110], partN: 24, sigil: 0 },
 };
 
 const MAX_PART = 80;

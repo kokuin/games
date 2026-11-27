@@ -20,6 +20,19 @@
     "soc/kyushu.json",
     "jpn/reading.json",
     "jpn/sentence_parts.json",
-    "jpn/jukugo.json"
+    "jpn/jukugo.json",
+    "eng/u0.json",
+    "eng/u1.json",
+    "eng/u2.json",
+    "math/pm_sign.json",
+    "math/pm_add.json",
+    "math/pm_mul.json",
+    "sci/report.json",
+    "sci/tools.json",
+    "soc/world.json",
+    "soc/japan_pos.json",
+    "jpn/kanazukai.json",
+    "jpn/taketori.json",
+    "jpn/bushu.json"
   ]
 }

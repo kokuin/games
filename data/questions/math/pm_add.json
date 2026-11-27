@@ -1,0 +1,226 @@
+[
+  {
+    "id": "math-pm-add-001",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "気温が −3℃ から 5℃ 上がると、何℃になる？（数字だけ）",
+    "answer": [
+      "2",
+      "+2",
+      "＋2",
+      "2℃"
+    ],
+    "explanation": "(−3)＋(＋5)＝＋2。数直線で −3 から右へ5目もり進むと ＋2 です。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-002",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "次の計算をしよう。\n(＋3)＋(−8)",
+    "answer": [
+      "-5",
+      "−5",
+      "－5"
+    ],
+    "explanation": "符号がちがう2数の和は、絶対値の大きいほうの符号（−）をつけ、絶対値の差 8−3＝5。答えは −5。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-003",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−4)＋(−6)",
+    "answer": [
+      "-10",
+      "−10",
+      "－10"
+    ],
+    "explanation": "同じ符号の2数の和は、その符号（−）をつけ、絶対値の和 4＋6＝10。答えは −10。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-004",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−7)＋(＋7)",
+    "answer": [
+      "0"
+    ],
+    "explanation": "絶対値が等しく符号が反対の2数の和は 0 です。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-005",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "次の計算をしよう。\n(＋5)−(＋9)",
+    "answer": [
+      "-4",
+      "−4",
+      "－4"
+    ],
+    "explanation": "ひく数の符号を変えてたし算に直す：(＋5)＋(−9)＝−4。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-006",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−3)−(−8)",
+    "answer": [
+      "5",
+      "+5",
+      "＋5"
+    ],
+    "explanation": "負の数をひくことは、正の数をたすことと同じ：(−3)＋(＋8)＝＋5。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-007",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "次の計算をしよう。\n0−(−6)",
+    "answer": [
+      "6",
+      "+6",
+      "＋6"
+    ],
+    "explanation": "0−(−6)＝0＋(＋6)＝＋6。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-008",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−2)＋(＋9)＋(−4)",
+    "answer": [
+      "3",
+      "+3",
+      "＋3"
+    ],
+    "explanation": "正の数どうし、負の数どうしをまとめる：(＋9)＋(−6)＝＋3。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-009",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "次の計算をしよう。\n5−8",
+    "answer": [
+      "-3",
+      "−3",
+      "－3"
+    ],
+    "explanation": "5 から 8 をひくと、0 をこえて 3 小さくなるので −3。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-010",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "次の計算をしよう。\n−6＋4−3",
+    "answer": [
+      "-5",
+      "−5",
+      "－5"
+    ],
+    "explanation": "正の項 ＋4、負の項 −6 と −3（合わせて −9）。＋4−9＝−5。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-011",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "次の計算をしよう。\n(−1.5)＋(−2.5)",
+    "answer": [
+      "-4",
+      "−4",
+      "－4"
+    ],
+    "explanation": "同じ符号なので −(1.5＋2.5)＝−4。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-012",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "(＋4)−(−3) を、加法（たし算）だけの式に直したものはどれ？",
+    "choices": [
+      "(＋4)＋(＋3)",
+      "(＋4)＋(−3)",
+      "(−4)＋(＋3)",
+      "(−4)−(＋3)"
+    ],
+    "answer": "(＋4)＋(＋3)",
+    "explanation": "ひき算は、ひく数の符号を変えてたし算に直せます。−(−3) は ＋(＋3)。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-013",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 3,
+    "type": "input",
+    "question": "次の計算をしよう。（分数は 1/3 のように書く）\n(−2/3)＋(＋1/3)",
+    "answer": [
+      "-1/3",
+      "−1/3",
+      "－1/3"
+    ],
+    "explanation": "分母が同じなので分子だけ計算：−2＋1＝−1。答えは −1/3。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-add-014",
+    "subject": "math",
+    "unit": "正負の数（加法・減法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "ある日の最高気温は ＋4℃、最低気温は −5℃ でした。気温の差は何℃？（数字だけ）",
+    "answer": [
+      "9",
+      "9℃"
+    ],
+    "explanation": "差は (＋4)−(−5)＝4＋5＝9℃。",
+    "checked": false
+  }
+]

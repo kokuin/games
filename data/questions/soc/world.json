@@ -1,0 +1,290 @@
+[
+  {
+    "id": "soc-world-001",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "六大陸のうち、いちばん面積が大きい大陸はどれ？",
+    "choices": [
+      "ユーラシア大陸",
+      "アフリカ大陸",
+      "北アメリカ大陸",
+      "南極大陸"
+    ],
+    "answer": "ユーラシア大陸",
+    "explanation": "ユーラシア大陸はアジアとヨーロッパをふくむ、世界でいちばん大きい大陸です。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-002",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "三大洋のうち、いちばん面積が大きい海洋はどれ？",
+    "choices": [
+      "太平洋",
+      "大西洋",
+      "インド洋",
+      "北極海"
+    ],
+    "answer": "太平洋",
+    "explanation": "三大洋は太平洋・大西洋・インド洋。いちばん大きいのは太平洋です。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-003",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "六大陸にふくまれないものはどれ？",
+    "choices": [
+      "グリーンランド",
+      "南極大陸",
+      "オーストラリア大陸",
+      "南アメリカ大陸"
+    ],
+    "answer": "グリーンランド",
+    "explanation": "グリーンランドは世界最大の島で、大陸ではありません。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-004",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "地球の表面の、陸地と海洋の面積の割合（陸地：海洋）はおよそどれ？",
+    "choices": [
+      "3：7",
+      "7：3",
+      "5：5",
+      "1：9"
+    ],
+    "answer": "3：7",
+    "explanation": "地球の表面のおよそ7割は海。「水の惑星」と呼ばれる理由です。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-005",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "緯度0度の緯線を何という？",
+    "choices": [
+      "赤道",
+      "本初子午線",
+      "日付変更線",
+      "北回帰線"
+    ],
+    "answer": "赤道",
+    "explanation": "赤道を0度として、北を北緯、南を南緯で表します。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-006",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "経度0度の経線（本初子午線）が通る都市はどれ？",
+    "choices": [
+      "ロンドン",
+      "パリ",
+      "ニューヨーク",
+      "東京"
+    ],
+    "answer": "ロンドン",
+    "explanation": "本初子午線は、イギリスのロンドンにある旧グリニッジ天文台を通ります。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-007",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "北極点の緯度はどれ？",
+    "choices": [
+      "北緯90度",
+      "北緯0度",
+      "北緯180度",
+      "東経90度"
+    ],
+    "answer": "北緯90度",
+    "explanation": "緯度は赤道の0度から、北極点・南極点の90度まであります。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-008",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "東経・西経は、それぞれ何度から何度まである？",
+    "choices": [
+      "0度から180度",
+      "0度から90度",
+      "0度から360度",
+      "0度から100度"
+    ],
+    "answer": "0度から180度",
+    "explanation": "本初子午線（0度）から東へ東経180度、西へ西経180度まで。東経180度と西経180度は同じ経線です。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-009",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "メルカトル図法の地図の特徴として正しいものはどれ？",
+    "choices": [
+      "緯度が高い地域ほど、面積が大きく表される",
+      "面積が正しく表される",
+      "中心からの距離と方位が正しい",
+      "すべての形と面積が正しい"
+    ],
+    "answer": "緯度が高い地域ほど、面積が大きく表される",
+    "explanation": "メルカトル図法は角度が正しく航海に便利ですが、高緯度ほど実際より大きく表されます。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-010",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "地図の中心からの距離と方位が正しく表される図法はどれ？",
+    "choices": [
+      "正距方位図法",
+      "メルカトル図法",
+      "モルワイデ図法",
+      "地球儀"
+    ],
+    "answer": "正距方位図法",
+    "explanation": "正距方位図法は、中心の地点からの距離と方位が正しい地図で、航空図などに使われます。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-011",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "世界を6つの州に分けたとき、その6つにふくまれないものはどれ？",
+    "choices": [
+      "南極州",
+      "アジア州",
+      "オセアニア州",
+      "ヨーロッパ州"
+    ],
+    "answer": "南極州",
+    "explanation": "6つの州は、アジア・ヨーロッパ・アフリカ・北アメリカ・南アメリカ・オセアニアです。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-012",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "国土がまったく海に面していない国を何という？",
+    "choices": [
+      "内陸国",
+      "島国",
+      "海洋国",
+      "半島国"
+    ],
+    "answer": "内陸国",
+    "explanation": "モンゴルやスイスなどが内陸国です。日本のように周りを海に囲まれた国は島国（海洋国）といいます。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-013",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "世界でいちばん面積が大きい国はどれ？",
+    "choices": [
+      "ロシア",
+      "カナダ",
+      "中国",
+      "アメリカ合衆国"
+    ],
+    "answer": "ロシア",
+    "explanation": "ロシアはユーラシア大陸の北部に広がる、世界最大の国です。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-014",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "世界でいちばん面積が小さい国はどれ？",
+    "choices": [
+      "バチカン市国",
+      "モナコ",
+      "シンガポール",
+      "ルクセンブルク"
+    ],
+    "answer": "バチカン市国",
+    "explanation": "バチカン市国はイタリアのローマ市内にある、世界でいちばん小さい国です。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-015",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 3,
+    "type": "choice",
+    "question": "緯線や経線を利用した、まっすぐな国境線が多く見られる州はどれ？",
+    "choices": [
+      "アフリカ州",
+      "ヨーロッパ州",
+      "アジア州の東部",
+      "オセアニアの島々"
+    ],
+    "answer": "アフリカ州",
+    "explanation": "アフリカでは、かつてヨーロッパの国々が植民地を分けるときに緯線や経線で境界を決めたため、まっすぐな国境が多く残っています。",
+    "checked": false
+  },
+  {
+    "id": "soc-world-016",
+    "subject": "soc",
+    "unit": "世界の姿",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "次のうち、赤道が通る大陸はどれ？",
+    "choices": [
+      "アフリカ大陸",
+      "ヨーロッパ（ユーラシア大陸の西部）",
+      "北アメリカ大陸",
+      "オーストラリア大陸"
+    ],
+    "answer": "アフリカ大陸",
+    "explanation": "赤道はアフリカ大陸の中央部や、南アメリカ大陸の北部を通ります。",
+    "checked": false
+  }
+]

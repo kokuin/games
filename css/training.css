@@ -91,3 +91,4 @@
 }
 @keyframes forgotIn { from { opacity: 0; letter-spacing: 0.3em; } to { opacity: 1; } }
 .tr-mock .btn { font-size: 15px; letter-spacing: 0.06em; }
+.tr-part { margin-top: 6px; font-size: 13px; color: var(--gold); letter-spacing: 0.1em; border-bottom: 1px solid rgba(209, 173, 102, 0.3); }

@@ -2,8 +2,18 @@
 // 適性診断・修行・バトルのすべてで使う。問題そのものは data/questions/ にある。
 
 export const bank = { all: [], byId: {} };
+let partNames = {};
+
+/** 部の名前（data/parts.json） */
+export function partName(p) {
+  return partNames[p] || `第${p}部`;
+}
 
 export async function loadAll() {
+  try {
+    const r = await fetch('data/parts.json', { cache: 'no-cache' });
+    if (r.ok) partNames = await r.json();
+  } catch (e) { /* 名前がなくても動く */ }
   const res = await fetch('data/questions/index.json', { cache: 'no-cache' });
   if (!res.ok) throw new Error('data/questions/index.json が読めません');
   const idx = await res.json();

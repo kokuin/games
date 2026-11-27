@@ -1,0 +1,258 @@
+[
+  {
+    "id": "eng-u1-001",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入る語はどれ？\nYou (　) a good singer.",
+    "choices": [
+      "are",
+      "am",
+      "is",
+      "be"
+    ],
+    "answer": "are",
+    "explanation": "主語が You（あなたは）のとき、be動詞は are を使います。I は am、You は are。",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-002",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「私はテニスが好きです。」\nI (　) tennis.",
+    "choices": [
+      "like",
+      "am",
+      "am like",
+      "likes"
+    ],
+    "answer": "like",
+    "explanation": "「好きだ」は一般動詞 like。be動詞（am）と一般動詞をいっしょに使って am like としないように注意。",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-003",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「私は先生ではありません。」\nI (　) a teacher.",
+    "choices": [
+      "am not",
+      "don't",
+      "not am",
+      "am no"
+    ],
+    "answer": "am not",
+    "explanation": "be動詞の否定文は、be動詞のあとに not を置きます。I am not 〜.",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-004",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「私はピアノをひきません。」\nI (　) play the piano.",
+    "choices": [
+      "don't",
+      "am not",
+      "not",
+      "no"
+    ],
+    "answer": "don't",
+    "explanation": "一般動詞（play）の否定文は、動詞の前に don't（do not）を置きます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-005",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）you from Canada?\n― Yes, I am.",
+    "choices": [
+      "Are",
+      "Do",
+      "Is",
+      "Am"
+    ],
+    "answer": "Are",
+    "explanation": "be動詞の疑問文は、be動詞を主語の前に出します。主語が you なので Are you 〜?",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-006",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "Are you hungry?\n― No, (　).",
+    "choices": [
+      "I'm not",
+      "I don't",
+      "you aren't",
+      "I am"
+    ],
+    "answer": "I'm not",
+    "explanation": "Are you 〜? と聞かれたら、I am で答えます。「いいえ」は No, I'm not.（I am not の短い形）",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-007",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "Do you have a dog?\n― Yes, (　).",
+    "choices": [
+      "I do",
+      "I am",
+      "I have",
+      "you do"
+    ],
+    "answer": "I do",
+    "explanation": "Do you 〜? と聞かれたら、do を使って Yes, I do. / No, I don't. と答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-008",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）you like music?\n― Yes, I do.",
+    "choices": [
+      "Do",
+      "Are",
+      "Is",
+      "Does"
+    ],
+    "answer": "Do",
+    "explanation": "like は一般動詞。一般動詞の疑問文は Do を主語の前に置きます。答えにも do が使われていますね。",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-009",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "正しい英文はどれ？",
+    "choices": [
+      "I am from Tokyo.",
+      "I am like cats.",
+      "I'm play soccer.",
+      "I don't busy."
+    ],
+    "answer": "I am from Tokyo.",
+    "explanation": "be動詞（am）と一般動詞（like・play）は、ふつう1つの文にいっしょに使いません。「忙しくない」は I'm not busy. です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-010",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 1,
+    "type": "order",
+    "question": "「あなたはサッカーをしますか。」となるように並べよう。",
+    "choices": [
+      "Do",
+      "you",
+      "play",
+      "soccer"
+    ],
+    "answer": [
+      "Do",
+      "you",
+      "play",
+      "soccer"
+    ],
+    "explanation": "一般動詞の疑問文は Do ＋ 主語 ＋ 動詞 〜? の順です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-011",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 2,
+    "type": "order",
+    "question": "「私は野球ファンではありません。」となるように並べよう。",
+    "choices": [
+      "I",
+      "am",
+      "not",
+      "a baseball fan"
+    ],
+    "answer": [
+      "I",
+      "am",
+      "not",
+      "a baseball fan"
+    ],
+    "explanation": "be動詞の否定文。not は am のすぐあとに置きます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-012",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "「I am」を短い形（短縮形）で書こう。",
+    "answer": [
+      "I'm",
+      "I’m"
+    ],
+    "explanation": "I am → I'm。a の部分をアポストロフィ（'）にかえます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-013",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "「do not」を短い形（短縮形）で書こう。",
+    "answer": [
+      "don't",
+      "don’t"
+    ],
+    "explanation": "do not → don't。o の部分をアポストロフィ（'）にかえます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u1-014",
+    "subject": "eng",
+    "unit": "Unit 1 be動詞・一般動詞",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "「あなたはどこの出身ですか。」を表す英文はどれ？",
+    "choices": [
+      "Where are you from?",
+      "Where do you from?",
+      "Where you are from?",
+      "Where are from you?"
+    ],
+    "answer": "Where are you from?",
+    "explanation": "be from 〜 で「〜の出身」。疑問詞 Where を文の最初に置き、are you 〜? の順にします。",
+    "checked": false
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "id": "eng-u0-001",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "大文字の「G」の小文字はどれ？",
+    "choices": [
+      "g",
+      "q",
+      "j",
+      "p"
+    ],
+    "answer": "g",
+    "explanation": "G の小文字は g。q や j、p と形が似ているので注意しましょう。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-002",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "英文の書き方として正しいものはどれ？",
+    "choices": [
+      "文の最初の文字は大文字で書く",
+      "文の最後には何もつけない",
+      "単語と単語の間はあけない",
+      "I（私は）は小文字で書く"
+    ],
+    "answer": "文の最初の文字は大文字で書く",
+    "explanation": "文の最初は大文字、単語の間は1文字分あける、文の最後にはピリオド（.）やクエスチョンマーク（?）をつけます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-003",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「I」（私は）の書き方として正しいものはどれ？",
+    "choices": [
+      "文のどこにあっても大文字",
+      "文の最初のときだけ大文字",
+      "いつも小文字",
+      "文の最後のときだけ大文字"
+    ],
+    "answer": "文のどこにあっても大文字",
+    "explanation": "「私は」の I は、文の途中でもいつも大文字で書きます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-004",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "order",
+    "question": "アルファベット順に並べよう。",
+    "choices": [
+      "d",
+      "e",
+      "f",
+      "g"
+    ],
+    "answer": [
+      "d",
+      "e",
+      "f",
+      "g"
+    ],
+    "explanation": "a b c d e f g …。アルファベットの順番は、辞書を引くときにも使います。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-005",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "たずねる文（疑問文）の最後につける記号はどれ？",
+    "choices": [
+      "?（クエスチョンマーク）",
+      ".（ピリオド）",
+      ",（コンマ）",
+      "!（エクスクラメーションマーク）"
+    ],
+    "answer": "?（クエスチョンマーク）",
+    "explanation": "疑問文の最後には ? をつけます。ふつうの文はピリオド（.）で終わります。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-006",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「Nice to meet you.」（はじめまして）と言われたときの返事として、最も自然なものはどれ？",
+    "choices": [
+      "Nice to meet you, too.",
+      "Good night.",
+      "See you.",
+      "I'm fine."
+    ],
+    "answer": "Nice to meet you, too.",
+    "explanation": "「こちらこそ、はじめまして」は Nice to meet you, too. too は「〜も」の意味です。",
+    "checked": false
+  }
+]
