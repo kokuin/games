@@ -1,0 +1,696 @@
+[
+  {
+    "id": "math-sp-001",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "空間で、平行でなく、交わりもしない2直線の位置関係を何という？",
+    "choices": [
+      "ねじれの位置",
+      "垂直",
+      "平行",
+      "一致"
+    ],
+    "answer": "ねじれの位置",
+    "explanation": "同じ平面上にない2直線で、平行でも交わってもいないものを「ねじれの位置にある」といいます。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-002",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "立方体ABCDEFGHで、辺ABとねじれの位置にある辺はいくつある？（数字だけ）",
+    "answer": [
+      "4"
+    ],
+    "explanation": "12本の辺のうち、ABと平行な辺が3本、交わる辺が4本。残りの4本がねじれの位置です。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-003",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "円を、その面に垂直な方向に動かすと、どんな立体ができる？",
+    "choices": [
+      "円柱",
+      "円錐",
+      "球",
+      "三角柱"
+    ],
+    "answer": "円柱",
+    "explanation": "底面の円が平行に動いたあとが、円柱になります。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-004",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "長方形を、1辺を軸として1回転させてできる立体は？",
+    "choices": [
+      "円柱",
+      "円錐",
+      "球",
+      "四角柱"
+    ],
+    "answer": "円柱",
+    "explanation": "回転させてできる立体を回転体といいます。長方形を回すと円柱。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-005",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "直角三角形を、直角をはさむ1辺を軸として1回転させてできる立体は？",
+    "choices": [
+      "円錐",
+      "円柱",
+      "球",
+      "三角錐"
+    ],
+    "answer": "円錐",
+    "explanation": "直角三角形を回すと円錐。軸にした辺が円錐の高さになります。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-006",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "半円を、直径を軸として1回転させてできる立体は？",
+    "choices": [
+      "球",
+      "円柱",
+      "円錐",
+      "半球"
+    ],
+    "answer": "球",
+    "explanation": "半円を直径のまわりに1回転させると、球になります。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-007",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "投影図で、立面図が三角形、平面図が円になる立体は？",
+    "choices": [
+      "円錐",
+      "円柱",
+      "三角柱",
+      "球"
+    ],
+    "answer": "円錐",
+    "explanation": "正面から見ると三角形、真上から見ると円。円錐です。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-008",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "投影図で、立面図が長方形、平面図が円になる立体は？",
+    "choices": [
+      "円柱",
+      "円錐",
+      "球",
+      "四角錐"
+    ],
+    "answer": "円柱",
+    "explanation": "正面から見ると長方形、真上から見ると円。円柱です。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-009",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "投影図で、立面図が三角形、平面図が正方形（対角線入り）になる立体は？",
+    "choices": [
+      "正四角錐",
+      "立方体",
+      "三角柱",
+      "円錐"
+    ],
+    "answer": "正四角錐",
+    "explanation": "真上から見ると、底面の正方形と、頂点に集まる辺（対角線のように見える線）が見えます。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-010",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "投影図で、正面から見た図を何という？",
+    "choices": [
+      "立面図",
+      "平面図",
+      "展開図",
+      "見取図"
+    ],
+    "answer": "立面図",
+    "explanation": "正面から見た図が立面図、真上から見た図が平面図です。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-011",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "円錐の展開図で、側面の部分はどんな形？",
+    "choices": [
+      "おうぎ形",
+      "長方形",
+      "三角形",
+      "円"
+    ],
+    "answer": "おうぎ形",
+    "explanation": "円錐の側面を開くと、おうぎ形になります。底面は円です。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-012",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "三角柱の辺の数はいくつ？（数字だけ）",
+    "answer": [
+      "9"
+    ],
+    "explanation": "上の三角形に3本、下の三角形に3本、上下をつなぐ辺が3本で、合わせて9本。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-013",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "正多面体は全部で何種類ある？",
+    "choices": [
+      "5種類",
+      "3種類",
+      "6種類",
+      "無数にある"
+    ],
+    "answer": "5種類",
+    "explanation": "正四面体・正六面体・正八面体・正十二面体・正二十面体の5種類だけです。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-014",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "正多面体のうち、面が正三角形でないものはどれ？",
+    "choices": [
+      "正六面体",
+      "正四面体",
+      "正八面体",
+      "正二十面体"
+    ],
+    "answer": "正六面体",
+    "explanation": "正六面体（立方体）の面は正方形。正十二面体の面は正五角形です。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-001",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "縦3cm、横4cm、高さ5cmの直方体の体積は何cm³？（数字だけ）",
+    "answer": [
+      "60"
+    ],
+    "explanation": "3×4×5＝60（cm³）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-002",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "底面積が12cm²、高さが5cmの三角柱の体積は何cm³？（数字だけ）",
+    "answer": [
+      "60"
+    ],
+    "explanation": "角柱の体積＝底面積×高さ＝12×5＝60（cm³）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-003",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "底面の半径3cm、高さ5cmの円柱の体積は？",
+    "choices": [
+      "45π cm³",
+      "15π cm³",
+      "30π cm³",
+      "90π cm³"
+    ],
+    "answer": "45π cm³",
+    "explanation": "円柱の体積＝πr²×高さ＝π×3²×5＝45π（cm³）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-004",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "底面の半径3cm、高さ4cmの円錐の体積は？",
+    "choices": [
+      "12π cm³",
+      "36π cm³",
+      "4π cm³",
+      "24π cm³"
+    ],
+    "answer": "12π cm³",
+    "explanation": "錐体の体積＝1/3×底面積×高さ＝1/3×9π×4＝12π（cm³）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-005",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "底面が1辺6cmの正方形で、高さが5cmの正四角錐の体積は何cm³？（数字だけ）",
+    "answer": [
+      "60"
+    ],
+    "explanation": "1/3×36×5＝60（cm³）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-006",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "角錐の体積は、底面積と高さが同じ角柱の体積の何倍？",
+    "choices": [
+      "1/3倍",
+      "1/2倍",
+      "2倍",
+      "3倍"
+    ],
+    "answer": "1/3倍",
+    "explanation": "錐体の体積＝1/3×底面積×高さ。柱体の1/3です。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-007",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "1辺4cmの立方体の表面積は何cm²？（数字だけ）",
+    "answer": [
+      "96"
+    ],
+    "explanation": "1つの面が16cm²で、面は6つ。16×6＝96（cm²）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-008",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "底面の半径3cm、高さ5cmの円柱の側面積は？",
+    "choices": [
+      "30π cm²",
+      "15π cm²",
+      "45π cm²",
+      "9π cm²"
+    ],
+    "answer": "30π cm²",
+    "explanation": "側面は長方形。縦は高さ5、横は底面の円周2π×3＝6π。5×6π＝30π（cm²）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-009",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "底面の半径2cm、高さ5cmの円柱の表面積は？",
+    "choices": [
+      "28π cm²",
+      "20π cm²",
+      "24π cm²",
+      "40π cm²"
+    ],
+    "answer": "28π cm²",
+    "explanation": "底面2つ：π×2²×2＝8π。側面：5×（2π×2）＝20π。合わせて28π（cm²）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-010",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "半径6cmの球の体積は？",
+    "choices": [
+      "288π cm³",
+      "144π cm³",
+      "216π cm³",
+      "72π cm³"
+    ],
+    "answer": "288π cm³",
+    "explanation": "球の体積＝4/3πr³＝4/3×π×216＝288π（cm³）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-011",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "半径6cmの球の表面積は？",
+    "choices": [
+      "144π cm²",
+      "288π cm²",
+      "36π cm²",
+      "72π cm²"
+    ],
+    "answer": "144π cm²",
+    "explanation": "球の表面積＝4πr²＝4×π×36＝144π（cm²）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-012",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 3,
+    "type": "input",
+    "question": "母線の長さが6cm、底面の半径が2cmの円錐を展開したとき、側面のおうぎ形の中心角は何度？（数字だけ）",
+    "answer": [
+      "120",
+      "120度",
+      "120°"
+    ],
+    "explanation": "おうぎ形の弧の長さ＝底面の円周。中心角＝360°×（底面の半径÷母線）＝360×2/6＝120°。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-013",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "底面の半径3cm、母線の長さ5cmの円錐の表面積は？",
+    "choices": [
+      "24π cm²",
+      "15π cm²",
+      "9π cm²",
+      "30π cm²"
+    ],
+    "answer": "24π cm²",
+    "explanation": "側面積＝π×母線×半径＝π×5×3＝15π。底面積＝9π。合わせて24π（cm²）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-014",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "半径3cmの半球の体積は？",
+    "choices": [
+      "18π cm³",
+      "36π cm³",
+      "9π cm³",
+      "27π cm³"
+    ],
+    "answer": "18π cm³",
+    "explanation": "球の体積4/3π×27＝36πの半分で18π（cm³）。",
+    "checked": false
+  },
+  {
+    "id": "math-data-001",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "データ：4, 7, 9, 12, 15\n範囲（最大値−最小値）を求めよう。",
+    "answer": [
+      "11"
+    ],
+    "explanation": "15−4＝11。",
+    "checked": false
+  },
+  {
+    "id": "math-data-002",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "データ：6, 8, 10, 12, 14\n平均値を求めよう。",
+    "answer": [
+      "10"
+    ],
+    "explanation": "合計50÷5個＝10。",
+    "checked": false
+  },
+  {
+    "id": "math-data-003",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "データ：3, 5, 8, 9, 10, 12\n中央値を求めよう。",
+    "answer": [
+      "8.5"
+    ],
+    "explanation": "個数が偶数なので、真ん中の2つ（8と9）の平均。（8＋9）÷2＝8.5。",
+    "checked": false
+  },
+  {
+    "id": "math-data-004",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "データ：2, 3, 3, 5, 5, 5, 7\n最頻値を求めよう。",
+    "answer": [
+      "5"
+    ],
+    "explanation": "いちばん多く出てくる値が最頻値。5が3回で最も多い。",
+    "checked": false
+  },
+  {
+    "id": "math-data-005",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "ある階級の度数が6、度数の合計が20のとき、その階級の相対度数を求めよう。",
+    "answer": [
+      "0.3"
+    ],
+    "explanation": "相対度数＝その階級の度数÷度数の合計＝6÷20＝0.3。",
+    "checked": false
+  },
+  {
+    "id": "math-data-006",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "階級が「10cm以上15cm未満」のとき、階級の幅は何cm？（数字だけ）",
+    "answer": [
+      "5"
+    ],
+    "explanation": "15−10＝5（cm）。",
+    "checked": false
+  },
+  {
+    "id": "math-data-007",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "階級「10以上20未満」の階級値はいくつ？",
+    "answer": [
+      "15"
+    ],
+    "explanation": "階級値は階級の真ん中の値。（10＋20）÷2＝15。",
+    "checked": false
+  },
+  {
+    "id": "math-data-008",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "度数分布を柱状のグラフに表したものを何という？",
+    "choices": [
+      "ヒストグラム",
+      "折れ線グラフ",
+      "円グラフ",
+      "帯グラフ"
+    ],
+    "answer": "ヒストグラム",
+    "explanation": "度数分布を長方形の柱で表したグラフがヒストグラム（柱状グラフ）です。",
+    "checked": false
+  },
+  {
+    "id": "math-data-009",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "最初の階級から、ある階級までの度数を合計したものを何という？",
+    "choices": [
+      "累積度数",
+      "相対度数",
+      "階級値",
+      "範囲"
+    ],
+    "answer": "累積度数",
+    "explanation": "度数を順に足し合わせたものが累積度数です。",
+    "checked": false
+  },
+  {
+    "id": "math-data-010",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "極端に大きい値がまじったデータで、代表値として平均値より向いていることが多いのはどれ？",
+    "choices": [
+      "中央値",
+      "範囲",
+      "階級の幅",
+      "度数の合計"
+    ],
+    "answer": "中央値",
+    "explanation": "平均値は極端な値に引っぱられやすいので、真ん中の値（中央値）のほうが全体のようすを表しやすいことがあります。",
+    "checked": false
+  },
+  {
+    "id": "math-data-011",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "相対度数をすべて合計すると、いくつになる？",
+    "choices": [
+      "1",
+      "100",
+      "度数の合計",
+      "0"
+    ],
+    "answer": "1",
+    "explanation": "相対度数は全体を1としたときの割合なので、合計は1です。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-001",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "画びょうを1000回投げたら、上向きが620回だった。上向きになる相対度数を求めよう。",
+    "answer": [
+      "0.62"
+    ],
+    "explanation": "620÷1000＝0.62。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-002",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "投げる回数を増やしていくと、上向きになる相対度数はどうなる？",
+    "choices": [
+      "ある一定の値に近づいていく",
+      "どんどん大きくなる",
+      "どんどん小さくなる",
+      "毎回ばらばらで決まらない"
+    ],
+    "answer": "ある一定の値に近づいていく",
+    "explanation": "回数を多くすると相対度数は一定の値に近づきます。この値を、そのことがらの起こりやすさと考えます。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-003",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 3,
+    "type": "input",
+    "question": "あるくじを500回引いたら、当たりが40回だった。当たりの相対度数を求めよう。",
+    "answer": [
+      "0.08"
+    ],
+    "explanation": "40÷500＝0.08。",
+    "checked": false
+  }
+]

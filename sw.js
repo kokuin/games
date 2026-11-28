@@ -3,7 +3,7 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = '8a390143a7';
+const VERSION = '3eee094135';
 const FILES = [
   "./",
   "./assets/enemies/e01.webp",
@@ -47,6 +47,7 @@ const FILES = [
   "./data/questions/eng/review.json",
   "./data/questions/eng/u0.json",
   "./data/questions/eng/u1.json",
+  "./data/questions/eng/u10.json",
   "./data/questions/eng/u2.json",
   "./data/questions/eng/u3.json",
   "./data/questions/eng/u4.json",
@@ -61,6 +62,7 @@ const FILES = [
   "./data/questions/jpn/kanazukai.json",
   "./data/questions/jpn/part2.json",
   "./data/questions/jpn/part3.json",
+  "./data/questions/jpn/part5.json",
   "./data/questions/jpn/reading.json",
   "./data/questions/jpn/review.json",
   "./data/questions/jpn/sentence_parts.json",
@@ -71,6 +73,7 @@ const FILES = [
   "./data/questions/math/hard.json",
   "./data/questions/math/inverse.json",
   "./data/questions/math/part3.json",
+  "./data/questions/math/part5.json",
   "./data/questions/math/plane.json",
   "./data/questions/math/pm_add.json",
   "./data/questions/math/pm_div.json",
@@ -78,6 +81,7 @@ const FILES = [
   "./data/questions/math/pm_sign.json",
   "./data/questions/math/review.json",
   "./data/questions/math/solid.json",
+  "./data/questions/sci/earth.json",
   "./data/questions/sci/force.json",
   "./data/questions/sci/gas_sol_state.json",
   "./data/questions/sci/hard.json",
@@ -93,6 +97,7 @@ const FILES = [
   "./data/questions/soc/japan_pos.json",
   "./data/questions/soc/kyushu.json",
   "./data/questions/soc/part3.json",
+  "./data/questions/soc/regions.json",
   "./data/questions/soc/review.json",
   "./data/questions/soc/world.json",
   "./data/questions/soc/world_regions.json",

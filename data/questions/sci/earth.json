@@ -1,0 +1,576 @@
+[
+  {
+    "id": "sci-vol-001",
+    "subject": "sci",
+    "unit": "火山",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "地下の岩石が高温でとけたものを何という？",
+    "choices": [
+      "マグマ",
+      "溶岩",
+      "火山灰",
+      "火山ガス"
+    ],
+    "answer": "マグマ",
+    "explanation": "地下でとけている岩石がマグマ。地表に流れ出たものを溶岩といいます。",
+    "checked": false
+  },
+  {
+    "id": "sci-vol-002",
+    "subject": "sci",
+    "unit": "火山",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "ねばりけが強いマグマからできる火山の形はどれ？",
+    "choices": [
+      "ドーム状（おわんをふせた形）",
+      "傾斜のゆるやかな形",
+      "円錐形",
+      "平らな台地"
+    ],
+    "answer": "ドーム状（おわんをふせた形）",
+    "explanation": "ねばりけが強いと流れにくく、盛り上がったドーム状になります。",
+    "checked": false
+  },
+  {
+    "id": "sci-vol-003",
+    "subject": "sci",
+    "unit": "火山",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "ねばりけが弱いマグマの火山の噴火のようすとして正しいものはどれ？",
+    "choices": [
+      "比較的おだやかに溶岩を流し出す",
+      "激しく爆発的に噴火する",
+      "溶岩が白っぽい",
+      "噴火しない"
+    ],
+    "answer": "比較的おだやかに溶岩を流し出す",
+    "explanation": "ねばりけが弱いと、溶岩が流れやすく、おだやかな噴火が多くなります。溶岩の色は黒っぽいです。",
+    "checked": false
+  },
+  {
+    "id": "sci-vol-004",
+    "subject": "sci",
+    "unit": "火山",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "マグマのねばりけが強いほど、火山噴出物の色はどうなる？",
+    "choices": [
+      "白っぽくなる",
+      "黒っぽくなる",
+      "赤くなる",
+      "変わらない"
+    ],
+    "answer": "白っぽくなる",
+    "explanation": "ねばりけの強いマグマには白っぽい鉱物が多くふくまれます。",
+    "checked": false
+  },
+  {
+    "id": "sci-vol-005",
+    "subject": "sci",
+    "unit": "火山",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "マグマが冷えて固まった岩石をまとめて何という？",
+    "choices": [
+      "火成岩",
+      "堆積岩",
+      "変成岩",
+      "化石"
+    ],
+    "answer": "火成岩",
+    "explanation": "マグマからできた岩石が火成岩。火山岩と深成岩に分けられます。",
+    "checked": false
+  },
+  {
+    "id": "sci-vol-006",
+    "subject": "sci",
+    "unit": "火山",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "マグマが地表や地表近くで急に冷えてできた岩石を何という？",
+    "choices": [
+      "火山岩",
+      "深成岩",
+      "堆積岩",
+      "石灰岩"
+    ],
+    "answer": "火山岩",
+    "explanation": "急に冷えると大きな結晶が育たず、斑状組織の火山岩になります。",
+    "checked": false
+  },
+  {
+    "id": "sci-vol-007",
+    "subject": "sci",
+    "unit": "火山",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "深成岩のつくりとして正しいものはどれ？",
+    "choices": [
+      "大きな鉱物がすき間なく組み合わさっている（等粒状組織）",
+      "細かい粒の中に大きな鉱物が散らばる（斑状組織）",
+      "層になっている",
+      "化石がふくまれる"
+    ],
+    "answer": "大きな鉱物がすき間なく組み合わさっている（等粒状組織）",
+    "explanation": "地下深くでゆっくり冷えるので、鉱物が大きく育ちます。",
+    "checked": false
+  },
+  {
+    "id": "sci-vol-008",
+    "subject": "sci",
+    "unit": "火山",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "深成岩はどれ？",
+    "choices": [
+      "花こう岩",
+      "玄武岩",
+      "安山岩",
+      "流紋岩"
+    ],
+    "answer": "花こう岩",
+    "explanation": "深成岩：花こう岩・閃緑岩・斑れい岩。火山岩：流紋岩・安山岩・玄武岩。",
+    "checked": false
+  },
+  {
+    "id": "sci-vol-009",
+    "subject": "sci",
+    "unit": "火山",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "斑状組織で、大きな鉱物のまわりをうめている細かい粒の部分を何という？",
+    "choices": [
+      "石基",
+      "斑晶",
+      "鉱物",
+      "結晶"
+    ],
+    "answer": "石基",
+    "explanation": "大きな鉱物が斑晶、そのまわりの細かい部分が石基です。",
+    "checked": false
+  },
+  {
+    "id": "sci-quake-001",
+    "subject": "sci",
+    "unit": "地震",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "地震が発生した地下の場所を何という？",
+    "choices": [
+      "震源",
+      "震央",
+      "震度",
+      "断層"
+    ],
+    "answer": "震源",
+    "explanation": "地下の発生場所が震源、その真上の地表の地点が震央です。",
+    "checked": false
+  },
+  {
+    "id": "sci-quake-002",
+    "subject": "sci",
+    "unit": "地震",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "地震の規模（エネルギーの大きさ）を表すものはどれ？",
+    "choices": [
+      "マグニチュード",
+      "震度",
+      "初期微動",
+      "震央"
+    ],
+    "answer": "マグニチュード",
+    "explanation": "地震そのものの規模がマグニチュード。ある地点でのゆれの大きさが震度です。",
+    "checked": false
+  },
+  {
+    "id": "sci-quake-003",
+    "subject": "sci",
+    "unit": "地震",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "地震のはじめの小さなゆれを何という？",
+    "choices": [
+      "初期微動",
+      "主要動",
+      "余震",
+      "本震"
+    ],
+    "answer": "初期微動",
+    "explanation": "はじめの小さなゆれ（P波）が初期微動、あとの大きなゆれ（S波）が主要動です。",
+    "checked": false
+  },
+  {
+    "id": "sci-quake-004",
+    "subject": "sci",
+    "unit": "地震",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "初期微動継続時間（P波とS波が届く時間の差）は、震源から遠いほどどうなる？",
+    "choices": [
+      "長くなる",
+      "短くなる",
+      "変わらない",
+      "0になる"
+    ],
+    "answer": "長くなる",
+    "explanation": "P波はS波より速いので、遠いほど到着時刻の差が大きくなります。",
+    "checked": false
+  },
+  {
+    "id": "sci-quake-005",
+    "subject": "sci",
+    "unit": "地震",
+    "part": 5,
+    "level": 3,
+    "type": "input",
+    "question": "P波の速さが毎秒6km。震源から48km離れた地点に、P波は地震発生の何秒後に届く？（数字だけ）",
+    "answer": [
+      "8",
+      "8秒",
+      "8秒後"
+    ],
+    "explanation": "時間＝距離÷速さ＝48÷6＝8（秒）。",
+    "checked": false
+  },
+  {
+    "id": "sci-quake-006",
+    "subject": "sci",
+    "unit": "地震",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "日本付近で地震が多い理由として正しいものはどれ？",
+    "choices": [
+      "いくつものプレートの境界がある",
+      "海に囲まれている",
+      "山が少ない",
+      "雨が多い"
+    ],
+    "answer": "いくつものプレートの境界がある",
+    "explanation": "日本付近では海のプレートが陸のプレートの下にしずみこみ、ひずみがたまって地震が起こります。",
+    "checked": false
+  },
+  {
+    "id": "sci-quake-007",
+    "subject": "sci",
+    "unit": "地震",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "地層に大きな力が加わってできた、ずれを何という？",
+    "choices": [
+      "断層",
+      "しゅう曲",
+      "整合",
+      "鍵層"
+    ],
+    "answer": "断層",
+    "explanation": "地層がずれたものが断層、波打つように曲がったものがしゅう曲です。",
+    "checked": false
+  },
+  {
+    "id": "sci-quake-008",
+    "subject": "sci",
+    "unit": "地震",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "震度の階級は、日本では何段階ある？",
+    "choices": [
+      "10段階",
+      "7段階",
+      "5段階",
+      "12段階"
+    ],
+    "answer": "10段階",
+    "explanation": "震度0〜7で、5と6に強・弱があるので、全部で10段階です。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-001",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "岩石が気温の変化や水のはたらきで、もろくなってくずれることを何という？",
+    "choices": [
+      "風化",
+      "侵食",
+      "運搬",
+      "堆積"
+    ],
+    "answer": "風化",
+    "explanation": "くずれる＝風化、けずる＝侵食、運ぶ＝運搬、積もる＝堆積。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-002",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "流れる水に運ばれた土砂のうち、河口から最も遠くまで運ばれて積もるのはどれ？",
+    "choices": [
+      "泥",
+      "砂",
+      "れき",
+      "みんな同じ"
+    ],
+    "answer": "泥",
+    "explanation": "粒が小さいほど遠くまで運ばれます。れき→砂→泥の順に沖へ。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-003",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "地層は、ふつう、どの層が新しい？",
+    "choices": [
+      "上の層",
+      "下の層",
+      "真ん中の層",
+      "どれも同じ"
+    ],
+    "answer": "上の層",
+    "explanation": "下から順に積み重なるので、上にある層ほど新しくなります（逆転していない場合）。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-004",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "堆積した土砂がおし固められてできた岩石を何という？",
+    "choices": [
+      "堆積岩",
+      "火成岩",
+      "深成岩",
+      "火山岩"
+    ],
+    "answer": "堆積岩",
+    "explanation": "れき岩・砂岩・泥岩・石灰岩・チャート・凝灰岩などが堆積岩です。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-005",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "うすい塩酸をかけると二酸化炭素が発生する堆積岩はどれ？",
+    "choices": [
+      "石灰岩",
+      "チャート",
+      "砂岩",
+      "花こう岩"
+    ],
+    "answer": "石灰岩",
+    "explanation": "石灰岩は塩酸と反応して二酸化炭素を出します。チャートはとてもかたく、塩酸と反応しません。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-006",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "火山灰などが積もって固まった堆積岩はどれ？",
+    "choices": [
+      "凝灰岩",
+      "れき岩",
+      "泥岩",
+      "石灰岩"
+    ],
+    "answer": "凝灰岩",
+    "explanation": "凝灰岩の層があると、その時代に近くで火山の噴火があったとわかります。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-007",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "地層ができた当時の環境を知る手がかりになる化石を何という？",
+    "choices": [
+      "示相化石",
+      "示準化石",
+      "生きた化石",
+      "鍵層"
+    ],
+    "answer": "示相化石",
+    "explanation": "環境を示すのが示相化石（例：サンゴ→あたたかく浅い海）。時代を示すのが示準化石。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-008",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "地層ができた時代を知る手がかりになる化石（示準化石）はどれ？",
+    "choices": [
+      "アンモナイト",
+      "サンゴ",
+      "シジミ",
+      "ブナ"
+    ],
+    "answer": "アンモナイト",
+    "explanation": "アンモナイトは中生代の示準化石。サンゴ・シジミ・ブナは環境を示す示相化石です。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-009",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "サンゴの化石をふくむ地層は、当時どんな環境だったと考えられる？",
+    "choices": [
+      "あたたかくて浅い海",
+      "冷たくて深い海",
+      "河口付近",
+      "湖"
+    ],
+    "answer": "あたたかくて浅い海",
+    "explanation": "サンゴはあたたかくて浅い、きれいな海にすむので、示相化石になります。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-010",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "離れた場所の地層を比べるときに目印になる、火山灰の層などを何という？",
+    "choices": [
+      "鍵層",
+      "断層",
+      "しゅう曲",
+      "石基"
+    ],
+    "answer": "鍵層",
+    "explanation": "火山灰は短い期間に広い範囲に積もるので、地層を比べる「鍵」になります。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-011",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "下かられき→砂→泥の順に積み重なった地層からわかることは？",
+    "choices": [
+      "その場所の水深がだんだん深くなった",
+      "水深がだんだん浅くなった",
+      "火山が噴火した",
+      "気温が下がった"
+    ],
+    "answer": "その場所の水深がだんだん深くなった",
+    "explanation": "岸から離れる（深くなる）ほど、細かい粒が積もります。粒がだんだん細かくなったのは、深くなったから。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-012",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "中生代の示準化石で、大型のは虫類として知られるものはどれ？",
+    "choices": [
+      "恐竜",
+      "三葉虫",
+      "ナウマンゾウ",
+      "ビカリア"
+    ],
+    "answer": "恐竜",
+    "explanation": "三葉虫は古生代、ビカリアやナウマンゾウは新生代の示準化石です。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-013",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "大地が持ち上がることを何という？",
+    "choices": [
+      "隆起",
+      "沈降",
+      "侵食",
+      "風化"
+    ],
+    "answer": "隆起",
+    "explanation": "持ち上がる＝隆起、しずむ＝沈降。海の生き物の化石が山で見つかるのは隆起のため。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-014",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "チャートの特徴として正しいものはどれ？",
+    "choices": [
+      "とてもかたく、くぎで傷がつかない",
+      "塩酸で二酸化炭素が出る",
+      "火山灰でできている",
+      "やわらかく、手でくずれる"
+    ],
+    "answer": "とてもかたく、くぎで傷がつかない",
+    "explanation": "チャートは生き物の殻（二酸化ケイ素）が積もってできた、とてもかたい岩石です。",
+    "checked": false
+  },
+  {
+    "id": "sci-strata-015",
+    "subject": "sci",
+    "unit": "地層と化石",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "地層の中に残された、昔の生き物のからだや生活のあとを何という？",
+    "choices": [
+      "化石",
+      "鉱物",
+      "結晶",
+      "石基"
+    ],
+    "answer": "化石",
+    "explanation": "骨や貝殻だけでなく、足あとやすみかのあとも化石です。",
+    "checked": false
+  }
+]

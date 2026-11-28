@@ -1,0 +1,651 @@
+[
+  {
+    "id": "eng-u10-001",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "I (　) tired yesterday.",
+    "choices": [
+      "was",
+      "were",
+      "am",
+      "is"
+    ],
+    "answer": "was",
+    "explanation": "yesterday（昨日）なので過去。主語が I のときの be動詞の過去形は was。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-002",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "They (　) in the gym an hour ago.",
+    "choices": [
+      "were",
+      "was",
+      "are",
+      "be"
+    ],
+    "answer": "were",
+    "explanation": "an hour ago（1時間前）は過去。主語が They（複数）なので were。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-003",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "(　) you busy last night?\n― Yes, I was.",
+    "choices": [
+      "Were",
+      "Was",
+      "Did",
+      "Are"
+    ],
+    "answer": "Were",
+    "explanation": "be動詞の過去の疑問文。主語が you なので Were を文の最初に置きます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-004",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "The movie (　) interesting. I didn't like it.",
+    "choices": [
+      "wasn't",
+      "weren't",
+      "didn't",
+      "isn't"
+    ],
+    "answer": "wasn't",
+    "explanation": "I didn't like it から過去の話。主語 The movie は単数なので wasn't（was not）。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-005",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "Was your father at home then?\n― No, he (　).",
+    "choices": [
+      "wasn't",
+      "didn't",
+      "isn't",
+      "weren't"
+    ],
+    "answer": "wasn't",
+    "explanation": "Was 〜? には was / wasn't で答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-006",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "am の過去形を書こう。",
+    "answer": [
+      "was"
+    ],
+    "explanation": "am と is の過去形は was、are の過去形は were です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-007",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "「私たちは昨年、同じクラスでした。」\nWe (　) in the same class last year.",
+    "choices": [
+      "were",
+      "was",
+      "are",
+      "did"
+    ],
+    "answer": "were",
+    "explanation": "主語 We（複数）で過去なので were。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-008",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "I (　) reading a book at nine last night.",
+    "choices": [
+      "was",
+      "were",
+      "am",
+      "did"
+    ],
+    "answer": "was",
+    "explanation": "過去進行形は was / were ＋ 〜ing。「〜していた」という意味です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-009",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "「彼らはそのとき、サッカーをしていました。」\nThey were (　) soccer then.",
+    "choices": [
+      "playing",
+      "play",
+      "played",
+      "plays"
+    ],
+    "answer": "playing",
+    "explanation": "過去進行形：were ＋ playing。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-010",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "What were you doing at that time?\n― I (　) TV.",
+    "choices": [
+      "was watching",
+      "watched",
+      "am watching",
+      "was watch"
+    ],
+    "answer": "was watching",
+    "explanation": "「何をしていたか」に過去進行形で答えます。I was watching TV.",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-011",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "Was Aya cooking when you came home?\n― Yes, she (　).",
+    "choices": [
+      "was",
+      "did",
+      "is",
+      "were"
+    ],
+    "answer": "was",
+    "explanation": "Was 〜 cooking? には was で答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-012",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "When I called him, he (　) a bath.",
+    "choices": [
+      "was taking",
+      "took",
+      "is taking",
+      "takes"
+    ],
+    "answer": "was taking",
+    "explanation": "「電話したとき（その瞬間）、お風呂に入っているところだった」は過去進行形。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-013",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "order",
+    "question": "「私はそのとき、手紙を書いていました。」となるように並べよう。",
+    "choices": [
+      "I",
+      "was",
+      "writing",
+      "a letter",
+      "then"
+    ],
+    "answer": [
+      "I",
+      "was",
+      "writing",
+      "a letter",
+      "then"
+    ],
+    "explanation": "主語 ＋ was ＋ 〜ing ＋ 目的語 ＋ then（そのとき）。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-014",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "正しい英文はどれ？",
+    "choices": [
+      "We weren't sleeping at ten.",
+      "We didn't sleeping at ten.",
+      "We wasn't sleeping at ten.",
+      "We weren't sleep at ten."
+    ],
+    "answer": "We weren't sleeping at ten.",
+    "explanation": "過去進行形の否定文は was / were ＋ not ＋ 〜ing。主語 We なので weren't。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-015",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "I (　) visit my grandmother tomorrow.",
+    "choices": [
+      "will",
+      "was",
+      "am",
+      "did"
+    ],
+    "answer": "will",
+    "explanation": "tomorrow（明日）は未来。will ＋ 動詞の原形で「〜するつもりだ・〜するだろう」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-016",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "It will (　) sunny tomorrow.",
+    "choices": [
+      "be",
+      "is",
+      "was",
+      "being"
+    ],
+    "answer": "be",
+    "explanation": "will のあとは動詞の原形。be動詞の原形は be です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-017",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "I'm (　) to play tennis this weekend.",
+    "choices": [
+      "going",
+      "go",
+      "will",
+      "went"
+    ],
+    "answer": "going",
+    "explanation": "be going to ＋ 動詞の原形で「〜するつもりだ（予定）」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-018",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "Are you going to study tonight?\n― Yes, I (　).",
+    "choices": [
+      "am",
+      "will",
+      "do",
+      "was"
+    ],
+    "answer": "am",
+    "explanation": "Are you going to 〜? には be動詞で答えます。Yes, I am.",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-019",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "Will Ken come to the party?\n― No, he (　).",
+    "choices": [
+      "won't",
+      "isn't",
+      "doesn't",
+      "wasn't"
+    ],
+    "answer": "won't",
+    "explanation": "Will 〜? には will / won't（will not）で答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-020",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "She (　) to Osaka next month.",
+    "choices": [
+      "is going to go",
+      "goes to went",
+      "is going to went",
+      "will goes"
+    ],
+    "answer": "is going to go",
+    "explanation": "be going to のあとも will のあとも、動詞は原形（go）です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-021",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "order",
+    "question": "「私は明日、早く起きるつもりです。」となるように並べよう。",
+    "choices": [
+      "I",
+      "will",
+      "get up",
+      "early",
+      "tomorrow"
+    ],
+    "answer": [
+      "I",
+      "will",
+      "get up",
+      "early",
+      "tomorrow"
+    ],
+    "explanation": "主語 ＋ will ＋ 動詞の原形 ＋ … ＋ tomorrow。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-022",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "What are you going to do this summer?\n― (　)",
+    "choices": [
+      "I'm going to visit Hokkaido.",
+      "Yes, I am.",
+      "I visited Hokkaido.",
+      "I was visiting Hokkaido."
+    ],
+    "answer": "I'm going to visit Hokkaido.",
+    "explanation": "予定を聞かれているので、be going to で答えます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-023",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "will not の短縮形を書こう。",
+    "answer": [
+      "won't"
+    ],
+    "explanation": "will not は won't（ウォウント）と短くできます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-024",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "I (　) my homework yesterday.",
+    "choices": [
+      "did",
+      "do",
+      "does",
+      "was"
+    ],
+    "answer": "did",
+    "explanation": "do の過去形は did。「宿題をした」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-025",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "see の過去形を書こう。",
+    "answer": [
+      "saw"
+    ],
+    "explanation": "see（見る）は不規則動詞。過去形は saw。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-026",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "make の過去形を書こう。",
+    "answer": [
+      "made"
+    ],
+    "explanation": "make（作る）の過去形は made。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-027",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 3,
+    "type": "input",
+    "question": "study の過去形を書こう。",
+    "answer": [
+      "studied"
+    ],
+    "explanation": "「子音字 ＋ y」で終わる動詞は、y を i にかえて ed。study → studied。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-028",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "We (　) a good time at the festival.",
+    "choices": [
+      "had",
+      "have",
+      "has",
+      "having"
+    ],
+    "answer": "had",
+    "explanation": "have a good time（楽しい時を過ごす）の過去形は had a good time。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-029",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "（　）に入る語の組み合わせとして正しいものはどれ？\nI (　) happy because I (　) a present yesterday.",
+    "choices": [
+      "was / got",
+      "were / get",
+      "was / get",
+      "am / got"
+    ],
+    "answer": "was / got",
+    "explanation": "プレゼントをもらった（過去）ので、うれしかった（過去）。I には was、get の過去形は got。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-030",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "「昨日は寒かった。」\nIt (　) cold yesterday.",
+    "choices": [
+      "was",
+      "were",
+      "did",
+      "is"
+    ],
+    "answer": "was",
+    "explanation": "天気や寒暖を言うときの主語 It。過去なので was。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-031",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "次の日記の（　）に入るものはどれ？\nYesterday I (　) to the zoo with my family. It was fun.",
+    "choices": [
+      "went",
+      "go",
+      "will go",
+      "am going"
+    ],
+    "answer": "went",
+    "explanation": "Yesterday と It was fun から過去の出来事。go の過去形は went。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-032",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "Where were you at three yesterday?\n― I (　) in the library.",
+    "choices": [
+      "was",
+      "were",
+      "did",
+      "am"
+    ],
+    "answer": "was",
+    "explanation": "場所を答える過去の文。I was in the library.",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-033",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "「その本はおもしろかった。」\nThe book (　) interesting.",
+    "choices": [
+      "was",
+      "were",
+      "did",
+      "does"
+    ],
+    "answer": "was",
+    "explanation": "主語 The book（単数）で過去なので was。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-034",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "Look at the clouds. It's going to (　).",
+    "choices": [
+      "rain",
+      "rains",
+      "rained",
+      "raining"
+    ],
+    "answer": "rain",
+    "explanation": "雲を見て「雨が降りそうだ」。be going to のあとは原形 rain。",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-035",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 2,
+    "type": "order",
+    "question": "「あなたは昨日の夜、何をしていましたか。」となるように並べよう。",
+    "choices": [
+      "What",
+      "were",
+      "you",
+      "doing",
+      "last night"
+    ],
+    "answer": [
+      "What",
+      "were",
+      "you",
+      "doing",
+      "last night"
+    ],
+    "explanation": "What ＋ were ＋ 主語 ＋ doing ＋ last night?",
+    "checked": false
+  },
+  {
+    "id": "eng-u10-036",
+    "subject": "eng",
+    "unit": "Unit 10 be動詞の過去形・過去進行形・未来形",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "正しい英文はどれ？",
+    "choices": [
+      "I will be fourteen next year.",
+      "I will am fourteen next year.",
+      "I will fourteen next year.",
+      "I am will fourteen next year."
+    ],
+    "answer": "I will be fourteen next year.",
+    "explanation": "will のあとの be動詞は原形 be。「来年14歳になります」。",
+    "checked": false
+  }
+]
