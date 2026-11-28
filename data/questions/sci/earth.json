@@ -15,7 +15,7 @@
     ],
     "answer": "マグマ",
     "explanation": "地下でとけている岩石がマグマ。地表に流れ出たものを溶岩といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "ドーム状（おわんをふせた形）",
     "explanation": "ねばりけが強いと流れにくく、盛り上がったドーム状になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "比較的おだやかに溶岩を流し出す",
     "explanation": "ねばりけが弱いと、溶岩が流れやすく、おだやかな噴火が多くなります。溶岩の色は黒っぽいです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "白っぽくなる",
     "explanation": "ねばりけの強いマグマには白っぽい鉱物が多くふくまれます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "火成岩",
     "explanation": "マグマからできた岩石が火成岩。火山岩と深成岩に分けられます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "火山岩",
     "explanation": "急に冷えると大きな結晶が育たず、斑状組織の火山岩になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "大きな鉱物がすき間なく組み合わさっている（等粒状組織）",
     "explanation": "地下深くでゆっくり冷えるので、鉱物が大きく育ちます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "花こう岩",
     "explanation": "深成岩：花こう岩・閃緑岩・斑れい岩。火山岩：流紋岩・安山岩・玄武岩。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "石基",
     "explanation": "大きな鉱物が斑晶、そのまわりの細かい部分が石基です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-001",
@@ -177,7 +177,7 @@
     ],
     "answer": "震源",
     "explanation": "地下の発生場所が震源、その真上の地表の地点が震央です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-002",
@@ -195,7 +195,7 @@
     ],
     "answer": "マグニチュード",
     "explanation": "地震そのものの規模がマグニチュード。ある地点でのゆれの大きさが震度です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-003",
@@ -213,7 +213,7 @@
     ],
     "answer": "初期微動",
     "explanation": "はじめの小さなゆれ（P波）が初期微動、あとの大きなゆれ（S波）が主要動です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-004",
@@ -231,7 +231,7 @@
     ],
     "answer": "長くなる",
     "explanation": "P波はS波より速いので、遠いほど到着時刻の差が大きくなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-005",
@@ -247,7 +247,7 @@
       "8秒後"
     ],
     "explanation": "時間＝距離÷速さ＝48÷6＝8（秒）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-006",
@@ -265,7 +265,7 @@
     ],
     "answer": "いくつものプレートの境界がある",
     "explanation": "日本付近では海のプレートが陸のプレートの下にしずみこみ、ひずみがたまって地震が起こります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-007",
@@ -283,7 +283,7 @@
     ],
     "answer": "断層",
     "explanation": "地層がずれたものが断層、波打つように曲がったものがしゅう曲です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-008",
@@ -301,7 +301,7 @@
     ],
     "answer": "10段階",
     "explanation": "震度0〜7で、5と6に強・弱があるので、全部で10段階です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-001",
@@ -319,7 +319,7 @@
     ],
     "answer": "風化",
     "explanation": "くずれる＝風化、けずる＝侵食、運ぶ＝運搬、積もる＝堆積。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-002",
@@ -337,7 +337,7 @@
     ],
     "answer": "泥",
     "explanation": "粒が小さいほど遠くまで運ばれます。れき→砂→泥の順に沖へ。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-003",
@@ -355,7 +355,7 @@
     ],
     "answer": "上の層",
     "explanation": "下から順に積み重なるので、上にある層ほど新しくなります（逆転していない場合）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-004",
@@ -373,7 +373,7 @@
     ],
     "answer": "堆積岩",
     "explanation": "れき岩・砂岩・泥岩・石灰岩・チャート・凝灰岩などが堆積岩です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-005",
@@ -391,7 +391,7 @@
     ],
     "answer": "石灰岩",
     "explanation": "石灰岩は塩酸と反応して二酸化炭素を出します。チャートはとてもかたく、塩酸と反応しません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-006",
@@ -409,7 +409,7 @@
     ],
     "answer": "凝灰岩",
     "explanation": "凝灰岩の層があると、その時代に近くで火山の噴火があったとわかります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-007",
@@ -427,7 +427,7 @@
     ],
     "answer": "示相化石",
     "explanation": "環境を示すのが示相化石（例：サンゴ→あたたかく浅い海）。時代を示すのが示準化石。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-008",
@@ -445,7 +445,7 @@
     ],
     "answer": "アンモナイト",
     "explanation": "アンモナイトは中生代の示準化石。サンゴ・シジミ・ブナは環境を示す示相化石です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-009",
@@ -463,7 +463,7 @@
     ],
     "answer": "あたたかくて浅い海",
     "explanation": "サンゴはあたたかくて浅い、きれいな海にすむので、示相化石になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-010",
@@ -481,7 +481,7 @@
     ],
     "answer": "鍵層",
     "explanation": "火山灰は短い期間に広い範囲に積もるので、地層を比べる「鍵」になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-011",
@@ -499,7 +499,7 @@
     ],
     "answer": "その場所の水深がだんだん深くなった",
     "explanation": "岸から離れる（深くなる）ほど、細かい粒が積もります。粒がだんだん細かくなったのは、深くなったから。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-012",
@@ -517,7 +517,7 @@
     ],
     "answer": "恐竜",
     "explanation": "三葉虫は古生代、ビカリアやナウマンゾウは新生代の示準化石です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-013",
@@ -535,7 +535,7 @@
     ],
     "answer": "隆起",
     "explanation": "持ち上がる＝隆起、しずむ＝沈降。海の生き物の化石が山で見つかるのは隆起のため。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-014",
@@ -553,7 +553,7 @@
     ],
     "answer": "とてもかたく、くぎで傷がつかない",
     "explanation": "チャートは生き物の殻（二酸化ケイ素）が積もってできた、とてもかたい岩石です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-015",
@@ -571,6 +571,6 @@
     ],
     "answer": "化石",
     "explanation": "骨や貝殻だけでなく、足あとやすみかのあとも化石です。",
-    "checked": false
+    "checked": true
   }
 ]

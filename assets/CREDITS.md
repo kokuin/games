@@ -14,4 +14,4 @@
 | 効果音・BGM | Web Audio API でその場で合成（`js/sound.js`） |
 | フォント | 端末の標準フォント（ヒラギノ明朝、游明朝など）。Webフォントは読み込んでいません |
 | アイコン（`assets/icons/`） | `tools/make_icons.py` でプログラムが描いた紋様（Python の Pillow を使用） |
-| 敵の絵（`assets/enemies/e01.webp`〜`e20.webp`） | 依頼者が生成AIで自作した画像。公開してよいことを依頼者が確認済み。`tools/make_enemy_images.py` で縮小・WebP化したもの |
+| 敵の絵（`assets/enemies/e01.webp`〜`e30.webp`） | 依頼者が生成AIで自作した画像。公開してよいことを依頼者が確認済み。`tools/make_enemy_images.py` で縮小・WebP化したもの |

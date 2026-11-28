@@ -15,7 +15,7 @@
     ],
     "answer": "五・七・五（十七音）",
     "explanation": "俳句は五・七・五の十七音。五・七・五・七・七は短歌です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "季語",
     "explanation": "俳句には、ふつう季語を一つ入れます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "蛙・春",
     "explanation": "「蛙（かわず）」は春の季語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "切れ字",
     "explanation": "「や」「かな」「けり」などが代表的な切れ字です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "秋",
     "explanation": "「柿」は秋の季語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "春",
     "explanation": "「菜の花」は春の季語。夕方、東に月がのぼり、西に日がしずむ広い風景をよんでいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-007",
@@ -123,7 +123,7 @@
     ],
     "answer": "かな",
     "explanation": "句の終わりの「かな」が切れ字。季語は「名月」で秋です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "自由律俳句",
     "explanation": "決まった音数にしばられない俳句を自由律俳句といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-009",
@@ -159,7 +159,7 @@
     ],
     "answer": "椿・春",
     "explanation": "「椿」は春の季語。「けり」は切れ字です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-010",
@@ -177,7 +177,7 @@
     ],
     "answer": "昔のこよみ（旧暦）",
     "explanation": "季語は旧暦にもとづくため、今の感覚と少しずれるものがあります（例：「七夕」は秋の季語）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-001",
@@ -195,7 +195,7 @@
     ],
     "answer": "ヘルマン・ヘッセ",
     "explanation": "ドイツ生まれの作家ヘルマン・ヘッセの作品です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-002",
@@ -213,7 +213,7 @@
     ],
     "answer": "チョウ集め",
     "explanation": "「僕」はチョウの収集に熱中していました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-003",
@@ -231,7 +231,7 @@
     ],
     "answer": "「私」が、客（友人）から少年時代の思い出話を聞く形",
     "explanation": "前半で「私」と客の場面があり、後半は客が「僕」として自分の思い出を語ります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-004",
@@ -249,7 +249,7 @@
     ],
     "answer": "欠点のない、模範的な少年",
     "explanation": "エーミールは何でもきちんとこなす少年で、「僕」はねたみと尊敬のまじった気持ちを抱いていました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-005",
@@ -267,7 +267,7 @@
     ],
     "answer": "クジャクヤママユ",
     "explanation": "「僕」があこがれていた、めずらしいチョウでした。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-006",
@@ -285,7 +285,7 @@
     ],
     "answer": "ポケットの中でつぶれてしまった",
     "explanation": "人の気配にあわててポケットにかくしたため、チョウはつぶれてしまいました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-007",
@@ -303,7 +303,7 @@
     ],
     "answer": "どならずに、冷たく軽蔑した",
     "explanation": "エーミールは激しく怒るのではなく、冷ややかな態度で「僕」を見下しました。それが「僕」には、どなられるよりつらかったのです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-008",
@@ -321,7 +321,7 @@
     ],
     "answer": "自分のチョウの収集を、一つ一つ指でつぶした",
     "explanation": "一度起きたことは、もう償いのできないものだと悟った「僕」の気持ちが表れています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-001",
@@ -339,7 +339,7 @@
     ],
     "answer": "10",
     "explanation": "名詞・動詞・形容詞・形容動詞・副詞・連体詞・接続詞・感動詞・助動詞・助詞の10品詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-002",
@@ -357,7 +357,7 @@
     ],
     "answer": "それだけで文節をつくれるかどうか",
     "explanation": "単独で文節をつくれるのが自立語、つくれずに自立語のあとにつくのが付属語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-003",
@@ -375,7 +375,7 @@
     ],
     "answer": "動詞",
     "explanation": "「走る」「書く」「見る」など、言い切りがう段（る・く・む…）で終わるのが動詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-004",
@@ -393,7 +393,7 @@
     ],
     "answer": "形容詞",
     "explanation": "「美しい」「早い」など。言い切りが「だ・です」なら形容動詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-005",
@@ -411,7 +411,7 @@
     ],
     "answer": "形容動詞",
     "explanation": "言い切りの形が「だ」で終わる、活用する自立語は形容動詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-006",
@@ -429,7 +429,7 @@
     ],
     "answer": "副詞",
     "explanation": "主に用言（動詞・形容詞・形容動詞）をくわしくする、活用しない自立語が副詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-007",
@@ -447,7 +447,7 @@
     ],
     "answer": "連体詞",
     "explanation": "「大きな」は活用せず、体言（名詞）だけをくわしくするので連体詞。「大きい」なら形容詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-008",
@@ -465,7 +465,7 @@
     ],
     "answer": "接続詞",
     "explanation": "前後の文や語をつなぐ、活用しない自立語が接続詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-009",
@@ -483,7 +483,7 @@
     ],
     "answer": "感動詞",
     "explanation": "感動・呼びかけ・応答などを表す、活用しない自立語が感動詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-010",
@@ -501,7 +501,7 @@
     ],
     "answer": "助動詞",
     "explanation": "付属語は助動詞（活用する）と助詞（活用しない）の2つです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-011",
@@ -519,7 +519,7 @@
     ],
     "answer": "助詞",
     "explanation": "自立語のあとについて、言葉と言葉の関係を示す、活用しない付属語が助詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-012",
@@ -537,7 +537,7 @@
     ],
     "answer": "名詞",
     "explanation": "名詞（体言）は「〜が」をつけて主語になれます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-001",
@@ -555,7 +555,7 @@
     ],
     "answer": "くやしさでいっぱいだったが、弟のやさしさに少し心がやわらいだ",
     "explanation": "「石をけりながら」にくやしさ、「少しだけ笑って」に心がほぐれたようすが表れています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-002",
@@ -573,7 +573,7 @@
     ],
     "answer": "くやしさややり場のない気持ち",
     "explanation": "小説では、気持ちが直接書かれず、行動や表情で表されることがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-003",
@@ -591,7 +591,7 @@
     ],
     "answer": "別れのさびしさや静けさを、情景で表している",
     "explanation": "情景（風景のえがき方）に、登場人物の気持ちが重ねられていることがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-004",
@@ -609,6 +609,6 @@
     ],
     "answer": "言葉にできないほど、別れがさびしい",
     "explanation": "「何も言わずに」「ぎゅっと」から、言葉にならない強い気持ちが読み取れます。",
-    "checked": false
+    "checked": true
   }
 ]

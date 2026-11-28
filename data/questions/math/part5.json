@@ -15,7 +15,7 @@
     ],
     "answer": "ねじれの位置",
     "explanation": "同じ平面上にない2直線で、平行でも交わってもいないものを「ねじれの位置にある」といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-002",
@@ -29,7 +29,7 @@
       "4"
     ],
     "explanation": "12本の辺のうち、ABと平行な辺が3本、交わる辺が4本。残りの4本がねじれの位置です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-003",
@@ -47,7 +47,7 @@
     ],
     "answer": "円柱",
     "explanation": "底面の円が平行に動いたあとが、円柱になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-004",
@@ -65,7 +65,7 @@
     ],
     "answer": "円柱",
     "explanation": "回転させてできる立体を回転体といいます。長方形を回すと円柱。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-005",
@@ -83,7 +83,7 @@
     ],
     "answer": "円錐",
     "explanation": "直角三角形を回すと円錐。軸にした辺が円錐の高さになります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-006",
@@ -101,7 +101,7 @@
     ],
     "answer": "球",
     "explanation": "半円を直径のまわりに1回転させると、球になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-007",
@@ -119,7 +119,7 @@
     ],
     "answer": "円錐",
     "explanation": "正面から見ると三角形、真上から見ると円。円錐です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-008",
@@ -137,7 +137,7 @@
     ],
     "answer": "円柱",
     "explanation": "正面から見ると長方形、真上から見ると円。円柱です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-009",
@@ -155,7 +155,7 @@
     ],
     "answer": "正四角錐",
     "explanation": "真上から見ると、底面の正方形と、頂点に集まる辺（対角線のように見える線）が見えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-010",
@@ -173,7 +173,7 @@
     ],
     "answer": "立面図",
     "explanation": "正面から見た図が立面図、真上から見た図が平面図です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-011",
@@ -191,7 +191,7 @@
     ],
     "answer": "おうぎ形",
     "explanation": "円錐の側面を開くと、おうぎ形になります。底面は円です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-012",
@@ -205,7 +205,7 @@
       "9"
     ],
     "explanation": "上の三角形に3本、下の三角形に3本、上下をつなぐ辺が3本で、合わせて9本。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-013",
@@ -223,7 +223,7 @@
     ],
     "answer": "5種類",
     "explanation": "正四面体・正六面体・正八面体・正十二面体・正二十面体の5種類だけです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-014",
@@ -241,7 +241,7 @@
     ],
     "answer": "正六面体",
     "explanation": "正六面体（立方体）の面は正方形。正十二面体の面は正五角形です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-001",
@@ -255,7 +255,7 @@
       "60"
     ],
     "explanation": "3×4×5＝60（cm³）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-002",
@@ -269,7 +269,7 @@
       "60"
     ],
     "explanation": "角柱の体積＝底面積×高さ＝12×5＝60（cm³）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-003",
@@ -287,7 +287,7 @@
     ],
     "answer": "45π cm³",
     "explanation": "円柱の体積＝πr²×高さ＝π×3²×5＝45π（cm³）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-004",
@@ -305,7 +305,7 @@
     ],
     "answer": "12π cm³",
     "explanation": "錐体の体積＝1/3×底面積×高さ＝1/3×9π×4＝12π（cm³）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-005",
@@ -319,7 +319,7 @@
       "60"
     ],
     "explanation": "1/3×36×5＝60（cm³）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-006",
@@ -337,7 +337,7 @@
     ],
     "answer": "1/3倍",
     "explanation": "錐体の体積＝1/3×底面積×高さ。柱体の1/3です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-007",
@@ -351,7 +351,7 @@
       "96"
     ],
     "explanation": "1つの面が16cm²で、面は6つ。16×6＝96（cm²）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-008",
@@ -369,7 +369,7 @@
     ],
     "answer": "30π cm²",
     "explanation": "側面は長方形。縦は高さ5、横は底面の円周2π×3＝6π。5×6π＝30π（cm²）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-009",
@@ -387,7 +387,7 @@
     ],
     "answer": "28π cm²",
     "explanation": "底面2つ：π×2²×2＝8π。側面：5×（2π×2）＝20π。合わせて28π（cm²）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-010",
@@ -405,7 +405,7 @@
     ],
     "answer": "288π cm³",
     "explanation": "球の体積＝4/3πr³＝4/3×π×216＝288π（cm³）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-011",
@@ -423,7 +423,7 @@
     ],
     "answer": "144π cm²",
     "explanation": "球の表面積＝4πr²＝4×π×36＝144π（cm²）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-012",
@@ -439,7 +439,7 @@
       "120°"
     ],
     "explanation": "おうぎ形の弧の長さ＝底面の円周。中心角＝360°×（底面の半径÷母線）＝360×2/6＝120°。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-013",
@@ -457,7 +457,7 @@
     ],
     "answer": "24π cm²",
     "explanation": "側面積＝π×母線×半径＝π×5×3＝15π。底面積＝9π。合わせて24π（cm²）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-014",
@@ -475,7 +475,7 @@
     ],
     "answer": "18π cm³",
     "explanation": "球の体積4/3π×27＝36πの半分で18π（cm³）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-001",
@@ -489,7 +489,7 @@
       "11"
     ],
     "explanation": "15−4＝11。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-002",
@@ -503,7 +503,7 @@
       "10"
     ],
     "explanation": "合計50÷5個＝10。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-003",
@@ -517,7 +517,7 @@
       "8.5"
     ],
     "explanation": "個数が偶数なので、真ん中の2つ（8と9）の平均。（8＋9）÷2＝8.5。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-004",
@@ -531,7 +531,7 @@
       "5"
     ],
     "explanation": "いちばん多く出てくる値が最頻値。5が3回で最も多い。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-005",
@@ -545,7 +545,7 @@
       "0.3"
     ],
     "explanation": "相対度数＝その階級の度数÷度数の合計＝6÷20＝0.3。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-006",
@@ -559,7 +559,7 @@
       "5"
     ],
     "explanation": "15−10＝5（cm）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-007",
@@ -573,7 +573,7 @@
       "15"
     ],
     "explanation": "階級値は階級の真ん中の値。（10＋20）÷2＝15。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-008",
@@ -591,7 +591,7 @@
     ],
     "answer": "ヒストグラム",
     "explanation": "度数分布を長方形の柱で表したグラフがヒストグラム（柱状グラフ）です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-009",
@@ -609,7 +609,7 @@
     ],
     "answer": "累積度数",
     "explanation": "度数を順に足し合わせたものが累積度数です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-010",
@@ -627,7 +627,7 @@
     ],
     "answer": "中央値",
     "explanation": "平均値は極端な値に引っぱられやすいので、真ん中の値（中央値）のほうが全体のようすを表しやすいことがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-011",
@@ -645,7 +645,7 @@
     ],
     "answer": "1",
     "explanation": "相対度数は全体を1としたときの割合なので、合計は1です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prob-001",
@@ -659,7 +659,7 @@
       "0.62"
     ],
     "explanation": "620÷1000＝0.62。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prob-002",
@@ -677,7 +677,7 @@
     ],
     "answer": "ある一定の値に近づいていく",
     "explanation": "回数を多くすると相対度数は一定の値に近づきます。この値を、そのことがらの起こりやすさと考えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prob-003",
@@ -691,6 +691,6 @@
       "0.08"
     ],
     "explanation": "40÷500＝0.08。",
-    "checked": false
+    "checked": true
   }
 ]

@@ -3,7 +3,7 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = '3eee094135';
+const VERSION = '7e32d9bc26';
 const FILES = [
   "./",
   "./assets/enemies/e01.webp",
@@ -26,6 +26,16 @@ const FILES = [
   "./assets/enemies/e18.webp",
   "./assets/enemies/e19.webp",
   "./assets/enemies/e20.webp",
+  "./assets/enemies/e21.webp",
+  "./assets/enemies/e22.webp",
+  "./assets/enemies/e23.webp",
+  "./assets/enemies/e24.webp",
+  "./assets/enemies/e25.webp",
+  "./assets/enemies/e26.webp",
+  "./assets/enemies/e27.webp",
+  "./assets/enemies/e28.webp",
+  "./assets/enemies/e29.webp",
+  "./assets/enemies/e30.webp",
   "./assets/icons/favicon-32.png",
   "./assets/icons/icon-180.png",
   "./assets/icons/icon-192.png",
@@ -111,7 +121,9 @@ const FILES = [
   "./data/scenario/ch06.txt",
   "./data/scenario/ch07.txt",
   "./data/scenario/ch08.txt",
+  "./data/scenario/ch09.txt",
   "./data/scenario/index.json",
+  "./data/taunts/chimeikui.json",
   "./data/taunts/chinmoku.json",
   "./data/taunts/fuukyou.json",
   "./data/taunts/haibara.json",
@@ -120,6 +132,7 @@ const FILES = [
   "./data/taunts/houraku.json",
   "./data/taunts/kaika.json",
   "./data/taunts/kanpa_oni.json",
+  "./data/taunts/kokuyou.json",
   "./data/taunts/lete_priest.json",
   "./data/taunts/matsuri.json",
   "./data/taunts/mojikui.json",
@@ -129,6 +142,7 @@ const FILES = [
   "./data/taunts/shimi.json",
   "./data/taunts/shuchaku.json",
   "./data/taunts/tenbin.json",
+  "./data/taunts/toki_bannin.json",
   "./data/taunts/tomi.json",
   "./data/taunts/tsukuyomi.json",
   "./data/taunts/uro.json",

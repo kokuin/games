@@ -15,7 +15,7 @@
     ],
     "answer": "山陰",
     "explanation": "中国山地の北側が山陰、中国山地と四国山地の間が瀬戸内、四国山地の南側が南四国です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-002",
@@ -33,7 +33,7 @@
     ],
     "answer": "本州四国連絡橋",
     "explanation": "児島・坂出ルート（瀬戸大橋）など、3つのルートがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "石油化学コンビナート",
     "explanation": "原料の輸入に便利な海沿いに、関連する工場がパイプでつながって集まっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "促成栽培",
     "explanation": "冬でもあたたかい気候を生かして、ほかの産地より早く出荷します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "過疎",
     "explanation": "若い人が都市へ移り住み、高齢化も進んでいます。町おこし・村おこしの取り組みが行われています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "ストロー現象",
     "explanation": "ストローで吸い上げるように、大都市に人やお金が吸い寄せられることからこう呼ばれます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-001",
@@ -123,7 +123,7 @@
     ],
     "answer": "琵琶湖",
     "explanation": "琵琶湖は「近畿の水がめ」とよばれ、多くの人の生活用水を支えています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-002",
@@ -141,7 +141,7 @@
     ],
     "answer": "阪神工業地帯",
     "explanation": "大阪・神戸を中心とする工業地帯。内陸部には、高い技術をもつ中小工場も多くあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-003",
@@ -159,7 +159,7 @@
     ],
     "answer": "建物の高さやデザイン、看板などを条例で制限する",
     "explanation": "歴史的な景観を守るため、景観条例などで建物や看板の決まりをつくっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-004",
@@ -177,7 +177,7 @@
     ],
     "answer": "ニュータウン",
     "explanation": "大阪の郊外などにつくられました。今は住民の高齢化や建物の老朽化が課題です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-005",
@@ -195,7 +195,7 @@
     ],
     "answer": "林業",
     "explanation": "雨が多く、すぎやひのきがよく育つため、古くから林業がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-006",
@@ -213,7 +213,7 @@
     ],
     "answer": "天下の台所",
     "explanation": "全国の年貢米や特産物が集まり、取り引きされたことからこうよばれました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-001",
@@ -231,7 +231,7 @@
     ],
     "answer": "山陰",
     "explanation": "中部地方は、日本海側の北陸、内陸の中央高地、太平洋側の東海に分けられます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-002",
@@ -249,7 +249,7 @@
     ],
     "answer": "中京工業地帯",
     "explanation": "名古屋を中心とする工業地帯。自動車とその部品の工場が集まっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-003",
@@ -267,7 +267,7 @@
     ],
     "answer": "抑制栽培",
     "explanation": "ほかの産地の出荷が少ない夏に出荷できるので、高く売れます（高原野菜）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-004",
@@ -285,7 +285,7 @@
     ],
     "answer": "地場産業",
     "explanation": "漆器やめがねのフレームなど、伝統的な技術を生かした地場産業が発達しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-005",
@@ -303,7 +303,7 @@
     ],
     "answer": "冬は雪のため、1年に1回米だけをつくる水田単作が多い",
     "explanation": "北陸は日本有数の米どころ。冬は雪で農業がしにくいため、水田単作が中心です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-006",
@@ -321,7 +321,7 @@
     ],
     "answer": "ぶどう・もも",
     "explanation": "甲府盆地などでは、扇状地を利用したぶどうやももの栽培がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-001",
@@ -339,7 +339,7 @@
     ],
     "answer": "関東ローム",
     "explanation": "富士山などの火山灰が積もってできた赤土の層です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-002",
@@ -357,7 +357,7 @@
     ],
     "answer": "周りの県から通勤・通学で多くの人が集まるから",
     "explanation": "会社や学校が都心に集中しているため、昼間人口が多くなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-003",
@@ -375,7 +375,7 @@
     ],
     "answer": "近郊農業",
     "explanation": "消費地に近いので、新鮮なまま短い時間で届けられます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-004",
@@ -393,7 +393,7 @@
     ],
     "answer": "北関東工業地域",
     "explanation": "高速道路のインターチェンジ付近に工業団地がつくられ、機械工業などが発達しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-005",
@@ -411,7 +411,7 @@
     ],
     "answer": "ヒートアイランド現象",
     "explanation": "アスファルトや建物の熱、エアコンの排熱などが原因と考えられています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-006",
@@ -429,7 +429,7 @@
     ],
     "answer": "東京",
     "explanation": "国会や中央官庁、多くの企業の本社が集まり、一極集中が進んでいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-001",
@@ -447,7 +447,7 @@
     ],
     "answer": "奥羽山脈",
     "explanation": "奥羽山脈は東北地方を太平洋側と日本海側に分けています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-002",
@@ -465,7 +465,7 @@
     ],
     "answer": "祇園祭",
     "explanation": "東北三大祭りは、ねぶた祭・竿燈まつり・七夕まつり。祇園祭は京都の祭りです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-003",
@@ -483,7 +483,7 @@
     ],
     "answer": "りんご・さくらんぼ",
     "explanation": "すずしい気候を生かして、りんごやさくらんぼの栽培がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-004",
@@ -501,7 +501,7 @@
     ],
     "answer": "わかめやかきの養殖",
     "explanation": "波がおだやかな入り江は、養殖に向いています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-005",
@@ -519,7 +519,7 @@
     ],
     "answer": "南部鉄器",
     "explanation": "南部鉄器は東北地方の伝統的工芸品。冬の農家の副業などから発達しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-006",
@@ -537,7 +537,7 @@
     ],
     "answer": "東日本大震災",
     "explanation": "地震と大津波で大きな被害が出ました。防災・減災のまちづくりが進められています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-001",
@@ -555,7 +555,7 @@
     ],
     "answer": "アイヌの人々",
     "explanation": "北海道の地名には、アイヌ語がもとになったものが多くあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-002",
@@ -573,7 +573,7 @@
     ],
     "answer": "屯田兵",
     "explanation": "明治政府は開拓使を置き、屯田兵などによって開拓を進めました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-003",
@@ -591,7 +591,7 @@
     ],
     "answer": "輪作",
     "explanation": "同じ作物を続けて育てると土地がやせるため、てんさい・じゃがいも・小麦などを順番に育てます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-004",
@@ -609,7 +609,7 @@
     ],
     "answer": "酪農",
     "explanation": "牧草を育てて乳牛を飼い、牛乳や乳製品を生産しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-005",
@@ -627,7 +627,7 @@
     ],
     "answer": "客土",
     "explanation": "客土や品種改良によって、石狩平野は日本有数の米どころになりました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-006",
@@ -645,6 +645,6 @@
     ],
     "answer": "知床半島",
     "explanation": "冬にはオホーツク海から流氷がやってきます。自然を守りながら観光（エコツーリズム）が行われています。",
-    "checked": false
+    "checked": true
   }
 ]

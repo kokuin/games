@@ -477,3 +477,39 @@
   background: repeating-linear-gradient(0deg, #15131c 0 5px, #08070c 5px 14px);
   clip-path: polygon(20% 0, 80% 0, 100% 100%, 0 100%);
 }
+
+/* ===== 第9章 ===== */
+/* 旅の道：冬の夕暮れの海と、遠くまで続く海岸線 */
+.bg-japan_road {
+  background:
+    radial-gradient(circle at 72% 30%, rgba(255, 200, 150, 0.45) 0 14px, rgba(255, 160, 120, 0.15) 30px, transparent 90px),
+    linear-gradient(180deg, #1a1a2e 0%, #3a2c44 38%, #6a4450 52%, #1c2433 56%, #0b1018 100%);
+}
+.bg-japan_road::before { /* 遠くの山並みと海岸線 */
+  left: -10%; right: -10%; top: 40%; height: 18%;
+  background: linear-gradient(180deg, #23202d, #121018);
+  clip-path: polygon(0 80%, 10% 50%, 22% 65%, 35% 35%, 48% 55%, 60% 40%, 74% 60%, 88% 45%, 100% 62%, 100% 100%, 0 100%);
+  opacity: 0.9;
+}
+.bg-japan_road::after { /* 海面のきらめき */
+  left: 0; right: 0; top: 58%; height: 20%;
+  background: repeating-linear-gradient(0deg, transparent 0 9px, rgba(255, 190, 150, 0.07) 9px 10px);
+}
+
+/* 地層の崖：しま模様に積み重なった、何百万年分の層 */
+.bg-strata_cliff {
+  background:
+    repeating-linear-gradient(176deg,
+      #3a3028 0 26px, #4b3c2e 26px 44px, #2c2620 44px 60px, #5a4a38 60px 74px,
+      #3d3a33 74px 96px, #6a5a44 96px 104px, #2a2420 104px 128px),
+    #2a2420;
+}
+.bg-strata_cliff::before { /* 上からの冷たい光 */
+  inset: 0;
+  background: linear-gradient(180deg, rgba(180, 200, 230, 0.22), transparent 45%, rgba(0, 0, 0, 0.55) 100%);
+}
+.bg-strata_cliff::after { /* 光る一番古い層 */
+  left: 0; right: 0; bottom: 14%; height: 10px;
+  background: linear-gradient(90deg, transparent, rgba(255, 230, 160, 0.35), transparent);
+  filter: blur(2px);
+}

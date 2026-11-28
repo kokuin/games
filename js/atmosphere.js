@@ -30,6 +30,8 @@ const PRESETS = {
   volcano:          { fog: [150, 120, 110], fogA: 0.18, part: [200, 190, 185], partN: 40, sigil: 0 },
   mirror_hall:      { fog: [150, 170, 210], fogA: 0.1, part: [230, 240, 255], partN: 36, sigil: 0 },
   oblivion_gate:    { fog: [90, 80, 130], fogA: 0.22, part: [220, 215, 240], partN: 44, sigil: 0.25, sigilY: 0.45 },
+  japan_road:       { fog: [160, 120, 130], fogA: 0.1, part: [255, 220, 200], partN: 26, sigil: 0 },
+  strata_cliff:     { fog: [140, 120, 100], fogA: 0.14, part: [240, 220, 180], partN: 30, sigil: 0 },
 };
 
 const MAX_PART = 80;
