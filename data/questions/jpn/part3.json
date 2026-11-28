@@ -465,7 +465,7 @@
     ],
     "answer": "ある牛飼い",
     "explanation": "物語は「ある牛飼い」が聞き手に語って聞かせる形で進みます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-003",
@@ -483,7 +483,7 @@
     ],
     "answer": "白い象",
     "explanation": "ふらりとやって来た白象を、オツベルは自分のものにしようとたくらみます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-004",
@@ -501,7 +501,7 @@
     ],
     "answer": "うまい言葉でだまし、重い仕事をさせ、えさを減らしていった",
     "explanation": "白象を利用して働かせ続ける、オツベルのずるさが描かれています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-005",
@@ -519,7 +519,7 @@
     ],
     "answer": "仲間の象たちに助けを求める手紙を書いた",
     "explanation": "手紙を受け取った仲間の象たちが、白象を助けに押し寄せます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-006",
@@ -537,7 +537,7 @@
     ],
     "answer": "助かった喜びだけでなく、争いの結果や自分の体験へのやりきれない思いもあった",
     "explanation": "単純な「めでたし」ではない終わり方が、読者に考える余地を残しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-007",
@@ -555,7 +555,7 @@
     ],
     "answer": "オノマトペ（擬音語・擬態語）",
     "explanation": "この作品は独特なオノマトペが多く、場面の様子を生き生きと伝えています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-008",
@@ -573,6 +573,6 @@
     ],
     "answer": "「第一日曜」「第二日曜」「第五日曜」と、日曜ごとに場面が分かれている",
     "explanation": "日曜ごとの区切りで、白象のあつかわれ方が変わっていく様子が分かります。",
-    "checked": false
+    "checked": true
   }
 ]

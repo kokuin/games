@@ -69,7 +69,7 @@
     ],
     "answer": "筆者の考えを、読み手に問いかけるように示している",
     "explanation": "「〜ではないだろうか」は、筆者の考えをやわらかく示し、読み手にも考えさせる言い方です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-005",
@@ -123,7 +123,7 @@
     ],
     "answer": "前の内容に、同じような内容を付け加える",
     "explanation": "「また」は、前の例に、もう一つの例を並べて付け加える接続語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-008",
@@ -177,7 +177,7 @@
     ],
     "answer": "説明を聞いてわかったつもりでも、自分で解こうとすると手が止まることがあるから",
     "explanation": "2文目が、1文目の主張（わかる≠できる）の理由になっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-001",
@@ -529,7 +529,7 @@
     ],
     "answer": "小さな蜘蛛を踏み殺さずに助けた",
     "explanation": "この一度だけのよい行いを思い出したお釈迦様が、カンダタを救おうとして蜘蛛の糸を垂らしました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-004",

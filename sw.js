@@ -3,7 +3,7 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = 'effe1a1125';
+const VERSION = '8a390143a7';
 const FILES = [
   "./",
   "./assets/enemies/e01.webp",
