@@ -1,5 +1,5 @@
 // ノベルの進行：物語の命令を順に実行し、文章・選択肢・結界・死亡などを動かす。
-import { S, system, markRead, deepCopy, SYSTEMS } from './state.js';
+import { S, system, markRead, deepCopy, SYSTEMS, fillNames } from './state.js';
 import * as sc from './scenario.js';
 import * as sound from './sound.js';
 import * as effects from './effects.js';
@@ -265,6 +265,8 @@ async function exec(c, g, my) {
       // エンディングを見たことを記録する（全セーブ共通）
       g.endingsSeen ||= [];
       if (!g.endingsSeen.includes(c.arg)) g.endingsSeen.push(c.arg);
+      // 「クリア」になる結末なら、1周クリア（2周目を始めるときに名前を付け直せる）
+      if (dead.endingInfo(c.arg)?.clear) g.seasonsCleared = Math.max(g.seasonsCleared || 0, g.season || 1);
       profile.save();
       break;
     }
@@ -280,17 +282,15 @@ async function exec(c, g, my) {
 
 // ----- 文章 -----
 
-/** {主人公} {ライバル} {特異} {弱点} を置き換える（{弱点}＝いまいちばんLvが低い系統） */
+/** {主人公} {ライバル} {主人公の苗字} {特異} {弱点} などを置き換える（{弱点}＝いまいちばんLvが低い系統） */
 export function fill(s) {
   const g = S.game;
-  return String(s)
-    .replaceAll('{主人公}', g.names.hero || '？？？')
-    .replaceAll('{ライバル}', g.names.rival || '？？？')
+  return fillNames(s, g)
     .replaceAll('{特異}', g.tokui ? SYSTEMS[g.tokui].name : '？？？')
     .replaceAll('{弱点}', SYSTEMS[growth.weakest(g)].name)
     .replaceAll('{基礎力}', String(growth.baseLevel(g)))
     // そのほかの {名前} は、同じ名前のフラグの値（例：{試験点}）や、系統のLv（例：{言霊術Lv}）、{呪い}
-    .replace(/\{([^{}\s]+)\}/g, (m, k) => (k in g.flags || /Lv$/.test(k) || k === '呪い' ? String(flagValue(k)) : m));
+    .replace(/\{([^{}\s]+)\}/g, (m, k) => (k in g.flags || /Lv$/.test(k) || k === '呪い' || k === '正答率' ? String(flagValue(k)) : m));
 }
 
 function showText(c, my) {
@@ -406,6 +406,19 @@ function flagValue(name) {
   if (name === '呪い') return (g.curses || []).length;
   // 特異差：特異系統のLv − 基礎力（いちばん低いLv）。闇堕ちの判定に使う
   if (name === '特異差') return g.tokui ? g.stats[g.tokui].lv - growth.baseLevel(g) : 0;
+  // 正答率：これまでに答えたすべての問題の正解の割合（％、整数）。エンディングの判定に使う
+  if (name === '正答率') {
+    let ok = 0, all = 0;
+    for (const h of Object.values(g.history || {})) { ok += h.ok || 0; all += (h.ok || 0) + (h.ng || 0); }
+    return all ? Math.floor((ok * 100) / all) : 0;
+  }
+  // 相棒最大：選んだ相棒の信頼度（フラグ「レイ」「カナメ」「シオリ」）が、3人の中でいちばん高ければ 1
+  if (name === '相棒最大') {
+    const p = g.flags['相棒'];
+    if (!p) return 0;
+    const v = (k) => Number(g.flags[k]) || 0;
+    return ['レイ', 'カナメ', 'シオリ'].every((k) => v(p) >= v(k)) ? 1 : 0;
+  }
   for (const k of Object.keys(SYSTEMS)) {
     if (name === SYSTEMS[k].name + 'Lv' || name === SYSTEMS[k].subject + 'Lv') return g.stats[k].lv;
   }

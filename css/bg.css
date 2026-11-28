@@ -558,3 +558,29 @@
   background: repeating-conic-gradient(rgba(200, 190, 215, 0.25) 0 15deg, rgba(90, 80, 110, 0.25) 15deg 30deg);
   box-shadow: 0 0 30px rgba(220, 210, 240, 0.2);
 }
+
+/* ===== 終章 ===== */
+/* 玉座の間：夜空のように頭上をおおう白紙の書架と、白い玉座 */
+.bg-throne {
+  background:
+    radial-gradient(ellipse 30% 22% at 50% 58%, rgba(240, 236, 250, 0.22), transparent 70%),
+    radial-gradient(circle at 50% 12%, rgba(120, 20, 60, 0.45) 0 26px, rgba(80, 10, 40, 0.2) 50px, transparent 110px),
+    linear-gradient(180deg, #07050c 0%, #140d1e 50%, #06040a 100%);
+}
+.bg-throne::before { /* 頭上の書架（白い本の背） */
+  left: -10%; right: -10%; top: 0; height: 40%;
+  background:
+    repeating-linear-gradient(90deg, rgba(230, 226, 240, 0.16) 0 5px, transparent 5px 9px, rgba(200, 196, 214, 0.1) 9px 13px, transparent 13px 20px),
+    repeating-linear-gradient(0deg, transparent 0 30px, rgba(20, 14, 28, 0.9) 30px 34px);
+  -webkit-mask-image: linear-gradient(180deg, #000 40%, transparent);
+  mask-image: linear-gradient(180deg, #000 40%, transparent);
+  transform: perspective(300px) rotateX(-30deg);
+  transform-origin: top;
+}
+.bg-throne::after { /* 白い玉座 */
+  left: 50%; top: 52%; width: 90px; height: 120px;
+  margin-left: -45px;
+  background: linear-gradient(180deg, rgba(235, 232, 245, 0.55), rgba(180, 176, 196, 0.3));
+  clip-path: polygon(20% 0, 80% 0, 80% 55%, 100% 60%, 100% 100%, 0 100%, 0 60%, 20% 55%);
+  filter: drop-shadow(0 0 18px rgba(230, 225, 250, 0.4));
+}

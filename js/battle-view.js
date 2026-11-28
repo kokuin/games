@@ -1,5 +1,5 @@
 // バトル画面の表示（HPバー、敵の姿、看破の演出、コマンド、結果）。
-import { SYSTEMS, SYSTEM_KEYS } from './state.js';
+import { SYSTEMS, SYSTEM_KEYS, fullName } from './state.js';
 import * as sound from './sound.js';
 import * as answer from './answer.js';
 import { $, armAfter, escapeHtml, sleep } from './ui.js';
@@ -14,7 +14,7 @@ export function setup(enemy, st, g) {
     `<div class="bt-stage">${sprite(enemy)}` +
     `<div id="bt-kanpa" class="bt-kanpa">看破</div><div id="bt-float" class="bt-float"></div></div>` +
     `<div id="bt-msg" class="bt-msg"><div class="bt-speaker"></div><div class="bt-text"></div><div class="bt-next">▼</div></div>` +
-    `<div class="bt-me"><div class="bt-me-head"><span>${escapeHtml(g.names.hero || '')}</span><span id="bt-php-num"></span></div>` +
+    `<div class="bt-me"><div class="bt-me-head"><span>${escapeHtml(fullName(g, 'hero'))}</span><span id="bt-php-num"></span></div>` +
     `<div class="bt-hp me"><i id="bt-php"></i></div>` +
     `<div class="bt-combo" id="bt-combo"></div>` +
     `<div class="bt-chips" id="bt-chips">${SYSTEM_KEYS.map((k) =>

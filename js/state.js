@@ -73,6 +73,32 @@ export function setReadAll(list) {
   storage.save('read', [...system.read]);
 }
 
+/**
+ * 名前の置きかえ。{主人公} {ライバル} は下の名前、{主人公の苗字} {ライバルの苗字} は苗字。
+ * 苗字がない（前の版のセーブ）ときは、苗字のところにも下の名前を使う。
+ */
+export function nameVars(g = S.game) {
+  const n = (g && g.names) || {};
+  return {
+    '{主人公の苗字}': n.heroFamily || n.hero || '？？？',
+    '{ライバルの苗字}': n.rivalFamily || n.rival || '？？？',
+    '{主人公}': n.hero || '？？？',
+    '{ライバル}': n.rival || '？？？',
+  };
+}
+export function fillNames(s, g = S.game) {
+  let t = String(s == null ? '' : s);
+  for (const [k, v] of Object.entries(nameVars(g))) t = t.replaceAll(k, v);
+  return t;
+}
+/** 画面に出すフルネーム（苗字 名前）。who は 'hero' か 'rival' */
+export function fullName(g, who) {
+  const n = (g && g.names) || {};
+  const fam = who === 'hero' ? n.heroFamily : n.rivalFamily;
+  const given = who === 'hero' ? n.hero : n.rival;
+  return [fam, given].filter(Boolean).join(' ');
+}
+
 export function deepCopy(o) {
   return JSON.parse(JSON.stringify(o));
 }

@@ -1,6 +1,6 @@
 // 修行モード：系統と単元を選んで問題を解き、刻印Lvを上げる。間違えた問題は「忘却の呪い」になる。
 // 出すのは親が確認した（checked: true）問題だけ。
-import { S, SYSTEMS, SYSTEM_KEYS } from './state.js';
+import { S, SYSTEMS, SYSTEM_KEYS, fullName } from './state.js';
 import * as sound from './sound.js';
 import * as effects from './effects.js';
 import * as growth from './growth.js';
@@ -55,7 +55,7 @@ function home() {
   const curses = cursedPool();
   view().innerHTML =
     `<h2 class="screen-head">修行</h2>` +
-    `<p class="tr-sub">${escapeHtml(g.names.hero || '')}の刻印　｜　基礎力 Lv ${base}</p>` +
+    `<p class="tr-sub">${escapeHtml(fullName(g, 'hero'))}の刻印　｜　基礎力 Lv ${base}</p>` +
     `<div class="tr-list">${rows}</div>` +
     `<button class="btn tr-curse" data-k="curse" ${curses.length ? '' : 'disabled'}>` +
     `忘却の呪いを解く（${curses.length}）</button>` +

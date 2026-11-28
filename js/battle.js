@@ -1,6 +1,6 @@
 // バトル：攻撃は好きな系統を選んで答える。防御は敵の「看破」で、いちばん弱い系統から出題され、煽られる。
 // 敵は data/enemies.json、煽りセリフは data/taunts/、数値は data/balance.json。
-import { S, SYSTEMS, SYSTEM_KEYS } from './state.js';
+import { S, SYSTEMS, SYSTEM_KEYS, fillNames } from './state.js';
 import { fetchJson } from './scenario.js';
 import * as sound from './sound.js';
 import * as effects from './effects.js';
@@ -82,6 +82,8 @@ function pickQuestion(pool, lv) {
 function activePartner(g, opts) {
   const f = g.flags || {};
   const id = f['相棒'];
+  // 最終決戦（敵の allLink）：仲間全員といっしょに戦うので、どの系統でも連携になる
+  if (opts.allLink && !opts.mock && partners['全員']) return { id: '全員', ...partners['全員'], systems: [...SYSTEM_KEYS] };
   if (!id || opts.mock || Number(f['相棒不在']) >= 1) return null;
   if (id === 'カナメ' && Number(f['カナメ虚ろ']) >= 1) return null;
   const p = partners[id];
@@ -91,8 +93,7 @@ function partnerLine(p, key) {
   const list = p[key] || [];
   if (!list.length) return '';
   const g = S.game;
-  return list[Math.floor(Math.random() * list.length)]
-    .replaceAll('{主人公}', g.names.hero || '').replaceAll('{ライバル}', g.names.rival || '');
+  return fillNames(list[Math.floor(Math.random() * list.length)], g);
 }
 
 // ----- 煽りセリフ -----
@@ -103,8 +104,7 @@ function line(set, key, vars, index = null) {
   if (!list || !list.length) return '';
   const s = index == null ? list[Math.floor(Math.random() * list.length)] : list[Math.min(index, list.length - 1)];
   const g = S.game;
-  return s.replaceAll('{主人公}', g.names.hero || '')
-    .replaceAll('{ライバル}', g.names.rival || '')
+  return fillNames(s, g)
     .replaceAll('{系統}', vars.s ? SYSTEMS[vars.s].name : '')
     .replaceAll('{Lv}', vars.s ? String(g.stats[vars.s].lv) : '');
 }
@@ -116,7 +116,7 @@ function line(set, key, vars, index = null) {
 export async function run(id, opts = {}) {
   const g = S.game;
   // 名前や文の {主人公} {ライバル} を置きかえた敵
-  const name = (s) => String(s || '').replaceAll('{主人公}', g.names.hero || '').replaceAll('{ライバル}', g.names.rival || '');
+  const name = (s) => fillNames(s, g);
   const enemy = { ...enemies[id], name: name(enemies[id].name), intro: name(enemies[id].intro) };
 
   // ボスは、忘却の呪いが多いほど強くなる
@@ -152,7 +152,7 @@ export async function run(id, opts = {}) {
     streak: 0, // 防御で続けて外した回数（煽りのエスカレート用）
     comboMax: B().comboMax,
   };
-  const partner = activePartner(g, opts);
+  const partner = activePartner(g, { ...opts, allLink: !!enemy.allLink });
   st.partnerSystems = partner ? partner.systems || [] : [];
   let linked = 0;
   const time = enemy.boss ? (enemy.timeLimit || B().bossTime) : 0;

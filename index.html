@@ -54,15 +54,22 @@
   <!-- 名前入力 -->
   <section id="screen-names" class="screen">
     <h2 class="screen-head">刻まれし名</h2>
-    <p class="lead">物語に登場する二人の名前を決めてください。<br>どちらも1〜8文字です。</p>
-    <label class="field">
-      <span class="field-label">主人公の名前</span>
-      <input id="in-hero" type="text" maxlength="16" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="あなたの名前">
-    </label>
-    <label class="field">
-      <span class="field-label">ライバルの名前</span>
-      <input id="in-rival" type="text" maxlength="16" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
-    </label>
+    <p class="lead">物語に登場する二人の名前を決めてください。<br>苗字も名前も、それぞれ1〜8文字です。</p>
+    <div class="field">
+      <span class="field-label">主人公</span>
+      <div class="name-pair">
+        <label><small>苗字</small><input id="in-hero-family" type="text" maxlength="16" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="苗字"></label>
+        <label><small>名前</small><input id="in-hero" type="text" maxlength="16" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="名前"></label>
+      </div>
+    </div>
+    <div class="field">
+      <span class="field-label">ライバル</span>
+      <div class="name-pair">
+        <label><small>苗字</small><input id="in-rival-family" type="text" maxlength="16" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="苗字"></label>
+        <label><small>名前</small><input id="in-rival" type="text" maxlength="16" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="名前"></label>
+      </div>
+    </div>
+    <p class="name-note">仲間からは名前で、教官からは苗字で呼ばれます。</p>
     <p id="names-error" class="error" aria-live="polite"></p>
     <div class="row-btns">
       <button class="btn" data-act="names-back">もどる</button>

@@ -1,5 +1,5 @@
 // セーブ3枠と、セーブデータの書き出し・読み込み（コピーできる文字列）。
-import { S, SYSTEMS, SAVE_VERSION, deepCopy, system, setReadAll, saveSettings } from './state.js';
+import { S, SYSTEMS, SAVE_VERSION, deepCopy, system, setReadAll, saveSettings, fullName } from './state.js';
 import * as storage from './storage.js';
 import * as profile from './profile.js';
 import * as sound from './sound.js';
@@ -63,7 +63,7 @@ function render() {
       const tk = d.state.tokui ? `｜特異：${SYSTEMS[d.state.tokui].name}` : '';
       b.innerHTML =
         `<span class="slot-date">${fmtDate(d.savedAt)}</span><span class="slot-no">記録 ${n}</span>` +
-        `<div class="slot-info">${escapeHtml(d.state.chapter || '')}｜${escapeHtml(d.state.names.hero)}${escapeHtml(tk)}</div>` +
+        `<div class="slot-info">${escapeHtml(d.state.chapter || '')}｜${escapeHtml(fullName(d.state, 'hero'))}${escapeHtml(tk)}</div>` +
         `<div class="slot-snip">${escapeHtml(d.state.lastText || '')}</div>`;
     } else {
       b.innerHTML = `<span class="slot-no">記録 ${n}</span><div class="slot-info">― 空き ―</div>`;

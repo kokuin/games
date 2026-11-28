@@ -1,5 +1,5 @@
 // DEAD END 画面と死亡図鑑。死亡の一覧は data/endings.json にある。
-import { S, SYSTEMS } from './state.js';
+import { S, SYSTEMS, fillNames } from './state.js';
 import { fetchJson } from './scenario.js';
 import * as sound from './sound.js';
 import * as growth from './growth.js';
@@ -20,6 +20,10 @@ export async function loadAll() {
   }
 }
 
+export function endingInfo(id) {
+  return endings.find((e) => e.id === id) || null;
+}
+
 export function endingIds() {
   return endings.map((e) => e.id);
 }
@@ -34,8 +38,7 @@ export function has(id) {
 
 function fill(s) {
   const g = S.game;
-  return String(s || '').replaceAll('{主人公}', g.names.hero).replaceAll('{ライバル}', g.names.rival)
-    .replaceAll('{弱点}', SYSTEMS[growth.weakest(g)].name);
+  return fillNames(s, g).replaceAll('{弱点}', SYSTEMS[growth.weakest(g)].name);
 }
 
 /**
@@ -92,7 +95,16 @@ export function show(id, { deaths = 1 } = {}) {
 export function openBook() {
   const g = S.game;
   const known = list.filter((d) => g.deathBook[d.id]).length;
-  $('#deathbook-list').innerHTML =
+  // 見たエンディング（全セーブ共通）
+  const seen = g.endingsSeen || [];
+  const endHtml = endings.length
+    ? `<p class="db-count">エンディング：${endings.filter((e) => seen.includes(e.id)).length} / ${endings.length}</p>` +
+      endings.map((e) => (seen.includes(e.id)
+        ? `<div class="db-item ending"><div class="db-title">${escapeHtml(e.type)}「${escapeHtml(e.title)}」</div></div>`
+        : `<div class="db-item unknown"><div class="db-title">？？？</div><div class="db-cause">${escapeHtml(e.type)}</div></div>`)).join('') +
+      '<hr class="db-sep">'
+    : '';
+  $('#deathbook-list').innerHTML = endHtml +
     `<p class="db-count">記録：${known} / ${list.length} 種</p>` +
     list.map((d) => {
       const n = g.deathBook[d.id];

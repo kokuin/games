@@ -327,3 +327,11 @@ input[type="range"] { width: 100%; height: 44px; accent-color: var(--accent); }
 .dead-advice { display: block; margin-top: 12px; padding: 10px 12px; border-left: 3px solid var(--accent); background: rgba(30, 8, 16, 0.8); text-align: left; font-family: var(--serif); font-size: 15px; line-height: 1.7; animation: fadeIn 1s 3s both; }
 .dead-advice[hidden] { display: none; }
 .dead-advice-name { display: block; font-size: 13px; color: var(--accent-hi); letter-spacing: 0.1em; }
+
+/* 名前入力：苗字と名前を横にならべる */
+.name-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.name-pair label { display: block; }
+.name-pair small { display: block; margin-bottom: 4px; font-size: 12px; color: var(--dim); }
+.name-note { margin-top: 12px; font-size: 13px; color: var(--muted); }
+.db-item.ending .db-title { color: var(--gold); }
+.db-sep { margin: 16px 0; border: 0; border-top: 1px solid rgba(205, 185, 235, 0.18); }

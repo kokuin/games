@@ -7,3 +7,6 @@ desktop.ini
 
 # 敵の絵の元ファイル（大きいので公開しない。軽くしたものが assets/enemies/ にある）
 curse_concepts_all_20*/
+
+# キャラクターの元の絵（大きいので公開しない。使うときは軽くして assets/characters/ に入れる）
+キャラクター/

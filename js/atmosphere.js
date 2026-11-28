@@ -34,6 +34,7 @@ const PRESETS = {
   strata_cliff:     { fog: [140, 120, 100], fogA: 0.14, part: [240, 220, 180], partN: 30, sigil: 0 },
   oblivion_world:   { fog: [150, 90, 200], fogA: 0.22, part: [230, 200, 255], partN: 56, sigil: 0 },
   cathedral:        { fog: [190, 180, 210], fogA: 0.12, part: [240, 235, 250], partN: 34, sigil: 0.3, sigilY: 0.26 },
+  throne:           { fog: [200, 190, 230], fogA: 0.16, part: [250, 245, 255], partN: 60, sigil: 0.35, sigilY: 0.58 },
 };
 
 const MAX_PART = 80;
