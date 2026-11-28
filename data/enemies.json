@@ -15,7 +15,8 @@
     "intro": "戦いのはじめの文",
     "bgm": "戦闘中のBGM",
     "recLv": "推奨Lv（基礎力）。足りないと受けるダメージが増え、与えるダメージが減る（balance.json の takenPerLv など）。書かなければLv差なし",
-    "allLink": "true なら、仲間全員といっしょに戦う最終決戦。どの系統で攻撃しても連携になる（data/partners.json の「全員」）"
+    "allLink": "true なら、仲間全員といっしょに戦う最終決戦。どの系統で攻撃しても連携になる（data/partners.json の「全員」）",
+    "healRate": "ボス戦で受けたダメージの何倍回復するか（書かなければ balance.json の bossHealRate）"
   },
   "enemies": [
     {
@@ -65,7 +66,8 @@
       "deadId": "dead_ch01_04",
       "intro": "扉の奥の闇が、裏返るようにふくらんだ。上と下が、右と左が、ゆっくりと入れかわっていく。",
       "bgm": "boss",
-      "recLv": 2
+      "recLv": 2,
+      "healRate": 0.5
     },
     {
       "id": "mojikui",
@@ -98,7 +100,8 @@
       "taunts": "tsukuyomi",
       "deadId": "dead_ch02_03",
       "intro": "月の光が、ひとつの影に吸いこまれていく。十二単の裾のような闇をひきずって、それは静かに顔を上げた。",
-      "bgm": "boss"
+      "bgm": "boss",
+      "healRate": 0.5
     },
     {
       "id": "exam_shade",
@@ -431,7 +434,7 @@
       "look": "uro",
       "image": "assets/enemies/e27.webp",
       "hp": 640,
-      "atk": 42,
+      "atk": 40,
       "weak": "soc",
       "part": 5,
       "boss": true,
@@ -448,7 +451,7 @@
       "look": "uro",
       "image": "assets/enemies/e27.webp",
       "hp": 460,
-      "atk": 42,
+      "atk": 40,
       "weak": "soc",
       "part": 5,
       "boss": true,
@@ -480,8 +483,8 @@
       "name": "忘却王レテ",
       "look": "uro",
       "image": "assets/enemies/e10.webp",
-      "hp": 1000,
-      "atk": 44,
+      "hp": 1080,
+      "atk": 38,
       "weak": null,
       "part": null,
       "boss": true,
@@ -491,15 +494,16 @@
       "taunts": "lete",
       "deadId": "dead_fin_01",
       "intro": "白紙のページでできた、大きな王。顔には何も描かれていない白い仮面。動くたびに、衣のページがさらさらと鳴る。",
-      "bgm": "final"
+      "bgm": "final",
+      "healRate": 0.5
     },
     {
       "id": "lete1_h",
       "name": "忘却王レテ",
       "look": "uro",
       "image": "assets/enemies/e10.webp",
-      "hp": 820,
-      "atk": 44,
+      "hp": 890,
+      "atk": 38,
       "weak": null,
       "part": null,
       "boss": true,
@@ -509,15 +513,16 @@
       "taunts": "lete",
       "deadId": "dead_fin_01",
       "intro": "灰原の詠唱に、白紙の鎧を一枚はがされた王。それでも白い仮面は、静かにこちらを見下ろしている。",
-      "bgm": "final"
+      "bgm": "final",
+      "healRate": 0.5
     },
     {
       "id": "lete2",
       "name": "白い蓮の王",
       "look": "uro",
       "image": "assets/enemies/e29.webp",
-      "hp": 1000,
-      "atk": 46,
+      "hp": 1080,
+      "atk": 39,
       "weak": null,
       "part": null,
       "boss": true,
@@ -527,15 +532,16 @@
       "taunts": "lete2",
       "deadId": "dead_fin_01",
       "intro": "王の姿がほどけ、巨大な白い蓮の花に変わった。花の中心で、ひとつの目がひらく。",
-      "bgm": "final"
+      "bgm": "final",
+      "healRate": 0.5
     },
     {
       "id": "lete3",
       "name": "名もなき番人",
       "look": "uro",
       "image": "assets/enemies/e30.webp",
-      "hp": 900,
-      "atk": 48,
+      "hp": 970,
+      "atk": 40,
       "weak": null,
       "part": null,
       "boss": true,
@@ -545,7 +551,8 @@
       "taunts": "lete3",
       "deadId": "dead_fin_01",
       "intro": "翼のような書架をまとった影。顔は、もう白紙ではない。……けれど、名前がない。",
-      "bgm": "final"
+      "bgm": "final",
+      "healRate": 0.5
     },
     {
       "id": "training_shade",

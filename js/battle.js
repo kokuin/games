@@ -283,7 +283,9 @@ export async function run(id, opts = {}) {
       await say(`${SYSTEMS[target].name}の紋が砕かれた！　${dmg}のダメージ`, '');
       if (st.php <= 0) return finish('lose');
       // ボスは、砕いた紋の力を喰らって、受けさせたダメージの分だけ体力を回復する（balance.json の bossHealRate）
-      const heal = enemy.boss ? Math.min(enemy.hp - st.ehp, Math.round(dmg * (B().bossHealRate ?? 0))) : 0;
+      // 敵ごとに healRate を書けば、その敵だけ回復の倍率を変えられる
+      const rate = enemy.healRate ?? B().bossHealRate ?? 0;
+      const heal = enemy.boss ? Math.min(enemy.hp - st.ehp, Math.round(dmg * rate)) : 0;
       if (heal > 0) {
         st.ehp += heal;
         view.healEnemy(heal);
