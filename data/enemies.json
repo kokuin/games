@@ -64,7 +64,7 @@
       "taunts": "hanten",
       "deadId": "dead_ch01_04",
       "intro": "扉の奥の闇が、裏返るようにふくらんだ。上と下が、右と左が、ゆっくりと入れかわっていく。",
-      "bgm": "tension",
+      "bgm": "boss",
       "recLv": 2
     },
     {
@@ -98,7 +98,7 @@
       "taunts": "tsukuyomi",
       "deadId": "dead_ch02_03",
       "intro": "月の光が、ひとつの影に吸いこまれていく。十二単の裾のような闇をひきずって、それは静かに顔を上げた。",
-      "bgm": "tension"
+      "bgm": "boss"
     },
     {
       "id": "exam_shade",
@@ -128,7 +128,7 @@
       "recLv": 4,
       "taunts": "rival_exam",
       "intro": "試験場の中央で、{ライバル}が五色の紋をまとった右腕をかまえた。手加減する気は、まるでないらしい。",
-      "bgm": "tension",
+      "bgm": "boss",
       "image": "assets/characters/rival.webp"
     },
     {
@@ -162,7 +162,7 @@
       "taunts": "kanpa_oni",
       "deadId": "dead_ch04_04",
       "intro": "顔じゅうに、いくつもの目がひらいていた。そのすべてが、こちらの紋の、いちばん細いところだけを見つめている。",
-      "bgm": "tension"
+      "bgm": "boss"
     },
     {
       "id": "tomi",
@@ -195,7 +195,7 @@
       "taunts": "hakushi",
       "deadId": "dead_ch05_05",
       "intro": "いくつもの細長い指が、ページをめくるように宙をなぞる。なぞられた場所から、色と名前が消えていく。",
-      "bgm": "tension"
+      "bgm": "boss"
     },
     {
       "id": "tenbin",
@@ -276,7 +276,7 @@
       "taunts": "lete_priest",
       "deadId": "dead_ch06_11",
       "intro": "赤い月の光の中、長い衣の影が祈るように手を組む。頭の後ろで、血の色の光輪がゆっくりと回っている。",
-      "bgm": "tension"
+      "bgm": "boss"
     },
     {
       "id": "fuukyou",
@@ -309,7 +309,7 @@
       "taunts": "utsushimi",
       "deadId": "dead_ch07_06",
       "intro": "鏡のかけらから生まれた、師の姿。片腕の詠唱の紋だけが、目がくらむほど太く輝いている。",
-      "bgm": "tension"
+      "bgm": "boss"
     },
     {
       "id": "houraku",
@@ -341,7 +341,8 @@
       "taunts": "haibara",
       "deadId": "dead_ch08_04",
       "intro": "長いコートの男が、片腕をゆっくりと上げる。その腕の詠唱の紋が、夜明けの空のように青白く燃えあがった。",
-      "bgm": "tension"
+      "bgm": "boss",
+      "image": "assets/characters/haibara_boss.webp"
     },
     {
       "id": "chimeikui",
@@ -390,7 +391,7 @@
       "taunts": "toki_bannin",
       "deadId": "dead_ch09_06",
       "intro": "巨大な砂時計を抱えた影。砂は下から上へ、逆向きに流れている。そのひと粒ひと粒が、だれかの過ぎた時間だ。",
-      "bgm": "tension"
+      "bgm": "boss"
     },
     {
       "id": "kachou",
@@ -439,7 +440,7 @@
       "taunts": "seidou",
       "deadId": "dead_ch10_05",
       "intro": "骨のように白い柱が、天井から降りてくる。無数の鎖と白い光輪。聖堂そのものが、玉座を守るために目をさましたのだ。",
-      "bgm": "tension"
+      "bgm": "boss"
     },
     {
       "id": "seidou_h",
@@ -456,7 +457,7 @@
       "taunts": "seidou",
       "deadId": "dead_ch10_05",
       "intro": "灰原の詠唱で、白い光輪が一枚砕けた。結界の薄くなった聖堂が、それでも玉座を守ろうと立ちはだかる。",
-      "bgm": "tension"
+      "bgm": "boss"
     },
     {
       "id": "uzu",
@@ -490,7 +491,7 @@
       "taunts": "lete",
       "deadId": "dead_fin_01",
       "intro": "白紙のページでできた、大きな王。顔には何も描かれていない白い仮面。動くたびに、衣のページがさらさらと鳴る。",
-      "bgm": "tension"
+      "bgm": "final"
     },
     {
       "id": "lete1_h",
@@ -508,7 +509,7 @@
       "taunts": "lete",
       "deadId": "dead_fin_01",
       "intro": "灰原の詠唱に、白紙の鎧を一枚はがされた王。それでも白い仮面は、静かにこちらを見下ろしている。",
-      "bgm": "tension"
+      "bgm": "final"
     },
     {
       "id": "lete2",
@@ -526,7 +527,7 @@
       "taunts": "lete2",
       "deadId": "dead_fin_01",
       "intro": "王の姿がほどけ、巨大な白い蓮の花に変わった。花の中心で、ひとつの目がひらく。",
-      "bgm": "tension"
+      "bgm": "final"
     },
     {
       "id": "lete3",
@@ -544,7 +545,7 @@
       "taunts": "lete3",
       "deadId": "dead_fin_01",
       "intro": "翼のような書架をまとった影。顔は、もう白紙ではない。……けれど、名前がない。",
-      "bgm": "tension"
+      "bgm": "final"
     },
     {
       "id": "training_shade",
@@ -573,7 +574,7 @@
       "timeLimit": 30,
       "taunts": "shade",
       "intro": "修練場の空気が凍りつく。ひときわ濃い影が、こちらを見下ろしていた。",
-      "bgm": "tension"
+      "bgm": "boss"
     },
     {
       "id": "rival_spar",

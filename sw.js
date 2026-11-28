@@ -3,14 +3,18 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = 'eb89f61444';
+const VERSION = 'd339fc09f3';
 const FILES = [
   "./",
+  "./assets/characters/haibara.webp",
+  "./assets/characters/haibara_boss.webp",
   "./assets/characters/hero.webp",
+  "./assets/characters/hero_awaken.webp",
   "./assets/characters/kaname.webp",
   "./assets/characters/rei.webp",
   "./assets/characters/rival.webp",
   "./assets/characters/shiori.webp",
+  "./assets/characters/title.webp",
   "./assets/enemies/e01.webp",
   "./assets/enemies/e02.webp",
   "./assets/enemies/e03.webp",

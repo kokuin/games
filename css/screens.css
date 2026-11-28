@@ -335,3 +335,22 @@ input[type="range"] { width: 100%; height: 44px; accent-color: var(--accent); }
 .name-note { margin-top: 12px; font-size: 13px; color: var(--muted); }
 .db-item.ending .db-title { color: var(--gold); }
 .db-sep { margin: 16px 0; border: 0; border-top: 1px solid rgba(205, 185, 235, 0.18); }
+
+/* タイトルと名前入力の絵（キーアート）。下にいくほど闇にとける */
+.key-art {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 75% 16% at 50% 30%, rgba(6, 3, 10, 0.85), transparent 75%),
+    url('../assets/characters/title.webp') center 14% / cover no-repeat;
+  opacity: 0.6;
+  -webkit-mask-image: linear-gradient(180deg, #000 35%, transparent 92%);
+  mask-image: linear-gradient(180deg, #000 35%, transparent 92%);
+  pointer-events: none;
+}
+.key-art.names { background: url('../assets/characters/hero_awaken.webp') center 12% / cover no-repeat; opacity: 0.22; }
+#screen-start > *:not(.key-art),
+#screen-title > *:not(.key-art),
+#screen-names > *:not(.key-art) { position: relative; z-index: 1; }
+#screen-start .logo, #screen-title .logo { color: #f4e6ea; text-shadow: 0 0 6px rgba(0, 0, 0, 1), 0 0 18px rgba(0, 0, 0, 0.95), 0 0 34px rgba(200, 30, 60, 0.7); }

@@ -12,6 +12,7 @@ import * as Q from './questions.js';
 import * as exam from './exam.js';
 import * as profile from './profile.js';
 import * as portrait from './portrait.js';
+import * as save from './save.js';
 import { charDelay } from './settings.js';
 import { $, showScreen, sleep, anyOverlayOpen, openOverlay, toast, escapeHtml, armAfter } from './ui.js';
 
@@ -111,6 +112,8 @@ function setSkip(on) {
 
 // ----- 進行 -----
 
+const AUTO_AFTER = ['save', 'chapter', 'choice', 'battle', 'quiz', 'exam', 'train', 'ending'];
+
 async function run(my) {
   const g = S.game;
   while (my === token) {
@@ -133,6 +136,8 @@ async function run(my) {
     } else {
       g.pos.index++;
     }
+    // 自動記録：結界・章の始まり・選択・戦闘・謎解きのあとに、進み具合を残す
+    if (AUTO_AFTER.includes(c.type)) save.writeAuto();
   }
 }
 

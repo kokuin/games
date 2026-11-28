@@ -26,7 +26,19 @@ export function readSlot(n) {
 }
 
 export function hasAnySave() {
-  return SLOTS.some((n) => readSlot(n));
+  return SLOTS.some((n) => readSlot(n)) || !!readSlot('auto');
+}
+
+const label = (n) => (n === 'auto' ? '自動記録' : `記録 ${n}`);
+
+/**
+ * 自動記録：結界・章の始まり・選択・戦闘のあと、アプリを閉じたり別のアプリに切りかえたとき、
+ * 「更新する」を押したときに、いまの進み具合を自動で残す（セーブ3枠とは別の枠）。
+ */
+export function writeAuto() {
+  const g = S.game;
+  if (!g || !g.pos || !g.pos.scene || !g.names || !g.names.hero) return false;
+  return writeSlot('auto');
 }
 
 /** セーブ／ロードの枠を開く。mode は 'save'・'load'・'train'（修行する記録を選ぶ） */
@@ -55,14 +67,16 @@ function fmtDate(ts) {
 function render() {
   const box = $('#slots-list');
   box.innerHTML = '';
-  for (const n of SLOTS) {
+  // 自動記録は、ロードと修行のときだけ、いちばん上に出す
+  const list = mode === 'save' ? SLOTS : (readSlot('auto') ? ['auto', ...SLOTS] : SLOTS);
+  for (const n of list) {
     const d = readSlot(n);
     const b = document.createElement('button');
     b.className = 'slot' + (d ? '' : ' empty');
     if (d) {
       const tk = d.state.tokui ? `｜特異：${SYSTEMS[d.state.tokui].name}` : '';
       b.innerHTML =
-        `<span class="slot-date">${fmtDate(d.savedAt)}</span><span class="slot-no">記録 ${n}</span>` +
+        `<span class="slot-date">${fmtDate(d.savedAt)}</span><span class="slot-no">${label(n)}</span>` +
         `<div class="slot-info">${escapeHtml(d.state.chapter || '')}｜${escapeHtml(fullName(d.state, 'hero'))}${escapeHtml(tk)}</div>` +
         `<div class="slot-snip">${escapeHtml(d.state.lastText || '')}</div>`;
     } else {
@@ -91,7 +105,7 @@ async function doLoad(n, d) {
   if (!d) return;
   sound.se('select');
   const inGame = $('#screen-novel').classList.contains('active');
-  if (inGame && !(await confirm(`記録 ${n} をロードしますか？\n今の進み具合は消えます。`))) return;
+  if (inGame && !(await confirm(`${label(n)} をロードしますか？\n今の進み具合は消えます。`))) return;
   S.game = profile.bind(upgrade(deepCopy(d.state)));
   S.slot = n;
   closeOverlay('slots');
@@ -143,6 +157,7 @@ function openExport() {
   const payload = {
     v: 2,
     slots: SLOTS.map((n) => readSlot(n)),
+    auto: readSlot('auto'),
     profile: profile.get(), // 全セーブ共通の強さ
     read: [...system.read],
     settings: system.settings,
@@ -199,6 +214,8 @@ function openImport() {
     });
     // 強さ：書き出しに入っていればそれを使い、古い書き出しなら読み込んだセーブから作り直す
     profile.replace(payload.profile || null);
+    if (payload.auto && payload.auto.state) storage.save('slotauto', payload.auto);
+    else storage.remove('slotauto');
     if (Array.isArray(payload.read)) setReadAll(payload.read);
     if (payload.settings) {
       Object.assign(system.settings, payload.settings);

@@ -269,7 +269,10 @@ export async function run(id, opts = {}) {
     } else {
       st.combo = 0;
       const dmg = Math.round(Math.max(B().minDamage, enemy.atk - defense(g)) * B().wrongDefenseRate * takenRate);
+      const wasSafe = st.php / st.pmax >= 0.3;
       st.php = Math.max(0, st.php - dmg);
+      // HPが3割を切ったら、心臓の音（画面のふちが赤く脈打つのは battle-view）
+      if (wasSafe && st.php > 0 && st.php / st.pmax < 0.3) setTimeout(() => sound.se('heartbeat'), 400);
       sound.se('impact');
       effects.fx('redflash');
       effects.fx('shake');

@@ -42,6 +42,8 @@ function showBanner(onUpdate) {
   b.querySelector('button').addEventListener('click', () => {
     b.querySelector('button').disabled = true;
     b.querySelector('span').textContent = '更新しています……';
+    // 更新で読みこみ直す前に、いまの進み具合を自動記録に残す
+    document.dispatchEvent(new Event('kokuin-save-now'));
     onUpdate();
   });
   document.getElementById('app').appendChild(b);

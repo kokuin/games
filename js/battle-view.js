@@ -40,6 +40,7 @@ export function update(st, g) {
   el['bt-ehp'].style.width = (100 * st.ehp / st.enemy.hp) + '%';
   el['bt-php'].style.width = (100 * st.php / st.pmax) + '%';
   el['bt-php'].classList.toggle('low', st.php / st.pmax < 0.3);
+  $('#screen-battle').classList.toggle('danger', st.php > 0 && st.php / st.pmax < 0.3);
   el['bt-php-num'].textContent = `HP ${st.php} / ${st.pmax}`;
   const max = st.comboMax || 5;
   el['bt-combo'].innerHTML = '<span>コンボ</span>' +

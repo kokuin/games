@@ -432,6 +432,109 @@ const BGM = {
   },
 };
 
+// ----- リズムのある曲のための、くり返しの予約（少し先の音を順に鳴らす） -----
+// step(拍の番号, 鳴らす時刻) を、beat 秒ごとに呼ぶ。止めるときは返り値の stop()。
+function sequence(t, beat, step) {
+  let n = 0;
+  let next = t + 0.1;
+  const tick = () => {
+    if (!ctx) return;
+    while (next < ctx.currentTime + 0.35) {
+      step(n, next);
+      n++;
+      next += beat;
+    }
+  };
+  tick();
+  const id = setInterval(tick, 90);
+  return { stop() { clearInterval(id); } };
+}
+// 太鼓（低い音がすっと下がる）
+function drum(out, t, f = 70, vol = 0.5, len = 0.5) {
+  const o = osc('sine', f, t);
+  o.frequency.exponentialRampToValueAtTime(f * 0.45, t + len * 0.8);
+  const g = gain();
+  env(g, t, 0.004, vol, len);
+  o.connect(g).connect(out);
+  o.start(t); o.stop(t + len + 0.05);
+}
+// オルゴールのような、はじく音
+function pluck(out, t, f, vol = 0.06, len = 1.6) {
+  const o = osc('triangle', f, t);
+  const g = gain();
+  env(g, t, 0.005, vol, len);
+  o.connect(g).connect(out);
+  o.start(t); o.stop(t + len + 0.05);
+}
+// 和音のうすい持続音（パッド）
+function pad(out, t, freqs, vol = 0.035, cutoff = 900) {
+  const lp = filter('lowpass', cutoff, 0.7);
+  const g = gain(vol);
+  lp.connect(g).connect(out);
+  const list = [];
+  freqs.forEach((f) => {
+    [1, 1.004].forEach((d) => {
+      const o = osc('sawtooth', f * d, t);
+      o.connect(lp);
+      o.start(t);
+      list.push(o);
+    });
+  });
+  return list;
+}
+
+const NOTE = (n) => 440 * Math.pow(2, (n - 69) / 12); // MIDIの音の番号 → 周波数
+
+const BGM_SEQ = {
+  // ボス戦：低いうなりに、太鼓のリズム（どん、どどん）
+  boss(out, t) {
+    const nodes = drone(out, t, { base: 41.2, detune: 1.01, cutoff: 300, wind: 0.06 });
+    const beat = 60 / 96 / 2; // 96BPMの8分音符
+    const pattern = [1, 0, 0, 1, 1, 0, 1, 0, 1, 0, 0, 1, 1, 0, 1, 1];
+    const s = sequence(t, beat, (n, tt) => {
+      const k = n % 16;
+      if (pattern[k]) drum(out, tt, k % 4 === 0 ? 62 : 78, k % 4 === 0 ? 0.55 : 0.32, 0.45);
+      if (k === 0 && Math.floor(n / 16) % 2 === 1) tone('sawtooth', 82.4, tt, 0.05, 0.05, 1.2, out); // 低い金管のような音
+    });
+    return nodes.concat([s]);
+  },
+  // 最終決戦：太鼓と、ゆっくり開いていく和音、上で鳴る鐘
+  final(out, t) {
+    const nodes = drone(out, t, { base: 55, detune: 1.012, cutoff: 360, wind: 0.05 });
+    const chords = [[57, 60, 64], [53, 57, 60], [55, 59, 62], [52, 56, 59]]; // Am F G E
+    const beat = 60 / 104 / 2;
+    let padNodes = [];
+    const s = sequence(t, beat, (n, tt) => {
+      const k = n % 16;
+      if (k === 0 || k === 6 || k === 8 || k === 11 || k === 14) drum(out, tt, k === 0 ? 58 : 74, k === 0 ? 0.6 : 0.35, 0.4);
+      if (k === 0) {
+        // 2小節ごとに和音を変える
+        const ch = chords[Math.floor(n / 16) % chords.length];
+        padNodes.forEach((o) => { try { o.stop(tt + 0.3); } catch (e) { /* 止め済み */ } });
+        padNodes = pad(out, tt, ch.map((m) => NOTE(m - 12)), 0.028, 700 + (Math.floor(n / 16) % 8) * 120);
+        pluck(out, tt, NOTE(ch[2] + 12), 0.05, 2.2);
+      }
+      if (k === 8) pluck(out, tt, NOTE(chords[Math.floor(n / 16) % chords.length][0] + 24), 0.035, 1.8);
+    });
+    const padStop = { stop(at) { padNodes.forEach((o) => { try { o.stop(at); } catch (e) { /* 止め済み */ } }); } };
+    return nodes.concat([s, padStop]);
+  },
+  // エンディング：やさしい和音と、オルゴールのような旋律
+  ending(out, t) {
+    const list = pad(out, t, [NOTE(48), NOTE(55), NOTE(64), NOTE(67)], 0.03, 700);
+    const scale = [60, 62, 64, 67, 69, 72, 74, 76]; // ハ長調の五音
+    const beat = 60 / 72 / 2;
+    const s = sequence(t, beat, (n, tt) => {
+      if (n % 2 === 0 || Math.random() < 0.25) {
+        const m = scale[(n * 3 + Math.floor(n / 8)) % scale.length];
+        pluck(out, tt, NOTE(m + 12), 0.045, 2.4);
+      }
+    });
+    return list.concat([s]);
+  },
+};
+Object.assign(BGM, BGM_SEQ);
+
 function drone(out, t, { base, detune, cutoff, wind }) {
   const o1 = osc('sawtooth', base, t);
   const o2 = osc('sawtooth', base * detune, t);

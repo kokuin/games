@@ -241,3 +241,15 @@
 .bt-sprite.haibara .eye.l { left: 33%; }
 .bt-sprite.haibara .eye.r { right: 33%; }
 .bt-sprite.haibara .mouth { display: none; }
+
+/* HPが少ないとき：画面のふちが赤く脈打つ */
+#screen-battle.danger::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 60px 18px rgba(200, 10, 40, 0.45);
+  animation: dangerPulse 1.1s ease-in-out infinite;
+}
+@keyframes dangerPulse { 50% { box-shadow: inset 0 0 90px 30px rgba(220, 10, 40, 0.7); } }

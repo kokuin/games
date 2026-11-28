@@ -102,6 +102,12 @@ function bindOverlays() {
   });
   // 章の終わり：ここまでをセーブ
   on('end-save', () => save.openSlots('save'));
+
+  // 自動記録：更新の直前、アプリを閉じる・別のアプリに切りかえるときに、進み具合を残す
+  const saveNow = () => { try { save.writeAuto(); } catch (e) { console.warn('自動記録に失敗', e); } };
+  document.addEventListener('kokuin-save-now', saveNow);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) saveNow(); });
+  window.addEventListener('pagehide', saveNow);
   on('m-settings', () => settings.open());
   on('m-title', async () => {
     if (!(await confirm('タイトルに戻りますか？\nセーブしていない進み具合は消えます。'))) return;
