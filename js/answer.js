@@ -4,6 +4,7 @@ import { SYSTEMS } from './state.js';
 import * as sound from './sound.js';
 import * as effects from './effects.js';
 import * as growth from './growth.js';
+import * as profile from './profile.js';
 
 /** 集計用の入れ物 */
 export function newTally() {
@@ -50,6 +51,7 @@ export function process(g, q, ok, tally) {
     tally.cursed++;
     html += `<p class="q-curse">忘却の呪いが刻まれた<small>修行で正解すると解ける</small></p>`;
   }
+  profile.save(); // 強さは全セーブ共通なので、答えるたびに残す
   return { html, silent, wait };
 }
 

@@ -10,6 +10,7 @@ import * as training from './training.js';
 import * as growth from './growth.js';
 import * as Q from './questions.js';
 import * as exam from './exam.js';
+import * as profile from './profile.js';
 import { charDelay } from './settings.js';
 import { $, showScreen, sleep, anyOverlayOpen, openOverlay, toast, escapeHtml, armAfter } from './ui.js';
 
@@ -462,6 +463,7 @@ async function doDead(id, my) {
   setSkip(false);
   waiter = null;
   g.deathBook[id] = (g.deathBook[id] || 0) + 1;
+  profile.save();
   const at = g.barrier ? g.barrier.id : 'start';
   g.deathCountAt[at] = (g.deathCountAt[at] || 0) + 1;
   sound.bgm('stop');

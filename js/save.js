@@ -1,6 +1,7 @@
 // セーブ3枠と、セーブデータの書き出し・読み込み（コピーできる文字列）。
 import { S, SYSTEMS, SAVE_VERSION, deepCopy, system, setReadAll, saveSettings } from './state.js';
 import * as storage from './storage.js';
+import * as profile from './profile.js';
 import * as sound from './sound.js';
 import { apply as applySettings } from './settings.js';
 import { $, openOverlay, closeOverlay, confirm, dialog, toast, escapeHtml } from './ui.js';
@@ -41,6 +42,7 @@ export function openSlots(m) {
 /** いまのゲームを記録 n に保存する（修行の自動保存などで使う） */
 export function writeSlot(n) {
   if (!n) return false;
+  profile.save();
   return storage.save('slot' + n, { version: SAVE_VERSION, savedAt: Date.now(), state: deepCopy(S.game) });
 }
 
@@ -90,7 +92,7 @@ async function doLoad(n, d) {
   sound.se('select');
   const inGame = $('#screen-novel').classList.contains('active');
   if (inGame && !(await confirm(`記録 ${n} をロードしますか？\n今の進み具合は消えます。`))) return;
-  S.game = upgrade(deepCopy(d.state));
+  S.game = profile.bind(upgrade(deepCopy(d.state)));
   S.slot = n;
   closeOverlay('slots');
   closeOverlay('menu');
@@ -103,7 +105,7 @@ async function doTrain(n, d) {
     toast('空きの枠です');
     return;
   }
-  S.game = upgrade(deepCopy(d.state));
+  S.game = profile.bind(upgrade(deepCopy(d.state)));
   S.slot = n;
   closeOverlay('slots');
   onTrain(n);
@@ -139,14 +141,15 @@ function fromBase64(b64) {
 function openExport() {
   sound.se('select');
   const payload = {
-    v: 1,
+    v: 2,
     slots: SLOTS.map((n) => readSlot(n)),
+    profile: profile.get(), // 全セーブ共通の強さ
     read: [...system.read],
     settings: system.settings,
   };
   const text = EXPORT_PREFIX + toBase64(JSON.stringify(payload));
   $('#transfer-head').textContent = '書き出し';
-  $('#transfer-lead').textContent = 'セーブ3枠をまとめた文字列です。コピーして、メモなどに保存しておいてください。';
+  $('#transfer-lead').textContent = 'セーブ3枠と、強さ（刻印Lvなど）をまとめた文字列です。コピーして、メモなどに保存しておいてください。';
   const ta = $('#transfer-text');
   ta.value = text;
   ta.readOnly = true;
@@ -194,6 +197,8 @@ function openImport() {
       if (d && d.state) storage.save('slot' + n, d);
       else storage.remove('slot' + n);
     });
+    // 強さ：書き出しに入っていればそれを使い、古い書き出しなら読み込んだセーブから作り直す
+    profile.replace(payload.profile || null);
     if (Array.isArray(payload.read)) setReadAll(payload.read);
     if (payload.settings) {
       Object.assign(system.settings, payload.settings);

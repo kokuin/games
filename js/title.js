@@ -6,6 +6,7 @@ import * as names from './names.js';
 import * as novel from './novel.js';
 import * as save from './save.js';
 import * as settings from './settings.js';
+import * as profile from './profile.js';
 import { $, showScreen, dialog } from './ui.js';
 
 export function init() {
@@ -19,7 +20,8 @@ export function init() {
 
   document.querySelector('[data-act="new"]').addEventListener('click', () => {
     sound.se('select');
-    S.game = newGame();
+    // 強さ（刻印Lvなど）は全セーブ共通。はじめからでも引き継がれる
+    S.game = profile.bind(newGame());
     S.slot = null;
     names.open({
       onDone: () => novel.startNew(),

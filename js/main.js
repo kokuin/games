@@ -15,11 +15,13 @@ import * as growth from './growth.js';
 import * as training from './training.js';
 import * as battle from './battle.js';
 import * as pwa from './pwa.js';
+import * as profile from './profile.js';
 import { S } from './state.js';
 import { $, closeOverlay, openOverlay, confirm, toast } from './ui.js';
 
 async function boot() {
   pwa.init();
+  profile.load(); // 全セーブ共通の強さ（はじめての起動では、今あるセーブから作る）
   atmosphere.init();
   settings.init();
   names.init();
