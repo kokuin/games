@@ -28,7 +28,7 @@ export async function fetchJson(path) {
   return res.json();
 }
 
-const SIMPLE = ['bg', 'bgm', 'se', 'jump', 'save', 'dead', 'end', 'wait', 'fx', 'chapter', 'train', 'ending'];
+const SIMPLE = ['bg', 'bgm', 'se', 'jump', 'save', 'dead', 'end', 'wait', 'fx', 'chapter', 'train', 'ending', 'speed'];
 
 export function parse(text, file) {
   const lines = text.replace(/^﻿/, '').replace(/\r/g, '').split('\n');
@@ -172,6 +172,7 @@ export function validate({ deadIds, endingIds = [], quizNames, enemyExists, bgNa
       if (c.type === 'se' && !seNames.includes(c.arg)) bad(`効果音「${c.arg}」はありません`);
       if (c.type === 'fx' && !fxNames.includes(c.arg)) bad(`演出「${c.arg}」はありません`);
       if (c.type === 'wait' && !isNum(c.arg)) bad('@wait のあとはミリ秒の数字です');
+      if (c.type === 'speed' && !['slow', 'normal'].includes(c.arg)) bad('@speed のあとは slow か normal です');
       if (c.type === 'end' && c.next && !has(c.next)) bad(`次の章の場面「${c.next}」がありません`);
       if (c.type === 'ending' && !endingIds.includes(c.arg)) bad(`エンディング「${c.arg}」が data/endings.json の endings にありません`);
       if (c.type === 'exam') {

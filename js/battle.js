@@ -161,6 +161,7 @@ export async function run(id, opts = {}) {
   if (enemy.bgm) sound.bgm(enemy.bgm);
   view.setup(enemy, st, g);
   showScreen('battle');
+  if (enemy.boss && !opts.mock) await view.bossCutin(enemy);
   sound.se((enemy.look === 'rival' || enemy.look === 'haibara') ? 'impact' : 'ghoul');
   await say(enemy.intro || `${enemy.name}が現れた。`, '');
   const intro = line(enemy.taunts, 'intro', {});
@@ -281,6 +282,14 @@ export async function run(id, opts = {}) {
       st.streak++;
       await say(`${SYSTEMS[target].name}の紋が砕かれた！　${dmg}のダメージ`, '');
       if (st.php <= 0) return finish('lose');
+      // ボスは、砕いた紋の力を喰らって、受けさせたダメージの分だけ体力を回復する（balance.json の bossHealRate）
+      const heal = enemy.boss ? Math.min(enemy.hp - st.ehp, Math.round(dmg * (B().bossHealRate ?? 0))) : 0;
+      if (heal > 0) {
+        st.ehp += heal;
+        view.healEnemy(heal);
+        view.update(st, g);
+        await say(`${enemy.name}は、砕いた紋の力を喰らった……　体力が ${heal} 回復した`, '');
+      }
     }
   }
 

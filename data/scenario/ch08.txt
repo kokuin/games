@@ -219,6 +219,7 @@
 @jump ch08_dark
 
 @scene ch08_dark
+@speed slow
 @bgm stop
 ナレーション：{主人公}は、灰原の手をとった。
 @se forget
@@ -249,6 +250,7 @@
 @end 闇堕ちエンド「特異点」\n\n――一つを極めた者は、ひとりになった。 -> ch08_08_retry / 門の前にもどる
 
 @scene ch08_08_retry
+@speed normal
 @bg oblivion_gate
 @bgm tension
 ナレーション：……{主人公}は、もう一度、灰原の差し出した手の前に立っていた。

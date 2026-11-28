@@ -74,6 +74,8 @@
     "cursePerOne": 0.02,
     "curseMax": 0.5,
     "_相棒の説明": "相棒（data/partners.json）の得意な系統で攻撃すると「連携」になり、ダメージが partnerRate 倍になる。",
-    "partnerRate": 1.2
+    "partnerRate": 1.2,
+    "_ボス回復の説明": "ボス戦で、防御をまちがえて受けたダメージ × bossHealRate だけ、ボスの体力が回復する（0 にすると回復しない）。",
+    "bossHealRate": 1
   }
 }

@@ -180,3 +180,17 @@
 @media (max-height: 680px) {
   .portrait { width: min(64vw, 260px); bottom: calc(var(--sab) + 130px); }
 }
+
+/* 章題：上下に赤い線がのびる */
+.chapter-card p::before,
+.chapter-card p::after {
+  content: '';
+  display: block;
+  height: 1px;
+  margin: 18px auto;
+  width: 0;
+  background: linear-gradient(90deg, transparent, rgba(230, 50, 80, 0.9), transparent);
+  box-shadow: 0 0 8px rgba(230, 50, 80, 0.7);
+  animation: chapterLine 2.2s ease 0.4s forwards;
+}
+@keyframes chapterLine { to { width: 82%; } }

@@ -135,6 +135,27 @@ export function hitEnemy(dmg, weak) {
   s.classList.add('hurt');
 }
 
+/** ボスが回復したときの表示（緑の数字） */
+export function healEnemy(n) {
+  floatText('+' + n, 'heal');
+  sound.se('rustle');
+}
+
+/** ボス登場のカットイン：名前を大きく出す */
+export async function bossCutin(enemy) {
+  const root = $('#screen-battle');
+  const c = document.createElement('div');
+  c.className = 'bt-cutin';
+  c.innerHTML = `<div class="bt-cutin-band"><small>BOSS</small><b>${escapeHtml(enemy.name)}</b></div>`;
+  root.appendChild(c);
+  sound.se('impact');
+  setTimeout(() => sound.se('kanpa'), 250);
+  await sleep(1900);
+  c.classList.add('out');
+  await sleep(400);
+  c.remove();
+}
+
 export function hitPlayer(dmg) {
   floatText('-' + dmg, 'me');
 }

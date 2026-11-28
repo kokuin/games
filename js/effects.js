@@ -37,7 +37,7 @@ export function setBg(name, instant = false) {
   }, 450);
 }
 
-export const FX_NAMES = ['flash', 'redflash', 'shake', 'kokuin', 'forget'];
+export const FX_NAMES = ['flash', 'redflash', 'shake', 'kokuin', 'forget', 'quake', 'blackout'];
 
 /**
  * 忘却の演出：以前は正解していた問題を間違えたとき。
@@ -100,6 +100,24 @@ export function fx(name) {
     case 'forget':
       forget();
       break;
+    case 'quake': {
+      // 大きく長い揺れ（最終決戦の段階の切りかわりなど）
+      const app = document.getElementById('app');
+      app.classList.remove('quake');
+      void app.offsetWidth;
+      app.classList.add('quake');
+      flash('red');
+      setTimeout(() => app.classList.remove('quake'), 1600);
+      break;
+    }
+    case 'blackout': {
+      // 一瞬、真っ暗になってから戻る
+      const d = document.createElement('div');
+      d.className = 'fx-blackout';
+      layer.appendChild(d);
+      setTimeout(() => d.remove(), 1800);
+      break;
+    }
     default:
       console.warn('知らない演出です:', name);
   }

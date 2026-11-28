@@ -250,6 +250,7 @@
 @jump ch04_09
 
 @scene ch04_08_hollow
+@speed slow
 @flag カナメ虚ろ=1
 @bgm stop
 ナレーション：光は、とうとう、夜空のむこうへ消えていった。
@@ -264,6 +265,7 @@
 @jump ch04_09
 
 @scene ch04_09
+@speed normal
 @bg infirmary
 @bgm calm
 ナレーション：翌朝。刻印院の医務室に、白い光が差しこんでいた。

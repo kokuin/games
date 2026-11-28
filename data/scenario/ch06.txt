@@ -421,6 +421,7 @@
 @jump ch06_kh04
 
 @scene ch06_kh05_saved
+@speed slow
 @flag カナメ生存=1 カナメ虚ろ=0 カナメ+1
 @fx flash
 @se awaken
@@ -572,6 +573,7 @@
 # ============================================
 
 @scene ch06_m01
+@speed normal
 @bg black
 @se rustle
 ナレーション：書架の奥の道は、どれも同じ場所へつながっていた。

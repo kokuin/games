@@ -239,3 +239,21 @@ button {
   font-size: 15px;
   animation: fadeIn 0.4s ease;
 }
+
+/* 大きく長い揺れ（@fx quake） */
+.quake { animation: quake 1.5s cubic-bezier(.36, .07, .19, .97); }
+@keyframes quake {
+  0%, 100% { transform: translate(0, 0); }
+  8% { transform: translate(-12px, 6px) rotate(-0.6deg); }
+  16% { transform: translate(11px, -7px) rotate(0.5deg); }
+  24% { transform: translate(-10px, -5px); }
+  32% { transform: translate(9px, 7px) rotate(-0.4deg); }
+  44% { transform: translate(-7px, 3px); }
+  56% { transform: translate(6px, -4px); }
+  70% { transform: translate(-4px, 2px); }
+  84% { transform: translate(2px, -1px); }
+}
+/* 一瞬の暗転（@fx blackout） */
+.fx-blackout { position: absolute; inset: 0; z-index: 34; background: #000; pointer-events: none; animation: blackout 1.8s ease both; }
+@keyframes blackout { 0% { opacity: 0; } 25% { opacity: 1; } 65% { opacity: 1; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .quake { animation: none; } }

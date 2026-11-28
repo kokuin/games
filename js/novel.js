@@ -84,6 +84,7 @@ function begin() {
   el.next.classList.remove('show');
   el.box.classList.remove('hidden');
   portrait.hide();
+  speedRate = 1;
   showScreen('novel');
   const my = token;
   run(my).catch((e) => {
@@ -111,6 +112,8 @@ function setSkip(on) {
 }
 
 // ----- 進行 -----
+
+let speedRate = 1; // @speed slow のとき大きくなる
 
 const AUTO_AFTER = ['save', 'chapter', 'choice', 'battle', 'quiz', 'exam', 'train', 'ending'];
 
@@ -268,6 +271,10 @@ async function exec(c, g, my) {
       await showChapter(fill(lines.join('\n')), my);
       return;
     }
+    case 'speed':
+      // 文字の出る速さ。slow で大事な場面をゆっくり見せる（normal でもどる）
+      speedRate = c.arg === 'slow' ? 2.6 : 1;
+      return;
     case 'ending': {
       // エンディングを見たことを記録する（全セーブ共通）
       g.endingsSeen ||= [];
@@ -349,7 +356,7 @@ function showText(c, my) {
       el.text.textContent += ch;
       if (!/[\s、。…！？「」『』（）]/.test(ch)) sound.se('type');
       if (i >= chars.length) return finish();
-      let d = charDelay();
+      let d = charDelay() * speedRate;
       if ('。！？'.includes(ch)) d *= 6;
       else if ('、…―'.includes(ch)) d *= 2.5;
       timer = setTimeout(tick, d);
