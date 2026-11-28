@@ -27,6 +27,8 @@ const PRESETS = {
   blank_room:       { fog: [210, 205, 195], fogA: 0.12, part: [240, 238, 230], partN: 30, sigil: 0 },
   greenhouse:       { fog: [80, 150, 100], fogA: 0.14, part: [200, 240, 200], partN: 34, sigil: 0 },
   lethe_stacks:     { fog: [140, 30, 70], fogA: 0.2, part: [255, 120, 140], partN: 50, sigil: 0.3, sigilY: 0.6 },
+  volcano:          { fog: [150, 120, 110], fogA: 0.18, part: [200, 190, 185], partN: 40, sigil: 0 },
+  mirror_hall:      { fog: [150, 170, 210], fogA: 0.1, part: [230, 240, 255], partN: 36, sigil: 0 },
 };
 
 const MAX_PART = 80;

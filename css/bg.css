@@ -414,3 +414,44 @@
   opacity: 0.7;
   animation: globeSpin 90s linear infinite;
 }
+
+/* ===== 第7章 ===== */
+/* 火山の島：灰色の空、カルデラのふち、火口の赤い光 */
+.bg-volcano {
+  background:
+    radial-gradient(ellipse 30% 14% at 70% 40%, rgba(255, 90, 40, 0.35), transparent 70%),
+    linear-gradient(180deg, #1b1a1e 0%, #2a2628 40%, #3a2420 58%, #120c0b 100%);
+}
+.bg-volcano::before { /* カルデラのふち（山の稜線） */
+  left: -10%; right: -10%; top: 36%; height: 30%;
+  background: linear-gradient(180deg, #2b211f, #140e0d);
+  clip-path: polygon(0 70%, 12% 40%, 26% 52%, 40% 28%, 52% 36%, 62% 12%, 70% 8%, 78% 14%, 88% 34%, 100% 46%, 100% 100%, 0 100%);
+}
+.bg-volcano::after { /* 火口からのぼる煙 */
+  left: 62%; top: 4%; width: 90px; height: 160px;
+  background: radial-gradient(ellipse 50% 60% at 50% 70%, rgba(150, 140, 140, 0.25), transparent 70%);
+  filter: blur(6px);
+  animation: smokeRise 8s ease-in-out infinite;
+}
+@keyframes smokeRise { 50% { transform: translateY(-14px) scaleX(1.2); opacity: 0.7; } }
+
+/* 鏡の回廊：どこまでも続く鏡の枠 */
+.bg-mirror_hall {
+  background:
+    radial-gradient(ellipse 40% 60% at 50% 50%, rgba(190, 210, 240, 0.12), transparent 70%),
+    linear-gradient(180deg, #07080d 0%, #10131c 50%, #06070b 100%);
+}
+.bg-mirror_hall::before { /* 奥へ続く鏡の枠（入れ子の四角） */
+  left: 50%; top: 46%; width: 60px; height: 90px;
+  margin: -45px 0 0 -30px;
+  border: 1px solid rgba(200, 215, 240, 0.35);
+  box-shadow:
+    0 0 0 26px #0c0f16, 0 0 0 27px rgba(200, 215, 240, 0.25),
+    0 0 0 60px #0c0f16, 0 0 0 61px rgba(200, 215, 240, 0.18),
+    0 0 0 100px #0c0f16, 0 0 0 101px rgba(200, 215, 240, 0.12),
+    0 0 0 150px #0c0f16, 0 0 0 151px rgba(200, 215, 240, 0.08);
+}
+.bg-mirror_hall::after { /* 鏡の光のすじ */
+  inset: 0;
+  background: linear-gradient(115deg, transparent 30%, rgba(220, 235, 255, 0.08) 38%, transparent 46%, transparent 60%, rgba(220, 235, 255, 0.06) 66%, transparent 72%);
+}
