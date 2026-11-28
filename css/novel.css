@@ -151,3 +151,32 @@
   animation: chapterIn 2.8s ease both;
 }
 @keyframes chapterIn { 0% { opacity: 0; letter-spacing: 0.6em; filter: blur(6px); } 40% { opacity: 1; letter-spacing: 0.25em; filter: blur(0); } }
+
+/* 人物の絵（立ち絵）。話している人物の絵を、メッセージ枠の上に出す */
+.portrait {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--sab) + 150px);
+  z-index: 2;
+  width: min(78vw, 340px);
+  aspect-ratio: 2 / 3;
+  transform: translateX(-50%) translateY(10px);
+  opacity: 0;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+  pointer-events: none;
+}
+.portrait.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+.portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-user-select: none;
+  user-select: none;
+  /* ふちと下側を闇にとかして、背景とメッセージ枠になじませる */
+  -webkit-mask-image: radial-gradient(ellipse 60% 55% at 50% 42%, #000 55%, transparent 100%);
+  mask-image: radial-gradient(ellipse 60% 55% at 50% 42%, #000 55%, transparent 100%);
+}
+@media (max-height: 680px) {
+  .portrait { width: min(64vw, 260px); bottom: calc(var(--sab) + 130px); }
+}

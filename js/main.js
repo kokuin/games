@@ -16,6 +16,7 @@ import * as training from './training.js';
 import * as battle from './battle.js';
 import * as pwa from './pwa.js';
 import * as profile from './profile.js';
+import * as portrait from './portrait.js';
 import { S } from './state.js';
 import { $, closeOverlay, openOverlay, confirm, toast } from './ui.js';
 
@@ -39,7 +40,7 @@ async function boot() {
     return;
   }
   try {
-    await Promise.all([sc.loadAll(), questions.loadAll(), dead.loadAll(), growth.loadBalance(), battle.loadAll()]);
+    await Promise.all([sc.loadAll(), questions.loadAll(), dead.loadAll(), growth.loadBalance(), battle.loadAll(), portrait.loadAll()]);
   } catch (e) {
     console.error(e);
     title.loadFailed('データの読み込みに失敗しました：' + e.message);

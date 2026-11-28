@@ -1,0 +1,10 @@
+{
+  "_説明": "人物の絵。portraits は「物語ファイルの話者の名前」と「絵」の組み合わせで、その人物が話しているあいだ、メッセージ枠の上に絵が出る。ライバルは {ライバル} と書く。hero は主人公の絵（修行の画面に出す）。絵は assets/characters/ に置く（依頼者が生成AIで作った画像を軽くしたもの）。",
+  "portraits": {
+    "レイ": "assets/characters/rei.webp",
+    "九条カナメ": "assets/characters/kaname.webp",
+    "白石シオリ": "assets/characters/shiori.webp",
+    "{ライバル}": "assets/characters/rival.webp"
+  },
+  "hero": "assets/characters/hero.webp"
+}

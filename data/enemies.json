@@ -128,7 +128,8 @@
       "recLv": 4,
       "taunts": "rival_exam",
       "intro": "試験場の中央で、{ライバル}が五色の紋をまとった右腕をかまえた。手加減する気は、まるでないらしい。",
-      "bgm": "tension"
+      "bgm": "tension",
+      "image": "assets/characters/rival.webp"
     },
     {
       "id": "matsuri",
@@ -585,7 +586,8 @@
       "boss": false,
       "taunts": "rival",
       "intro": "{ライバル}が、刻印の浮かぶ右腕をかまえた。弱点の見えない、五色の紋。",
-      "bgm": "tension"
+      "bgm": "tension",
+      "image": "assets/characters/rival.webp"
     }
   ]
 }

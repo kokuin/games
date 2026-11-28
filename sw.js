@@ -3,9 +3,14 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = 'aba4009505';
+const VERSION = 'eb89f61444';
 const FILES = [
   "./",
+  "./assets/characters/hero.webp",
+  "./assets/characters/kaname.webp",
+  "./assets/characters/rei.webp",
+  "./assets/characters/rival.webp",
+  "./assets/characters/shiori.webp",
   "./assets/enemies/e01.webp",
   "./assets/enemies/e02.webp",
   "./assets/enemies/e03.webp",
@@ -48,6 +53,7 @@ const FILES = [
   "./css/screens.css",
   "./css/training.css",
   "./data/balance.json",
+  "./data/characters.json",
   "./data/endings.json",
   "./data/enemies.json",
   "./data/partners.json",
@@ -168,6 +174,7 @@ const FILES = [
   "./js/main.js",
   "./js/names.js",
   "./js/novel.js",
+  "./js/portrait.js",
   "./js/profile.js",
   "./js/pwa.js",
   "./js/questions.js",

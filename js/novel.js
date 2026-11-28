@@ -11,6 +11,7 @@ import * as growth from './growth.js';
 import * as Q from './questions.js';
 import * as exam from './exam.js';
 import * as profile from './profile.js';
+import * as portrait from './portrait.js';
 import { charDelay } from './settings.js';
 import { $, showScreen, sleep, anyOverlayOpen, openOverlay, toast, escapeHtml, armAfter } from './ui.js';
 
@@ -81,6 +82,7 @@ function begin() {
   el.text.textContent = '';
   el.next.classList.remove('show');
   el.box.classList.remove('hidden');
+  portrait.hide();
   showScreen('novel');
   const my = token;
   run(my).catch((e) => {
@@ -309,6 +311,7 @@ function showText(c, my) {
     toast('未読の文章で止まりました');
   }
 
+  portrait.show(c.speaker); // 話している人物の絵（data/characters.json）
   el.name.textContent = name;
   el.text.className = 'msg-text' + (c.system ? ' system' : name ? '' : ' narr');
   el.text.textContent = '';

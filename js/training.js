@@ -2,6 +2,7 @@
 // 出すのは親が確認した（checked: true）問題だけ。
 import { S, SYSTEMS, SYSTEM_KEYS, fullName } from './state.js';
 import * as sound from './sound.js';
+import * as portrait from './portrait.js';
 import * as effects from './effects.js';
 import * as growth from './growth.js';
 import * as Q from './questions.js';
@@ -54,6 +55,7 @@ function home() {
   }).join('');
   const curses = cursedPool();
   view().innerHTML =
+    (portrait.heroImage() ? `<div class="tr-hero-art" style="background-image:url('${portrait.heroImage()}')"></div>` : '') +
     `<h2 class="screen-head">修行</h2>` +
     `<p class="tr-sub">${escapeHtml(fullName(g, 'hero'))}の刻印　｜　基礎力 Lv ${base}</p>` +
     `<div class="tr-list">${rows}</div>` +
