@@ -225,3 +225,19 @@
 /* 相棒と連携できる系統のボタン */
 .bt-sys .btn.link { box-shadow: inset 0 0 0 1px rgba(255, 220, 150, 0.35), 0 0 10px rgba(255, 200, 120, 0.18); }
 .bt-sys .btn.link small { color: #f0d9a8; }
+
+/* 灰原：長いコートの人影。片腕だけに、太い詠唱の紋の青白い光 */
+.bt-sprite.haibara {
+  width: 116px;
+  height: 196px;
+  border-radius: 50% 50% 22% 22% / 30% 30% 70% 70%;
+  background: radial-gradient(ellipse at 50% 18%, #07070c 0 15%, transparent 16%),
+              radial-gradient(ellipse at 50% 68%, #07070c 0 42%, rgba(120, 150, 220, 0.3) 56%, transparent 63%),
+              linear-gradient(100deg, transparent 12%, rgba(140, 190, 255, 0.85) 14% 17%, transparent 19%) 0 55% / 100% 30% no-repeat;
+  filter: drop-shadow(0 0 16px rgba(120, 170, 255, 0.55));
+  animation: shadeSway 4.5s ease-in-out infinite;
+}
+.bt-sprite.haibara .eye { top: 16%; width: 12px; height: 3px; background: #cfe0ff; box-shadow: 0 0 8px #8fb8ff; }
+.bt-sprite.haibara .eye.l { left: 33%; }
+.bt-sprite.haibara .eye.r { right: 33%; }
+.bt-sprite.haibara .mouth { display: none; }

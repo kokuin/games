@@ -261,8 +261,15 @@ async function exec(c, g, my) {
       await showChapter(fill(lines.join('\n')), my);
       return;
     }
+    case 'ending': {
+      // エンディングを見たことを記録する（全セーブ共通）
+      g.endingsSeen ||= [];
+      if (!g.endingsSeen.includes(c.arg)) g.endingsSeen.push(c.arg);
+      profile.save();
+      break;
+    }
     case 'end': {
-      const next = await showEnd(c.arg || '（つづく）', c.next, my);
+      const next = await showEnd(c.arg || '（つづく）', c.next, my, c.label);
       if (next) return { goto: next };
       return 'stop';
     }
@@ -397,6 +404,8 @@ function flagValue(name) {
   if (name === '特異') return g.tokui ? SYSTEMS[g.tokui].name : '';
   if (name === '基礎力') return growth.baseLevel(g);
   if (name === '呪い') return (g.curses || []).length;
+  // 特異差：特異系統のLv − 基礎力（いちばん低いLv）。闇堕ちの判定に使う
+  if (name === '特異差') return g.tokui ? g.stats[g.tokui].lv - growth.baseLevel(g) : 0;
   for (const k of Object.keys(SYSTEMS)) {
     if (name === SYSTEMS[k].name + 'Lv' || name === SYSTEMS[k].subject + 'Lv') return g.stats[k].lv;
   }
@@ -503,12 +512,13 @@ function retryFromBarrier() {
  * 章の終わりの画面。next（次の章の最初の場面）があれば「次の章へ進む」を出し、
  * 押されたら next を返す。タイトルへ戻るときは null。
  */
-function showEnd(text, next, my) {
+function showEnd(text, next, my, label = null) {
   sound.bgm('stop');
   effects.setBg('black');
   $('#end-text').textContent = fill(text).replaceAll('\\n', '\n');
   const nextBtn = document.querySelector('[data-act="end-next"]');
   nextBtn.hidden = !next;
+  nextBtn.textContent = label || '次の章へ進む';
   showScreen('end');
   return new Promise((resolve) => {
     const btn = document.querySelector('[data-act="end-title"]');

@@ -1,4 +1,4 @@
-// 全セーブ共通の「強さ」：5系統の刻印Lvと経験値、問題ごとの解答の記録、忘却の呪い、死亡図鑑。
+// 全セーブ共通の「強さ」：5系統の刻印Lvと経験値、問題ごとの解答の記録、忘却の呪い、死亡図鑑、見たエンディング。
 // どのセーブ枠で遊んでも、はじめからでも、強くなった分はここに残って引き継がれる。
 // 物語の進み具合・フラグ・名前・特異は、これまでどおりセーブ枠ごと。
 import * as storage from './storage.js';
@@ -6,14 +6,14 @@ import { SYSTEM_KEYS } from './state.js';
 
 const KEY = 'profile';
 const SLOTS = [1, 2, 3];
-export const SHARED = ['stats', 'history', 'curses', 'deathBook'];
+export const SHARED = ['stats', 'history', 'curses', 'deathBook', 'endingsSeen'];
 
 let prof = null;
 
 function empty() {
   const stats = {};
   for (const k of SYSTEM_KEYS) stats[k] = { lv: 1, exp: 0 };
-  return { version: 1, stats, history: {}, curses: [], deathBook: {} };
+  return { version: 1, stats, history: {}, curses: [], deathBook: {}, endingsSeen: [] };
 }
 
 function normalize(p) {
@@ -24,6 +24,7 @@ function normalize(p) {
   p.history ||= {};
   p.curses ||= [];
   p.deathBook ||= {};
+  p.endingsSeen ||= [];
   return p;
 }
 
@@ -53,6 +54,7 @@ export function fromStates(states) {
       };
     }
     for (const [id, n] of Object.entries(st.deathBook || {})) p.deathBook[id] = Math.max(p.deathBook[id] || 0, n);
+    for (const id of st.endingsSeen || []) if (!p.endingsSeen.includes(id)) p.endingsSeen.push(id);
   }
   if (list.length) {
     const top = [...list].sort((a, b) => totalLv(b) - totalLv(a))[0];

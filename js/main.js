@@ -47,6 +47,7 @@ async function boot() {
   }
   sc.validate({
     deadIds: dead.ids(),
+    endingIds: dead.endingIds(),
     quizNames: quiz.exists,
     enemyExists: battle.has,
     bgNames: effects.BG_NAMES,

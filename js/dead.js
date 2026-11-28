@@ -20,6 +20,10 @@ export async function loadAll() {
   }
 }
 
+export function endingIds() {
+  return endings.map((e) => e.id);
+}
+
 export function ids() {
   return list.map((d) => d.id);
 }

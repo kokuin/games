@@ -161,7 +161,7 @@ export async function run(id, opts = {}) {
   if (enemy.bgm) sound.bgm(enemy.bgm);
   view.setup(enemy, st, g);
   showScreen('battle');
-  sound.se(enemy.look === 'rival' ? 'impact' : 'ghoul');
+  sound.se((enemy.look === 'rival' || enemy.look === 'haibara') ? 'impact' : 'ghoul');
   await say(enemy.intro || `${enemy.name}が現れた。`, '');
   const intro = line(enemy.taunts, 'intro', {});
   if (intro) await say(intro);

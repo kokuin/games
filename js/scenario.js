@@ -28,7 +28,7 @@ export async function fetchJson(path) {
   return res.json();
 }
 
-const SIMPLE = ['bg', 'bgm', 'se', 'jump', 'save', 'dead', 'end', 'wait', 'fx', 'chapter', 'train'];
+const SIMPLE = ['bg', 'bgm', 'se', 'jump', 'save', 'dead', 'end', 'wait', 'fx', 'chapter', 'train', 'ending'];
 
 export function parse(text, file) {
   const lines = text.replace(/^﻿/, '').replace(/\r/g, '').split('\n');
@@ -71,9 +71,9 @@ export function parse(text, file) {
       if (SIMPLE.includes(cmd)) {
         if (!arg && cmd !== 'end' && cmd !== 'train') err(ln, `@${cmd} のあとに名前や数字が必要です`);
         if (cmd === 'end') {
-          // @end 表示する文 -> 次の章の最初の場面（省略可）
-          const mm = arg.match(/^(.*?)\s*(?:->|→)\s*(\S+)$/);
-          cur.cmds.push({ type: 'end', arg: mm ? mm[1] : arg, next: mm ? mm[2] : null, ln });
+          // @end 表示する文 -> 次の場面（省略可） / ボタンの文字（省略可。書かなければ「次の章へ進む」）
+          const mm = arg.match(/^(.*?)\s*(?:->|→)\s*(\S+)(?:\s*[\/／]\s*(.+))?$/);
+          cur.cmds.push({ type: 'end', arg: mm ? mm[1] : arg, next: mm ? mm[2] : null, label: mm && mm[3] ? mm[3].trim() : null, ln });
         } else {
           cur.cmds.push({ type: cmd, arg, ln });
         }
@@ -157,7 +157,7 @@ export function isNum(s) {
 }
 
 /** 読み込んだあとで、飛び先などが正しいかを確かめる */
-export function validate({ deadIds, quizNames, enemyExists, bgNames, bgmNames, seNames, fxNames }) {
+export function validate({ deadIds, endingIds = [], quizNames, enemyExists, bgNames, bgmNames, seNames, fxNames }) {
   const has = (t) => !!data.scenes[t] || deadIds.includes(t);
   for (const sc of Object.values(data.scenes)) {
     const where = (c) => `${sc.file} ${c.ln}行目：`;
@@ -173,6 +173,7 @@ export function validate({ deadIds, quizNames, enemyExists, bgNames, bgmNames, s
       if (c.type === 'fx' && !fxNames.includes(c.arg)) bad(`演出「${c.arg}」はありません`);
       if (c.type === 'wait' && !isNum(c.arg)) bad('@wait のあとはミリ秒の数字です');
       if (c.type === 'end' && c.next && !has(c.next)) bad(`次の章の場面「${c.next}」がありません`);
+      if (c.type === 'ending' && !endingIds.includes(c.arg)) bad(`エンディング「${c.arg}」が data/endings.json の endings にありません`);
       if (c.type === 'exam') {
         if (!has(c.ok)) bad(`飛び先「${c.ok}」がありません`);
         if (!has(c.ng)) bad(`飛び先「${c.ng}」がありません`);

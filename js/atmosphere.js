@@ -29,6 +29,7 @@ const PRESETS = {
   lethe_stacks:     { fog: [140, 30, 70], fogA: 0.2, part: [255, 120, 140], partN: 50, sigil: 0.3, sigilY: 0.6 },
   volcano:          { fog: [150, 120, 110], fogA: 0.18, part: [200, 190, 185], partN: 40, sigil: 0 },
   mirror_hall:      { fog: [150, 170, 210], fogA: 0.1, part: [230, 240, 255], partN: 36, sigil: 0 },
+  oblivion_gate:    { fog: [90, 80, 130], fogA: 0.22, part: [220, 215, 240], partN: 44, sigil: 0.25, sigilY: 0.45 },
 };
 
 const MAX_PART = 80;
