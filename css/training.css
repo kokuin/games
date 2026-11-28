@@ -67,6 +67,7 @@
 
 /* 問題の結果欄に足すもの */
 .q-gain { margin-top: 6px; font-size: 17px; font-weight: bold; }
+.q-gain-note { display: block; margin-top: 2px; font-size: 12px; font-weight: normal; color: var(--muted); }
 .q-levelup {
   margin-top: 4px;
   font-family: var(--serif);

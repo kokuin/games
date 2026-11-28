@@ -16,11 +16,42 @@ export function expToNext(lv) {
   return base + step * (lv - 1);
 }
 
-/** 正解したときにもらえる経験値 */
+/** 正解したときにもらえる経験値（減らす前） */
 export function expFor(g, q) {
   const e = balance.exp;
   const v = e['level' + q.level] ?? e.level1;
   return Math.round(v * (g.tokui === q.subject ? e.tokuiRate : 1));
+}
+
+const DAY = 24 * 60 * 60 * 1000;
+
+/**
+ * 正解したときの経験値と、減ったときの理由。
+ * r は record() の結果（prevOk：これまでの正解回数、prevOkAt：最後に正解した時刻、lifted：呪いが解けた）。
+ * 覚えた問題（日をあけずにくり返し正解）や、Lvに対して簡単すぎる問題は少なくなる。呪いを解いたときは満額。
+ */
+export function expGain(g, q, r) {
+  const e = balance.exp;
+  const full = expFor(g, q);
+  if (r.lifted) return { exp: full, note: '' };
+  let rate = 1;
+  const notes = [];
+  const rates = e.repeatRates || [1];
+  const fresh = !r.prevOkAt || Date.now() - r.prevOkAt >= (e.freshDays ?? 3) * DAY;
+  if (r.prevOk > 0 && !fresh) {
+    const k = rates[Math.min(r.prevOk, rates.length - 1)] ?? 1;
+    if (k < 1) { rate *= k; notes.push('覚えた問題'); }
+  }
+  const lv = g.stats[q.subject].lv;
+  for (const rule of e.easy || []) {
+    if (lv >= rule.minLv && (q.level || 1) === rule.level && rule.rate < 1) {
+      rate *= rule.rate;
+      notes.push('Lvに対して簡単');
+      break;
+    }
+  }
+  if (rate >= 1) return { exp: full, note: '' };
+  return { exp: Math.max(1, Math.round(full * rate)), note: notes.join('・') + '：' + (rate >= 0.1 ? Math.round(rate * 10) + '割' : 'ごく少し') };
 }
 
 /** 経験値を足して、Lvを上げる。{ gained, before, after } を返す */
@@ -56,7 +87,9 @@ export function record(g, q, ok) {
   g.curses ||= [];
   const h = (g.history[q.id] ||= { ok: 0, ng: 0 });
   const forgotten = !ok && h.ok > 0;
-  if (ok) h.ok++;
+  const prevOk = h.ok;
+  const prevOkAt = h.okAt || 0;
+  if (ok) { h.ok++; h.okAt = Date.now(); }
   else h.ng++;
   h.last = ok ? 1 : 0;
 
@@ -70,5 +103,5 @@ export function record(g, q, ok) {
     g.curses.push(q.id);
     cursed = true;
   }
-  return { forgotten, cursed, lifted };
+  return { forgotten, cursed, lifted, prevOk, prevOkAt };
 }

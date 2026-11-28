@@ -23,10 +23,11 @@ export function process(g, q, ok, tally) {
   tally.total++;
   if (ok) {
     tally.ok++;
-    const e = growth.expFor(g, q);
+    const { exp: e, note } = growth.expGain(g, q, r);
     const lv = growth.addExp(g, q.subject, e);
     tally.exp[q.subject] = (tally.exp[q.subject] || 0) + e;
-    html += `<p class="q-gain c-${q.subject}">＋${e} 経験値${g.tokui === q.subject ? '（特異）' : ''}</p>`;
+    html += `<p class="q-gain c-${q.subject}">＋${e} 経験値${g.tokui === q.subject ? '（特異）' : ''}` +
+      (note ? `<small class="q-gain-note">${note}</small>` : '') + `</p>`;
     if (lv.after > lv.before) {
       tally.ups.push({ s: q.subject, lv: lv.after });
       html += `<p class="q-levelup c-${q.subject}">刻印Lv UP！　${name} Lv ${lv.after}</p>`;
