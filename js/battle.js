@@ -13,8 +13,14 @@ import { openOverlay, closeOverlay, showScreen, sleep } from './ui.js';
 
 const enemies = {};
 const taunts = {};
+let partners = {}; // 相棒（data/partners.json）
 
 export async function loadAll() {
+  try {
+    partners = (await fetchJson('data/partners.json')).partners || {};
+  } catch (e) {
+    console.warn('data/partners.json が読めません', e);
+  }
   const data = await fetchJson('data/enemies.json');
   for (const e of data.enemies) enemies[e.id] = e;
   const names = [...new Set(data.enemies.map((e) => e.taunts).filter(Boolean))];
@@ -67,6 +73,26 @@ function pickQuestion(pool, lv) {
   const q = Q.pickByLevel(rest, lv, growth.balance.difficulty?.bands);
   pool.used.push(q.id);
   return q;
+}
+
+/**
+ * いっしょに戦う相棒（フラグ「相棒」）。修行の模擬戦、相棒がいない場面（フラグ「相棒不在」）、
+ * カナメが虚ろのあいだは連携しない。
+ */
+function activePartner(g, opts) {
+  const f = g.flags || {};
+  const id = f['相棒'];
+  if (!id || opts.mock || Number(f['相棒不在']) >= 1) return null;
+  if (id === 'カナメ' && Number(f['カナメ虚ろ']) >= 1) return null;
+  const p = partners[id];
+  return p ? { id, ...p } : null;
+}
+function partnerLine(p, key) {
+  const list = p[key] || [];
+  if (!list.length) return '';
+  const g = S.game;
+  return list[Math.floor(Math.random() * list.length)]
+    .replaceAll('{主人公}', g.names.hero || '').replaceAll('{ライバル}', g.names.rival || '');
 }
 
 // ----- 煽りセリフ -----
@@ -126,6 +152,9 @@ export async function run(id, opts = {}) {
     streak: 0, // 防御で続けて外した回数（煽りのエスカレート用）
     comboMax: B().comboMax,
   };
+  const partner = activePartner(g, opts);
+  st.partnerSystems = partner ? partner.systems || [] : [];
+  let linked = 0;
   const time = enemy.boss ? (enemy.timeLimit || B().bossTime) : 0;
   const say = (text, speaker = enemy.name) => view.say(text, speaker);
 
@@ -142,6 +171,10 @@ export async function run(id, opts = {}) {
   }
   if (curseBoost > 0) {
     await say(`忘却の呪い（${curses}）が、${enemy.name}に力を与えている……`, '');
+  }
+  if (partner) {
+    await say(partnerLine(partner, 'start'), partner.name);
+    await say(`相棒：${partner.name}　―― ${partner.systems.map((k) => SYSTEMS[k].name).join('・')}で攻めると「連携」になる`, '');
   }
 
   // ボスは戦う前に弱点を宣告する
@@ -187,6 +220,8 @@ export async function run(id, opts = {}) {
       if (weakHit) dmg *= B().weakRate;
       if (s === g.tokui) dmg *= B().tokuiRate;
       if (ougi) dmg *= B().ougiRate;
+      const link = !!partner && st.partnerSystems.includes(s);
+      if (link) dmg *= B().partnerRate || 1.2;
       dmg = Math.max(B().minDamage, Math.round(dmg * dealtRate));
       st.ehp = Math.max(0, st.ehp - dmg);
       st.combo = ougi ? 0 : Math.min(B().comboMax, st.combo + 1);
@@ -195,7 +230,8 @@ export async function run(id, opts = {}) {
       view.hitEnemy(dmg, weakHit);
       view.update(st, g);
       if (weakHit) st.weakKnown = true;
-      await say(`${ougi ? '領域奥義・' : ''}${SYSTEMS[s].name}${stars(q)}が命中！　${dmg}のダメージ${weakHit ? '　――弱点を突いた！' : ''}`, '');
+      if (link && (linked++ === 0 || Math.random() < 0.4)) await say(partnerLine(partner, 'link'), partner.name);
+      await say(`${link ? '連携！　' : ''}${ougi ? '領域奥義・' : ''}${SYSTEMS[s].name}${stars(q)}が命中！　${dmg}のダメージ${weakHit ? '　――弱点を突いた！' : ''}`, '');
     } else {
       st.combo = 0;
       view.update(st, g);
@@ -253,6 +289,7 @@ export async function run(id, opts = {}) {
       const w = line(enemy.taunts, 'win', {});
       if (w) await say(w);
       await say(`${enemy.name}を祓った！`, '');
+      if (partner) await say(partnerLine(partner, 'win'), partner.name);
     } else {
       const l = line(enemy.taunts, 'lose', {});
       if (l) await say(l);

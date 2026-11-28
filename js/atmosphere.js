@@ -25,6 +25,8 @@ const PRESETS = {
   infirmary:        { fog: [180, 170, 190], fogA: 0.06, part: [255, 250, 235], partN: 10, sigil: 0 },
   world_archive:    { fog: [60, 150, 160], fogA: 0.14, part: [170, 235, 240], partN: 44, sigil: 0.2, sigilY: 0.34 },
   blank_room:       { fog: [210, 205, 195], fogA: 0.12, part: [240, 238, 230], partN: 30, sigil: 0 },
+  greenhouse:       { fog: [80, 150, 100], fogA: 0.14, part: [200, 240, 200], partN: 34, sigil: 0 },
+  lethe_stacks:     { fog: [140, 30, 70], fogA: 0.2, part: [255, 120, 140], partN: 50, sigil: 0.3, sigilY: 0.6 },
 };
 
 const MAX_PART = 80;

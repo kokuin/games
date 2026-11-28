@@ -369,3 +369,48 @@
   animation: pagesFloat 9s ease-in-out infinite;
 }
 @keyframes pagesFloat { 50% { transform: translateY(-10px); } }
+
+/* ===== 第6章 ===== */
+/* 生き物の書架：ガラスの温室と、茂る葉 */
+.bg-greenhouse {
+  background:
+    radial-gradient(ellipse 60% 40% at 50% 12%, rgba(160, 220, 170, 0.16), transparent 70%),
+    repeating-linear-gradient(90deg, transparent 0 58px, rgba(170, 220, 190, 0.07) 58px 60px),
+    linear-gradient(180deg, #050d09 0%, #0c1f15 50%, #060a07 100%);
+}
+.bg-greenhouse::before { /* ガラスの天井のはり */
+  left: -10%; right: -10%; top: 0; height: 30%;
+  background: repeating-linear-gradient(120deg, transparent 0 40px, rgba(190, 230, 200, 0.08) 40px 42px),
+              repeating-linear-gradient(60deg, transparent 0 40px, rgba(190, 230, 200, 0.08) 40px 42px);
+}
+.bg-greenhouse::after { /* 茂る葉と赤い花 */
+  left: -5%; right: -5%; bottom: 0; height: 34%;
+  background:
+    radial-gradient(circle at 12% 30%, rgba(190, 30, 50, 0.7) 0 5px, transparent 7px),
+    radial-gradient(circle at 34% 18%, rgba(190, 30, 50, 0.6) 0 4px, transparent 6px),
+    radial-gradient(circle at 66% 26%, rgba(190, 30, 50, 0.7) 0 5px, transparent 7px),
+    radial-gradient(circle at 88% 14%, rgba(190, 30, 50, 0.6) 0 4px, transparent 6px),
+    radial-gradient(ellipse 18% 60% at 10% 100%, #0f3320, transparent 70%),
+    radial-gradient(ellipse 22% 70% at 40% 100%, #0c2a1a, transparent 70%),
+    radial-gradient(ellipse 20% 65% at 72% 100%, #10351f, transparent 70%),
+    radial-gradient(ellipse 18% 60% at 95% 100%, #0c2a1a, transparent 70%);
+}
+
+/* 書架の中心：らせんを描いて続く、終わりのない本棚と赤い月 */
+.bg-lethe_stacks {
+  background:
+    radial-gradient(circle at 50% 18%, rgba(200, 40, 60, 0.55) 0 16px, rgba(160, 20, 50, 0.18) 30px, transparent 80px),
+    radial-gradient(ellipse 50% 60% at 50% 60%, rgba(60, 20, 70, 0.35), transparent 70%),
+    linear-gradient(180deg, #08040c 0%, #140818 50%, #050307 100%);
+}
+.bg-lethe_stacks::before { /* らせんの本棚 */
+  left: 50%; top: 30%; width: 300px; height: 300px;
+  margin-left: -150px;
+  border-radius: 50%;
+  background:
+    repeating-conic-gradient(from 0deg, rgba(70, 40, 60, 0.55) 0 4deg, rgba(20, 10, 20, 0.6) 4deg 7deg);
+  -webkit-mask-image: radial-gradient(circle, transparent 0 28%, #000 30% 46%, transparent 48% 54%, #000 56% 68%, transparent 70%);
+  mask-image: radial-gradient(circle, transparent 0 28%, #000 30% 46%, transparent 48% 54%, #000 56% 68%, transparent 70%);
+  opacity: 0.7;
+  animation: globeSpin 90s linear infinite;
+}

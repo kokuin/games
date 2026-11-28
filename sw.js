@@ -3,7 +3,7 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = '5895a7bc31';
+const VERSION = 'cf6f1bea99';
 const FILES = [
   "./",
   "./assets/enemies/e01.webp",
@@ -40,6 +40,7 @@ const FILES = [
   "./data/balance.json",
   "./data/endings.json",
   "./data/enemies.json",
+  "./data/partners.json",
   "./data/parts.json",
   "./data/questions/eng/hard.json",
   "./data/questions/eng/progressive.json",
@@ -102,16 +103,22 @@ const FILES = [
   "./data/scenario/ch03.txt",
   "./data/scenario/ch04.txt",
   "./data/scenario/ch05.txt",
+  "./data/scenario/ch06.txt",
   "./data/scenario/index.json",
+  "./data/taunts/chinmoku.json",
   "./data/taunts/hakushi.json",
   "./data/taunts/hanten.json",
+  "./data/taunts/kaika.json",
   "./data/taunts/kanpa_oni.json",
+  "./data/taunts/lete_priest.json",
   "./data/taunts/matsuri.json",
   "./data/taunts/mojikui.json",
   "./data/taunts/rival.json",
   "./data/taunts/rival_exam.json",
   "./data/taunts/shade.json",
   "./data/taunts/shimi.json",
+  "./data/taunts/shuchaku.json",
+  "./data/taunts/tenbin.json",
   "./data/taunts/tomi.json",
   "./data/taunts/tsukuyomi.json",
   "./data/taunts/uro.json",

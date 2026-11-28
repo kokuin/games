@@ -63,6 +63,8 @@
     "maxGap": 5,
     "_呪いの説明": "ボス戦では、忘却の呪い1つにつき、ボスの体力と攻撃力が cursePerOne 増える（上限 curseMax）。",
     "cursePerOne": 0.02,
-    "curseMax": 0.5
+    "curseMax": 0.5,
+    "_相棒の説明": "相棒（data/partners.json）の得意な系統で攻撃すると「連携」になり、ダメージが partnerRate 倍になる。",
+    "partnerRate": 1.2
   }
 }
