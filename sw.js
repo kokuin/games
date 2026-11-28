@@ -3,7 +3,7 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = '7e32d9bc26';
+const VERSION = 'd2cbb7e7d6';
 const FILES = [
   "./",
   "./assets/enemies/e01.webp",
@@ -122,6 +122,7 @@ const FILES = [
   "./data/scenario/ch07.txt",
   "./data/scenario/ch08.txt",
   "./data/scenario/ch09.txt",
+  "./data/scenario/ch10.txt",
   "./data/scenario/index.json",
   "./data/taunts/chimeikui.json",
   "./data/taunts/chinmoku.json",
@@ -130,14 +131,17 @@ const FILES = [
   "./data/taunts/hakushi.json",
   "./data/taunts/hanten.json",
   "./data/taunts/houraku.json",
+  "./data/taunts/kachou.json",
   "./data/taunts/kaika.json",
   "./data/taunts/kanpa_oni.json",
+  "./data/taunts/kanrou.json",
   "./data/taunts/kokuyou.json",
   "./data/taunts/lete_priest.json",
   "./data/taunts/matsuri.json",
   "./data/taunts/mojikui.json",
   "./data/taunts/rival.json",
   "./data/taunts/rival_exam.json",
+  "./data/taunts/seidou.json",
   "./data/taunts/shade.json",
   "./data/taunts/shimi.json",
   "./data/taunts/shuchaku.json",

@@ -10,6 +10,7 @@ export const BG_NAMES = [
   'exam_hall', 'festival', 'shrine', 'infirmary',
   'world_archive', 'blank_room', 'greenhouse', 'lethe_stacks',
   'volcano', 'mirror_hall', 'oblivion_gate', 'japan_road', 'strata_cliff',
+  'oblivion_world', 'cathedral',
 ];
 
 let currentBg = 'title';

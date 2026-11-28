@@ -32,6 +32,8 @@ const PRESETS = {
   oblivion_gate:    { fog: [90, 80, 130], fogA: 0.22, part: [220, 215, 240], partN: 44, sigil: 0.25, sigilY: 0.45 },
   japan_road:       { fog: [160, 120, 130], fogA: 0.1, part: [255, 220, 200], partN: 26, sigil: 0 },
   strata_cliff:     { fog: [140, 120, 100], fogA: 0.14, part: [240, 220, 180], partN: 30, sigil: 0 },
+  oblivion_world:   { fog: [150, 90, 200], fogA: 0.22, part: [230, 200, 255], partN: 56, sigil: 0 },
+  cathedral:        { fog: [190, 180, 210], fogA: 0.12, part: [240, 235, 250], partN: 34, sigil: 0.3, sigilY: 0.26 },
 };
 
 const MAX_PART = 80;

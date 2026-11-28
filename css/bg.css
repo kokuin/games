@@ -513,3 +513,48 @@
   background: linear-gradient(90deg, transparent, rgba(255, 230, 160, 0.35), transparent);
   filter: blur(2px);
 }
+
+/* ===== 第10章 ===== */
+/* 忘却の野：紫の霧に、だれかが忘れた建物のかけらが浮かぶ */
+.bg-oblivion_world {
+  background:
+    radial-gradient(ellipse 50% 30% at 50% 30%, rgba(170, 110, 220, 0.3), transparent 70%),
+    radial-gradient(ellipse 40% 20% at 20% 70%, rgba(200, 60, 120, 0.18), transparent 70%),
+    linear-gradient(180deg, #120a1c 0%, #2a1638 45%, #1a0f24 75%, #08050c 100%);
+}
+.bg-oblivion_world::before { /* 浮かぶ建物のかけら */
+  inset: 0;
+  background:
+    linear-gradient(#2c2236, #2c2236) 12% 26% / 46px 22px no-repeat,
+    linear-gradient(#251c2e, #251c2e) 80% 18% / 30px 40px no-repeat,
+    linear-gradient(#2e2438, #2e2438) 66% 48% / 54px 18px no-repeat,
+    linear-gradient(#221a2a, #221a2a) 26% 56% / 24px 30px no-repeat;
+  opacity: 0.85;
+  animation: pagesFloat 11s ease-in-out infinite;
+}
+.bg-oblivion_world::after { /* 忘れ川 */
+  left: -10%; right: -10%; bottom: 10%; height: 9%;
+  background: linear-gradient(90deg, transparent, rgba(190, 200, 255, 0.22), rgba(220, 230, 255, 0.32), rgba(190, 200, 255, 0.22), transparent);
+  border-radius: 50%;
+  filter: blur(3px);
+}
+
+/* 忘却の聖堂：骨のように白い柱と、色を失ったステンドグラス */
+.bg-cathedral {
+  background:
+    radial-gradient(ellipse 18% 26% at 50% 26%, rgba(230, 220, 240, 0.28), transparent 70%),
+    linear-gradient(180deg, #0c0a10 0%, #1a1620 50%, #08070a 100%);
+}
+.bg-cathedral::before { /* 柱の列 */
+  left: 6%; right: 6%; top: 8%; bottom: 14%;
+  background: repeating-linear-gradient(90deg, rgba(220, 214, 226, 0.18) 0 14px, transparent 14px 64px);
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 20%, #000 80%, transparent);
+  mask-image: linear-gradient(180deg, transparent, #000 20%, #000 80%, transparent);
+}
+.bg-cathedral::after { /* ステンドグラスの丸窓 */
+  left: 50%; top: 12%; width: 110px; height: 110px;
+  margin-left: -55px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(rgba(200, 190, 215, 0.25) 0 15deg, rgba(90, 80, 110, 0.25) 15deg 30deg);
+  box-shadow: 0 0 30px rgba(220, 210, 240, 0.2);
+}
