@@ -13,6 +13,7 @@ import * as exam from './exam.js';
 import * as profile from './profile.js';
 import * as portrait from './portrait.js';
 import * as save from './save.js';
+import * as titles from './titles.js';
 import { charDelay } from './settings.js';
 import { $, showScreen, sleep, anyOverlayOpen, openOverlay, toast, escapeHtml, armAfter } from './ui.js';
 
@@ -280,8 +281,13 @@ async function exec(c, g, my) {
       g.endingsSeen ||= [];
       if (!g.endingsSeen.includes(c.arg)) g.endingsSeen.push(c.arg);
       // 「クリア」になる結末なら、1周クリア（2周目を始めるときに名前を付け直せる）
-      if (dead.endingInfo(c.arg)?.clear) g.seasonsCleared = Math.max(g.seasonsCleared || 0, g.season || 1);
+      if (dead.endingInfo(c.arg)?.clear) {
+        g.seasonsCleared = Math.max(g.seasonsCleared || 0, g.season || 1);
+        // 忘却の呪いが0のままレテに勝った（称号「忘却を知らぬ者」）
+        if (!(g.curses || []).length) profile.get().cleanClear = true;
+      }
       profile.save();
+      titles.check(g);
       break;
     }
     case 'end': {
@@ -501,6 +507,7 @@ async function doDead(id, my) {
   waiter = null;
   g.deathBook[id] = (g.deathBook[id] || 0) + 1;
   profile.save();
+  titles.check(g);
   const at = g.barrier ? g.barrier.id : 'start';
   g.deathCountAt[at] = (g.deathCountAt[at] || 0) + 1;
   sound.bgm('stop');

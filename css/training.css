@@ -130,3 +130,30 @@
 }
 .training-view > *:not(.tr-hero-art) { position: relative; z-index: 1; }
 .training-view { position: relative; }
+
+/* 今日の試練 */
+.tr-daily {
+  flex-direction: column;
+  min-height: 64px;
+  border: 1px solid rgba(230, 180, 90, 0.7);
+  background: linear-gradient(90deg, rgba(120, 70, 10, 0.35), rgba(60, 20, 40, 0.35));
+  color: #ffe2a8;
+  box-shadow: 0 0 14px rgba(230, 170, 80, 0.25);
+  animation: dailyGlow 2.4s ease-in-out infinite;
+}
+.tr-daily span { font-family: var(--serif); font-size: 18px; letter-spacing: 0.15em; }
+.tr-daily small { font-size: 12px; color: var(--muted); }
+.tr-daily.done { animation: none; border-color: rgba(120, 220, 170, 0.5); color: #b8f0d4; background: rgba(20, 60, 40, 0.3); }
+@keyframes dailyGlow { 50% { box-shadow: 0 0 24px rgba(240, 180, 90, 0.5); } }
+
+/* 単元マスターと称号 */
+.tr-master { text-align: center; font-size: 14px; color: var(--muted); }
+.tr-master small { font-size: 11px; color: var(--dim); }
+.tr-sub small { font-size: 12px; color: var(--dim); }
+.tr-unit.mastered { border-color: rgba(230, 180, 90, 0.6); }
+.tr-badge { margin-right: 6px; padding: 0 5px; border: 1px solid #e2b453; border-radius: 3px; font-style: normal; font-size: 11px; color: #e2b453; }
+.tr-unit.locked { opacity: 0.55; }
+.tr-title-tag { color: #e2b453; margin-right: 4px; }
+/* 単元の行：名前の下に、問題数・覚えた数・正答率をならべる */
+.tr-unit { flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; }
+.tr-unit small { font-size: 12px; color: var(--muted); }

@@ -1,0 +1,41 @@
+{
+  "_説明": "称号の一覧。cond（条件）を満たすと手に入る。手に入れた称号は全セーブ共通で、修行の画面の「称号」から選ぶと名前の横に付く。desc は手に入れる前にもヒントとして見える。",
+  "_条件の書き方": {
+    "streak": "今日の試練の連続日数（いちばん長かった記録）が min 以上",
+    "dailyTotal": "今日の試練を達成した日数の合計が min 以上",
+    "baseLv": "基礎力（いちばん低い刻印Lv）が min 以上",
+    "sysLv": "系統 sys（eng・math・sci・soc・jpn）の刻印Lvが min 以上",
+    "okTotal": "これまでに正解した数の合計が min 以上",
+    "mastered": "単元マスターの数が min 以上",
+    "masteredAll": "すべての単元をマスター",
+    "deaths": "死亡図鑑の記録が min 種類以上",
+    "deathsAll": "死亡図鑑をすべて集めた",
+    "ending": "エンディング id を見た",
+    "endingsAll": "すべてのエンディングを見た",
+    "cleanClear": "忘却の呪いが0のまま、レテに勝って結末を見た"
+  },
+  "titles": [
+    { "id": "streak3", "name": "三日の灯", "desc": "今日の試練を3日続ける", "cond": { "type": "streak", "min": 3 } },
+    { "id": "streak7", "name": "七夜の刻印", "desc": "今日の試練を7日続ける", "cond": { "type": "streak", "min": 7 } },
+    { "id": "streak30", "name": "不断の術師", "desc": "今日の試練を30日続ける", "cond": { "type": "streak", "min": 30 } },
+    { "id": "daily50", "name": "日々の研鑽", "desc": "今日の試練を合わせて50日達成する", "cond": { "type": "dailyTotal", "min": 50 } },
+    { "id": "base10", "name": "五本の紋", "desc": "基礎力 Lv10 に届く", "cond": { "type": "baseLv", "min": 10 } },
+    { "id": "base25", "name": "均衡の術師", "desc": "基礎力 Lv25 に届く", "cond": { "type": "baseLv", "min": 25 } },
+    { "id": "base50", "name": "大術師", "desc": "基礎力 Lv50 に届く", "cond": { "type": "baseLv", "min": 50 } },
+    { "id": "eng30", "name": "詠唱の達人", "desc": "詠唱術 Lv30 に届く", "cond": { "type": "sysLv", "sys": "eng", "min": 30 } },
+    { "id": "math30", "name": "演算の達人", "desc": "演算術 Lv30 に届く", "cond": { "type": "sysLv", "sys": "math", "min": 30 } },
+    { "id": "sci30", "name": "錬成の達人", "desc": "錬成術 Lv30 に届く", "cond": { "type": "sysLv", "sys": "sci", "min": 30 } },
+    { "id": "soc30", "name": "記録の達人", "desc": "記録術 Lv30 に届く", "cond": { "type": "sysLv", "sys": "soc", "min": 30 } },
+    { "id": "jpn30", "name": "言霊の達人", "desc": "言霊術 Lv30 に届く", "cond": { "type": "sysLv", "sys": "jpn", "min": 30 } },
+    { "id": "ok500", "name": "五百の答え", "desc": "これまでに500問正解する", "cond": { "type": "okTotal", "min": 500 } },
+    { "id": "ok1000", "name": "千問の術師", "desc": "これまでに1000問正解する", "cond": { "type": "okTotal", "min": 1000 } },
+    { "id": "master10", "name": "単元の踏破者", "desc": "単元を10個マスターする", "cond": { "type": "mastered", "min": 10 } },
+    { "id": "masterAll", "name": "全単元の主", "desc": "すべての単元をマスターする", "cond": { "type": "masteredAll" } },
+    { "id": "death10", "name": "死を知る者", "desc": "死亡図鑑を10種類集める", "cond": { "type": "deaths", "min": 10 } },
+    { "id": "deathAll", "name": "死の図鑑の主", "desc": "死亡図鑑をすべて集める", "cond": { "type": "deathsAll" } },
+    { "id": "dark", "name": "特異点に触れた者", "desc": "闇堕ちエンドを見る", "cond": { "type": "ending", "id": "dark" } },
+    { "id": "true", "name": "刻印術師", "desc": "トゥルーエンドを見る", "cond": { "type": "ending", "id": "true" } },
+    { "id": "endingsAll", "name": "七つの結末", "desc": "すべてのエンディングを見る", "cond": { "type": "endingsAll" } },
+    { "id": "clean", "name": "忘却を知らぬ者", "desc": "忘却の呪いを0にしたまま、レテに勝つ", "cond": { "type": "cleanClear" } }
+  ]
+}
