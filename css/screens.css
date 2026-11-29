@@ -287,6 +287,33 @@ input[type="range"] { width: 100%; height: 44px; accent-color: var(--accent); }
   outline: none;
   margin-bottom: 12px;
 }
+/* 数字ボタンで答える問題 */
+.q-pad-show {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 56px;
+  padding: 8px 16px;
+  margin-bottom: 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: rgba(10, 7, 16, 0.9);
+  font-size: 26px;
+  letter-spacing: 0.06em;
+  overflow-wrap: anywhere;
+}
+.q-pad-show b { font-weight: 600; }
+.q-pad-ph { font-size: 15px; color: #8f86a0; letter-spacing: 0.04em; }
+.q-pad { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.q-key {
+  min-height: 52px;
+  padding: 0;
+  justify-content: center;
+  font-size: 22px;
+  letter-spacing: 0;
+}
+.q-key.fn { font-size: 18px; }
+.q-key.primary { font-size: 17px; }
 .q-order-ans {
   display: flex;
   flex-wrap: wrap;

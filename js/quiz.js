@@ -155,7 +155,7 @@ export function ask(q, { label, cls, progress, onAnswer, timeLimit = 0 }) {
       });
     };
 
-    if (q.type === 'input') renderInput(area, judge);
+    if (q.type === 'input') renderInput(area, judge, q);
     else if (q.type === 'order') renderOrder(area, q, judge);
     else renderChoice(area, q, judge);
   });
@@ -174,13 +174,66 @@ function renderChoice(area, q, judge) {
   area.appendChild(wrap);
 }
 
-function renderInput(area, judge) {
+// 正解が数字（−12、0.38、−1/3、36π など）の問題は、画面の数字ボタンで答える。
+// 問題ファイルに "keypad": false と書くと、その問題はキーボード入力にもどる（true で強制的に数字ボタン）。
+const NUM_ANSWER = /^[-−－+＋]?\d+(\.\d+)?(\/\d+)?π?$/;
+function usesKeypad(q) {
+  if (q.keypad === false || q.keypad === true) return q.keypad;
+  const first = Array.isArray(q.answer) ? q.answer[0] : q.answer;
+  return NUM_ANSWER.test(String(first).trim());
+}
+
+function renderInput(area, judge, q) {
+  if (q && usesKeypad(q)) return renderKeypad(area, judge, q);
   area.innerHTML = `<input class="q-input" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="答えを入力">` +
     `<button class="btn primary">決定</button>`;
   const input = area.querySelector('input');
   const go = () => { if (input.value.trim()) judge(input.value); };
   area.querySelector('button').addEventListener('click', go);
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } });
+}
+
+function renderKeypad(area, judge, q) {
+  const answers = Array.isArray(q.answer) ? q.answer : [q.answer];
+  const hasPi = answers.some((a) => String(a).includes('π'));
+  const MAX = 10;
+  let val = ''; // 中では「-」を使い、表示では「−」にする
+  // 4×4 のボタン。π を使わない問題では、π の場所が「全部消す」になる
+  const keys = ['7', '8', '9', 'del', '4', '5', '6', 'neg', '1', '2', '3', '/', '0', '.', hasPi ? 'π' : 'clr', 'ok'];
+  const LABEL = { del: '⌫', neg: '−', clr: 'C', ok: '決定' };
+  area.innerHTML = `<div class="q-pad-show" aria-live="polite"><span class="q-pad-ph">数字のボタンで答えよう</span></div>` +
+    `<div class="q-pad">${keys.map((k) => `<button class="btn q-key${k === 'ok' ? ' primary' : ''}${k.length > 1 ? ' fn' : ''}" data-k="${k}">${LABEL[k] || k}</button>`).join('')}</div>`;
+  const show = area.querySelector('.q-pad-show');
+  const draw = () => {
+    show.innerHTML = val ? `<b>${escapeHtml(val.replace('-', '−'))}</b>` : '<span class="q-pad-ph">数字のボタンで答えよう</span>';
+  };
+  const body = () => val.replace(/^-/, '');
+  const press = (k) => {
+    if (k === 'ok') { if (body()) judge(val); return; }
+    if (k === 'del') val = val.slice(0, -1);
+    else if (k === 'clr') val = '';
+    else if (k === 'neg') val = val.startsWith('-') ? val.slice(1) : '-' + val;
+    else {
+      const b = body();
+      if (val.length >= MAX || b.endsWith('π')) return; // π のあとには何も書けない
+      if (k === '.' && (/\.\d*$/.test(b) || !/\d$/.test(b))) return; // 数字のあとに1回だけ
+      if (k === '/' && (b.includes('/') || !/\d$/.test(b))) return; // 分数の線は1回だけ
+      if (k === 'π' && !/^$|\d$/.test(b)) return;
+      val += k;
+    }
+    draw();
+  };
+  area.querySelectorAll('.q-key').forEach((b) => b.addEventListener('click', () => press(b.dataset.k)));
+  // パソコンでは、キーボードの数字でも入力できる
+  const onKey = (e) => {
+    if (!area.isConnected || !area.querySelector('.q-pad')) { window.removeEventListener('keydown', onKey); return; }
+    const map = { Enter: 'ok', Backspace: 'del', Escape: 'clr', '-': 'neg', '.': '.', '/': '/', p: 'π' };
+    const k = /^[0-9]$/.test(e.key) ? e.key : map[e.key];
+    if (!k || (k === 'π' && !hasPi)) return;
+    e.preventDefault();
+    press(k);
+  };
+  window.addEventListener('keydown', onKey);
 }
 
 function renderOrder(area, q, judge) {
