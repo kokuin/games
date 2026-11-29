@@ -159,7 +159,7 @@
     ],
     "answer": "潮目",
     "explanation": "潮目は潮境（しおざかい）ともいいます。三陸海岸の沖には潮目があり、よい漁場になっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-010",
@@ -177,7 +177,7 @@
     ],
     "answer": "季節風",
     "explanation": "季節風（モンスーン）は日本の気候に大きなえいきょうをあたえています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-011",
@@ -267,7 +267,7 @@
     ],
     "answer": "ハザードマップ",
     "explanation": "防災マップともいいます。住んでいる地域のハザードマップを確認しておくことが、防災・減災につながります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-016",
@@ -393,7 +393,7 @@
     ],
     "answer": "再生可能エネルギー",
     "explanation": "二酸化炭素をほとんど出さないため、利用を増やす取り組みが進んでいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-023",
@@ -447,7 +447,7 @@
     ],
     "answer": "小型で高価な電子部品",
     "explanation": "航空機は速いが運賃が高いので、軽くて高価なものの輸送に向いています。重くてかさばるものは船で運びます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-jpn-026",

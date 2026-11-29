@@ -69,7 +69,7 @@
     ],
     "answer": "対称の軸によって垂直に2等分される",
     "explanation": "対称の軸は、対応する2点を結ぶ線分の垂直二等分線になっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-plane-005",

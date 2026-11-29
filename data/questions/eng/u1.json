@@ -159,7 +159,7 @@
     ],
     "answer": "I am from Tokyo.",
     "explanation": "be動詞（am）と一般動詞（like・play）は、ふつう1つの文にいっしょに使いません。「忙しくない」は I'm not busy. です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u1-010",

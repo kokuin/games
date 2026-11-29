@@ -11,7 +11,7 @@
       "H"
     ],
     "explanation": "A B C D E F G H …… の順です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-102",
@@ -29,7 +29,7 @@
     ],
     "answer": "d",
     "explanation": "b と d、p と q は形がにているので注意。D の小文字は d です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-103",
@@ -47,7 +47,7 @@
     ],
     "answer": "ピリオド（.）",
     "explanation": "ふつうの文の終わりにはピリオド、たずねる文の終わりにはクエスチョンマークをつけます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-104",
@@ -65,7 +65,7 @@
     ],
     "answer": "?",
     "explanation": "たずねる文（疑問文）の終わりには、クエスチョンマーク（?）をつけます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-105",
@@ -83,7 +83,7 @@
     ],
     "answer": "小文字1文字分くらいあける",
     "explanation": "単語と単語の間は、小文字1文字分くらいのすきまをあけて書きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-106",
@@ -101,7 +101,7 @@
     ],
     "answer": "Good night.",
     "explanation": "Good night. は「おやすみなさい」。Good evening. は夜に会ったときの「こんばんは」です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-107",
@@ -119,7 +119,7 @@
     ],
     "answer": "I（私は）",
     "explanation": "「私は」を表す I は、文のどこにあっても大文字で書きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u0-108",
@@ -137,7 +137,7 @@
     ],
     "answer": "You're welcome.",
     "explanation": "You're welcome. は「どういたしまして」という意味です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u3-101",
@@ -155,7 +155,7 @@
     ],
     "answer": "How",
     "explanation": "「どうやって」と方法をたずねるときは How を使います。By bike.（自転車で）と答えています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u3-102",
@@ -173,7 +173,7 @@
     ],
     "answer": "When",
     "explanation": "「いつ」をたずねるときは When を使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u3-103",
@@ -200,7 +200,7 @@
       "piano"
     ],
     "explanation": "「〜したい」は want to ＋ 動詞の原形。楽器をひくときは play the ＋ 楽器名です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-101",
@@ -218,7 +218,7 @@
     ],
     "answer": "pens",
     "explanation": "How many のあとの名詞は、複数形にします。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-102",
@@ -236,7 +236,7 @@
     ],
     "answer": "Don't run here.",
     "explanation": "「〜してはいけません」は Don't ＋ 動詞の原形 で始めます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u4-103",
@@ -254,7 +254,7 @@
     ],
     "answer": "What color",
     "explanation": "「何色が好き？」とたずねているので What color。What ＋ 名詞で「何の〜」になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-101",
@@ -272,7 +272,7 @@
     ],
     "answer": "plays",
     "explanation": "主語が My sister（三人称単数）で現在の文なので、動詞に s をつけて plays。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-102",
@@ -290,7 +290,7 @@
     ],
     "answer": "reading",
     "explanation": "enjoy のあとは動詞の ing形（動名詞）を使います。enjoy reading で「読むのを楽しむ」。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u5-103",
@@ -308,7 +308,7 @@
     ],
     "answer": "at",
     "explanation": "時刻の前には at を使います。曜日には on、月や年には in を使います。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-101",
@@ -322,7 +322,7 @@
       "getting"
     ],
     "explanation": "「短い母音＋子音字」で終わる語は、最後の文字を重ねて ing。get → getting。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-102",
@@ -336,7 +336,7 @@
       "coming"
     ],
     "explanation": "e で終わる語は、e をとって ing。come → coming。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-103",
@@ -354,7 +354,7 @@
     ],
     "answer": "are flying",
     "explanation": "Look!（見て！）があるので「今〜している」の現在進行形。主語が複数なので are flying。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-104",
@@ -372,7 +372,7 @@
     ],
     "answer": "No, he isn't.",
     "explanation": "Is 〜? の疑問文には、is を使って答えます。Ken は he に置きかえて No, he isn't.",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-105",
@@ -399,7 +399,7 @@
       "now"
     ],
     "explanation": "現在進行形の否定文は be動詞のあとに not。She is not watching TV now.",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-106",
@@ -417,7 +417,7 @@
     ],
     "answer": "I like dogs.",
     "explanation": "like（好きだ）は状態を表す動詞なので、ふつう進行形にしません。be動詞と一般動詞も、いっしょには使いません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-107",
@@ -435,6 +435,6 @@
     ],
     "answer": "What",
     "explanation": "「何を料理しているの？」とたずねているので What。Curry.（カレー）と答えています。",
-    "checked": false
+    "checked": true
   }
 ]

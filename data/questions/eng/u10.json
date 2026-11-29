@@ -252,7 +252,7 @@
     ],
     "answer": "We weren't sleeping at ten.",
     "explanation": "過去進行形の否定文は was / were ＋ not ＋ 〜ing。主語 We なので weren't。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u10-015",
@@ -449,7 +449,7 @@
       "spoke"
     ],
     "explanation": "speak（話す）は不規則動詞。過去形は spoke。ed はつけません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u10-026",
@@ -463,7 +463,7 @@
       "ran"
     ],
     "explanation": "run（走る）は不規則動詞。過去形は ran。runned とはしません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u10-027",
@@ -477,7 +477,7 @@
       "tried"
     ],
     "explanation": "「子音字 ＋ y」で終わる動詞は、y を i にかえて ed。try → tried。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u10-028",
@@ -646,6 +646,6 @@
     ],
     "answer": "I will be fourteen next year.",
     "explanation": "will のあとの be動詞は原形 be。「来年14歳になります」。",
-    "checked": false
+    "checked": true
   }
 ]

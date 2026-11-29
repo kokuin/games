@@ -196,7 +196,7 @@
     ],
     "answer": "人数が分数になるなど、問題に合わない解もあるから",
     "explanation": "方程式の解が、そのまま問題の答えになるとは限りません。人数や個数が負の数や分数になっていないか確かめます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-app-014",
@@ -356,7 +356,7 @@
     ],
     "answer": "x の値を決めると、y の値がただ1つに決まる",
     "explanation": "ともなって変わる2つの数量で、x を決めると y が1つに決まるとき、y は x の関数といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-002",
@@ -372,7 +372,7 @@
       "－6"
     ],
     "explanation": "y＝3x の x に −2 を入れて、y＝3×(−2)＝−6。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-003",
@@ -406,7 +406,7 @@
       "－2"
     ],
     "explanation": "比例の式 y＝ax に x＝−3、y＝6 を入れると 6＝a×(−3)。両辺を−3でわって a＝−2。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-005",
@@ -544,7 +544,7 @@
       "4"
     ],
     "explanation": "x に 6 を入れて、y＝2/3×6＝12/3＝4。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prop-013",

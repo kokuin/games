@@ -51,7 +51,7 @@
     ],
     "answer": "Who",
     "explanation": "「あの男の人はだれですか」と人を聞くので Who。答えの He's my uncle.（おじです）もヒントになります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u3-004",
@@ -217,6 +217,6 @@
     ],
     "answer": "I want to be a doctor.",
     "explanation": "「何になりたいか」と聞かれているので、want to be 〜（〜になりたい）で答えます。want to see a doctor は「医者にみてもらいたい」という意味です。",
-    "checked": false
+    "checked": true
   }
 ]

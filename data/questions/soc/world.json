@@ -159,7 +159,7 @@
     ],
     "answer": "緯度が高い地域ほど、面積が大きく表される",
     "explanation": "メルカトル図法は角度が正しく航海に便利ですが、高緯度ほど実際より大きく表されます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-world-010",

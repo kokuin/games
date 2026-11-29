@@ -504,7 +504,7 @@
     ],
     "answer": "am taking",
     "explanation": "usually（ふだん）は現在形、today（今日だけ・今）は現在進行形で表します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-u7-012",
@@ -631,6 +631,6 @@
     ],
     "answer": "My brother is having lunch now.",
     "explanation": "have は「持っている」の意味では進行形にしませんが、「食べる」の意味なら is having lunch とできます。",
-    "checked": false
+    "checked": true
   }
 ]

@@ -15,7 +15,7 @@
     ],
     "answer": "点の並びに合わせて、なめらかな直線をひく",
     "explanation": "測定値には誤差があるので、点を1つずつ結ぶのではなく、点の近くを通るなめらかな線（比例なら原点を通る直線）をひきます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-101",
@@ -33,7 +33,7 @@
     ],
     "answer": "ものを燃やすはたらきがあり、水にとけにくい",
     "explanation": "酸素自体は燃えませんが、ものを燃やすはたらきがあります。石灰水は二酸化炭素、においはアンモニア、音を立てて燃えるのは水素です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-102",
@@ -51,7 +51,7 @@
     ],
     "answer": "火をつけると音を立てて燃え、水ができる",
     "explanation": "水素は気体の中で最も軽く、火をつけるとポンと音を立てて燃え、水ができます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-103",
@@ -69,7 +69,7 @@
     ],
     "answer": "下方置換法",
     "explanation": "空気より重い気体は下にたまるので、容器の口を上にして下方置換法で集めます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-104",
@@ -87,7 +87,7 @@
     ],
     "answer": "窒素",
     "explanation": "空気の約78％が窒素、約21％が酸素です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-105",
@@ -105,7 +105,7 @@
     ],
     "answer": "赤色",
     "explanation": "アンモニアの水溶液はアルカリ性です。フェノールフタレイン溶液は、アルカリ性で赤色になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-106",
@@ -123,7 +123,7 @@
     ],
     "answer": "空気がまざりにくく、集めた量もわかりやすい",
     "explanation": "水と入れかえて集めるので、空気がまざりにくく、どれだけ集まったかも見てわかります。水にとけやすい気体には使えません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-107",
@@ -141,7 +141,7 @@
     ],
     "answer": "赤色に変わる",
     "explanation": "二酸化炭素がとけた水（炭酸水）は弱い酸性です。酸性の液は、青色リトマス紙を赤色に変えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-101",
@@ -157,7 +157,7 @@
       "15％"
     ],
     "explanation": "濃度＝溶質の質量÷水溶液の質量×100。15÷(85＋15)×100＝15（％）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-102",
@@ -172,7 +172,7 @@
       "30g"
     ],
     "explanation": "溶質の質量＝水溶液の質量×濃度。150×0.2＝30（g）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-103",
@@ -190,7 +190,7 @@
     ],
     "answer": "塩化ナトリウム",
     "explanation": "塩化ナトリウムは温度を変えても溶解度があまり変わりません。結晶を取り出すには、水を蒸発させます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-104",
@@ -208,7 +208,7 @@
     ],
     "answer": "飽和水溶液",
     "explanation": "とけるだけとかして、もうとけなくなった状態の水溶液を飽和水溶液といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-105",
@@ -226,7 +226,7 @@
     ],
     "answer": "液がはねないようにするため",
     "explanation": "ろうとのあしをかべにつけると、液がかべを伝って静かに落ち、はね返りを防げます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-106",
@@ -244,7 +244,7 @@
     ],
     "answer": "水全体に均一に広がり、底にしずまない",
     "explanation": "溶質の粒子は水の中に均一に広がるので、水溶液の濃さはどこも同じで、時間がたっても底にたまりません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sol-107",
@@ -262,7 +262,7 @@
     ],
     "answer": "水を蒸発させる",
     "explanation": "食塩は温度による溶解度の変化が小さいので、冷やしてもあまり出てきません。水を蒸発させると取り出せます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-101",
@@ -280,7 +280,7 @@
     ],
     "answer": "非常に大きくなる",
     "explanation": "気体になると粒子が自由に飛び回り、粒子どうしの間隔が大きく広がるので、体積は非常に大きくなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-102",
@@ -298,7 +298,7 @@
     ],
     "answer": "粒子が自由に飛び回り、間隔が広い",
     "explanation": "固体は規則正しく並び、液体は間隔がせまいまま動き回り、気体は自由に飛び回ります。粒子の数は変わりません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-103",
@@ -316,7 +316,7 @@
     ],
     "answer": "100℃のまま変わらない",
     "explanation": "純粋な物質は、沸騰している間は加えた熱が状態変化に使われるので、温度が一定（水は100℃）になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-104",
@@ -334,7 +334,7 @@
     ],
     "answer": "ふくろがふくらむ",
     "explanation": "エタノールが気体になって体積が大きくなるので、ふくろがふくらみます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-105",
@@ -352,7 +352,7 @@
     ],
     "answer": "しずむ",
     "explanation": "ろうは固体になると体積が小さくなり、密度が大きくなるのでしずみます。水と氷はその逆で、氷は水にうきます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-106",
@@ -370,7 +370,7 @@
     ],
     "answer": "液体",
     "explanation": "20℃は融点（−39℃）より高く、沸点（357℃）より低いので液体です。この物質は水銀です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-107",
@@ -388,7 +388,7 @@
     ],
     "answer": "沸騰が始まっても、温度がゆるやかに上がり続ける",
     "explanation": "混合物は沸点が決まっていないので、沸騰している間も温度が少しずつ上がります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-101",
@@ -404,7 +404,7 @@
       "7.9g/cm³"
     ],
     "explanation": "密度＝質量÷体積。39.5÷5＝7.9（g/cm³）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-102",
@@ -422,7 +422,7 @@
     ],
     "answer": "みがくと光る（金属光沢）",
     "explanation": "金属には、みがくと光る、電気や熱をよく通す、たたくと広がる、などの共通の性質があります。磁石につくのは鉄など一部だけです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sub-103",
@@ -440,7 +440,7 @@
     ],
     "answer": "アルミニウム（2.70g/cm³）",
     "explanation": "密度＝27÷10＝2.7（g/cm³）。密度は物質ごとに決まっているので、物質を見分ける手がかりになります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-101",
@@ -458,7 +458,7 @@
     ],
     "answer": "カエル",
     "explanation": "カエルは子（おたまじゃくし）のときはえら、親になると肺と皮膚で呼吸する両生類です。トカゲはは虫類、ペンギンは鳥類、サメは魚類です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-101",
@@ -476,7 +476,7 @@
     ],
     "answer": "横から見て近づけ、のぞきながら遠ざける",
     "explanation": "横から見ながら対物レンズとプレパラートをできるだけ近づけ、のぞきながら遠ざけてピントを合わせます。ぶつけてレンズやプレパラートをこわさないためです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-102",
@@ -491,7 +491,7 @@
       "400倍"
     ],
     "explanation": "顕微鏡の倍率＝接眼レンズの倍率×対物レンズの倍率。10×40＝400（倍）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-103",
@@ -509,7 +509,7 @@
     ],
     "answer": "いちばん低い倍率",
     "explanation": "はじめは低い倍率で広い範囲を見て、観察したいものを見つけてから倍率を上げます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-104",
@@ -527,7 +527,7 @@
     ],
     "answer": "せまくなり、暗くなる",
     "explanation": "倍率を上げると、見える範囲がせまくなり、入る光が少なくなるので暗くなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-105",
@@ -545,7 +545,7 @@
     ],
     "answer": "右上",
     "explanation": "顕微鏡では上下左右が逆に見えるので、見えている方向（右上）にプレパラートを動かすと、像が中央に来ます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-106",
@@ -563,7 +563,7 @@
     ],
     "answer": "アームを持ち、もう一方の手で台を支える",
     "explanation": "片手でアームをしっかり持ち、もう一方の手を台（鏡台）の下にそえて運びます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-107",
@@ -581,7 +581,7 @@
     ],
     "answer": "接眼レンズ → 対物レンズ",
     "explanation": "先に接眼レンズをつけると、鏡筒の中にほこりが入るのを防げます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-108",
@@ -599,7 +599,7 @@
     ],
     "answer": "反射鏡で日光を集めると、目をいためるから",
     "explanation": "日光を反射鏡で集めて目に入れると、目をいためて危険です。明るい窓ぎわでも直射日光は避けます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-109",
@@ -617,7 +617,7 @@
     ],
     "answer": "共通点や相違点に注目し、観点を決めて分ける",
     "explanation": "「からだのつくり」「生活場所」など、分ける観点と基準を決めると、だれが分けても同じ結果になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-force-101",
@@ -632,7 +632,7 @@
       "7.5cm"
     ],
     "explanation": "ばねののびは力の大きさに比例します（フックの法則）。1Nで1.5cmのびるので、5Nでは1.5×5＝7.5（cm）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-101",
@@ -647,7 +647,7 @@
       "1020m"
     ],
     "explanation": "光はほぼ一瞬で届くので、音が届くまでの時間で考えます。340×3＝1020（m）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-sound-102",
@@ -665,7 +665,7 @@
     ],
     "answer": "音が大きくなる",
     "explanation": "強くはじくと振幅が大きくなり、音が大きくなります。音の高さ（振動数）は変わりません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-101",
@@ -683,7 +683,7 @@
     ],
     "answer": "主要動",
     "explanation": "P波による小さなゆれが初期微動、S波による大きなゆれが主要動です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-102",
@@ -701,7 +701,7 @@
     ],
     "answer": "震源の真上にある、地表の地点",
     "explanation": "地下の震源の真上の地表の点を震央といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-103",
@@ -716,7 +716,7 @@
       "10秒"
     ],
     "explanation": "P波が届くのは 60÷6＝10秒後、S波は 60÷3＝20秒後。その差 20−10＝10（秒）が初期微動継続時間です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-104",
@@ -734,7 +734,7 @@
     ],
     "answer": "速いP波を先にとらえ、S波が届く前に知らせる",
     "explanation": "P波はS波より速いので、震源近くでP波をとらえ、大きなゆれ（S波）が届く前に知らせます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-105",
@@ -752,7 +752,7 @@
     ],
     "answer": "隆起",
     "explanation": "土地がもち上がることを隆起、しずむことを沈降といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-106",
@@ -770,7 +770,7 @@
     ],
     "answer": "海底で起こった地震で、海水がもち上げられる",
     "explanation": "海底の地形が急に変化すると、その上の海水全体が動き、大きな波となって押し寄せます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-107",
@@ -788,7 +788,7 @@
     ],
     "answer": "今後も動いて地震を起こすおそれのある断層",
     "explanation": "最近（数十万年以内）にくり返し動いた跡があり、これからも動く可能性がある断層を活断層といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-101",
@@ -806,7 +806,7 @@
     ],
     "answer": "火山灰",
     "explanation": "火山灰は細かいので、風に運ばれて遠くまで積もることがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-102",
@@ -824,7 +824,7 @@
     ],
     "answer": "マウナロア",
     "explanation": "ハワイのマウナロアは、流れやすい溶岩が広がってできた、たてをふせたような形の火山です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-103",
@@ -842,7 +842,7 @@
     ],
     "answer": "長石",
     "explanation": "長石や石英は白っぽい（無色）鉱物です。黒雲母・輝石・カンラン石などは有色の鉱物です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-104",
@@ -860,7 +860,7 @@
     ],
     "answer": "安山岩",
     "explanation": "火山岩には流紋岩・安山岩・玄武岩があります。花こう岩・斑れい岩・閃緑岩は深成岩です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-105",
@@ -878,7 +878,7 @@
     ],
     "answer": "斑状組織",
     "explanation": "マグマが地表近くで急に冷えると、細かい粒（石基）の中に斑晶が散らばる斑状組織になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-106",
@@ -896,6 +896,6 @@
     ],
     "answer": "温泉や地熱発電",
     "explanation": "火山の熱は温泉や地熱発電に利用され、美しい景観は観光資源にもなります。",
-    "checked": false
+    "checked": true
   }
 ]

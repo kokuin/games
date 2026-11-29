@@ -51,7 +51,7 @@
     ],
     "answer": "植民地時代に、ヨーロッパの国が緯線・経線で線を引いたから",
     "explanation": "民族の分布を考えずに引かれた境界が、今の国境に残っています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-afr-004",
@@ -87,7 +87,7 @@
     ],
     "answer": "モノカルチャー経済",
     "explanation": "天候や国際価格の変化で収入が大きく変わり、経済が不安定になりやすいという課題があります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-afr-006",
@@ -105,7 +105,7 @@
     ],
     "answer": "電子機器などに使われ、アフリカ南部で多く産出される",
     "explanation": "コバルトやクロムなどのレアメタルは、スマートフォンなどの電子機器に欠かせません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-afr-007",
@@ -231,7 +231,7 @@
     ],
     "answer": "大型機械を使い、少ない人数で広い農地を経営する",
     "explanation": "企業的な大規模農業で、多くの農産物を世界に輸出しています（「世界の食料庫」）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-nam-007",
@@ -249,7 +249,7 @@
     ],
     "answer": "大量のごみやエネルギー消費による環境への負担",
     "explanation": "便利な暮らしの一方で、資源の使いすぎや環境への影響が課題になっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-sam-001",
@@ -321,7 +321,7 @@
     ],
     "answer": "バイオエタノール",
     "explanation": "ブラジルではさとうきびからバイオエタノールをつくり、自動車の燃料にしています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-sam-005",
@@ -339,7 +339,7 @@
     ],
     "answer": "農地や牧場の開発、道路建設で森林が切られているから",
     "explanation": "開発と環境保全をどう両立させるか（持続可能な開発）が課題です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-sam-006",
@@ -501,7 +501,7 @@
     ],
     "answer": "海面の上昇で国土が水没するおそれ",
     "explanation": "ツバルなど海抜の低い島国では、海面上昇が深刻な問題になっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-res-001",
@@ -555,7 +555,7 @@
     ],
     "answer": "野外調査（フィールドワーク）",
     "explanation": "現地を歩いて観察し、写真やメモで記録します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-res-004",
@@ -625,7 +625,7 @@
     ],
     "answer": "前もって約束を取り、終わったらお礼を伝える",
     "explanation": "相手の時間をいただくので、事前の連絡とお礼が大切です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-res-008",

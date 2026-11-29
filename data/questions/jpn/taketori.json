@@ -33,7 +33,7 @@
     ],
     "answer": "作者不明",
     "explanation": "『竹取物語』の作者は、はっきりわかっていません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "今となっては昔のことだが",
     "explanation": "「今は昔、竹取の翁といふものありけり。」は物語の書き出しのきまり文句です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-004",
@@ -156,7 +156,7 @@
     ],
     "answer": "不死の薬と手紙",
     "explanation": "かぐや姫のいない世で長生きしても意味がないと、帝は手紙と不死の薬を山の頂上で焼かせました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-010",

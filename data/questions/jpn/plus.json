@@ -15,7 +15,7 @@
     ],
     "answer": "くにがまえ",
     "explanation": "くにがまえ（囗）は、まわりをぐるりと囲む形の部首です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-102",
@@ -33,7 +33,7 @@
     ],
     "answer": "心",
     "explanation": "「忄」は「心」が変形したもので、気持ちに関係のある漢字につきます。「扌（てへん）」は手、「氵（さんずい）」は水、「亻（にんべん）」は人です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-103",
@@ -51,7 +51,7 @@
     ],
     "answer": "くさかんむり",
     "explanation": "くさかんむり（艹）は、植物に関係のある漢字につく部首です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-bushu-104",
@@ -69,7 +69,7 @@
     ],
     "answer": "あめかんむり",
     "explanation": "あめかんむり（雨）は、天気や空の現象に関係のある漢字につく部首です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-101",
@@ -87,7 +87,7 @@
     ],
     "answer": "三寸（約9cm）ほど",
     "explanation": "「三寸ばかりなる人」とあり、手のひらにのるほどの小さな姿でした。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-102",
@@ -105,7 +105,7 @@
     ],
     "answer": "黄金の入った竹を何度も見つけ、豊かになった",
     "explanation": "節と節の間に黄金の入った竹を見つけることが重なり、翁はだんだん豊かになっていきました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-take-103",
@@ -123,7 +123,7 @@
     ],
     "answer": "手に入れるのがとても難しい宝物を持ってくる",
     "explanation": "仏の御石の鉢、蓬莱の玉の枝など、めったに手に入らない宝物を持ってくるように言いました。だれも成功しませんでした。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-101",
@@ -138,7 +138,7 @@
       "4画"
     ],
     "explanation": "「区」は4画です。最後の「L」の形の部分を1画で書くので、3画とまちがえやすい漢字です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-102",
@@ -153,7 +153,7 @@
       "5画"
     ],
     "explanation": "「世」は5画です。画数は、書き順どおりに1画ずつ数えると確実です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-103",
@@ -168,7 +168,7 @@
       "9画"
     ],
     "explanation": "「発」は9画です。上の部分（はつがしら）は5画です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-104",
@@ -183,7 +183,7 @@
       "8画"
     ],
     "explanation": "「長」は8画です。下の部分の折れる線やはらいも、1画ずつ数えます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-105",
@@ -198,7 +198,7 @@
       "4画"
     ],
     "explanation": "「方」は4画です。右側の、折れて曲がる線は1画で書きます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-106",
@@ -216,7 +216,7 @@
     ],
     "answer": "教科書体",
     "explanation": "教科書体は、手書きの形に近いので、書き方の手本になります。明朝体は、手書きと形がちがう部分があります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kaku-107",
@@ -234,7 +234,7 @@
     ],
     "answer": "楷書",
     "explanation": "楷書は点や線をはっきり書く書き方。行書は少しくずして、続けて書く書き方です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-101",
@@ -252,7 +252,7 @@
     ],
     "answer": "極楽の蓮池のふち",
     "explanation": "お釈迦様は極楽の蓮池のふちを歩いていて、池の下に見える地獄をのぞきました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-102",
@@ -270,7 +270,7 @@
     ],
     "answer": "人を殺したり、家に火をつけたりした大どろぼう",
     "explanation": "いろいろな悪事をはたらいた大どろぼうでしたが、一度だけ小さな蜘蛛を助けたことがありました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-103",
@@ -288,7 +288,7 @@
     ],
     "answer": "銀色",
     "explanation": "極楽の蜘蛛がかけた、美しい銀色の糸でした。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-104",
@@ -306,7 +306,7 @@
     ],
     "answer": "血の池",
     "explanation": "カンダタは地獄の底の血の池で、ほかの罪人といっしょにうき沈みしていました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-105",
@@ -324,7 +324,7 @@
     ],
     "answer": "これをのぼれば、地獄からぬけ出せる",
     "explanation": "この糸をどこまでものぼっていけば、地獄からぬけ出せると考え、すぐにのぼり始めました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-106",
@@ -342,7 +342,7 @@
     ],
     "answer": "数えきれない罪人たちが、あとからのぼってくる",
     "explanation": "大勢の罪人が、自分ののぼった後をつけて、蟻の行列のようにのぼってきていました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-107",
@@ -360,7 +360,7 @@
     ],
     "answer": "カンダタがぶら下がっているところ",
     "explanation": "「下りろ」とわめいたとたん、カンダタのぶら下がっているところから切れました。自分だけ助かろうとした心と、切れた場所が結びついています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-108",
@@ -378,7 +378,7 @@
     ],
     "answer": "悲しそうな顔をして、またぶらぶらと歩き始めた",
     "explanation": "一部始終を見ていたお釈迦様は、悲しそうな顔をしながら、また歩き始めました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-109",
@@ -396,7 +396,7 @@
     ],
     "answer": "極楽 → 地獄 → 極楽",
     "explanation": "極楽から始まり、地獄のカンダタの場面をはさんで、また極楽の場面で終わります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-110",
@@ -414,7 +414,7 @@
     ],
     "answer": "自分だけ助かろうとする心が、救いを失わせる",
     "explanation": "カンダタは一度は救いのチャンスを得ましたが、自分だけ助かろうとした無慈悲な心のために、もとの地獄へ落ちてしまいました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kumo-111",
@@ -432,7 +432,7 @@
     ],
     "answer": "もう昼に近くなっていた",
     "explanation": "地獄でのできごとと関係なく、極楽ではおだやかに時が流れ、昼に近くなっていました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-101",
@@ -447,7 +447,7 @@
       "3つ"
     ],
     "explanation": "今日は／雨が／降る。の3文節です。「ね」を入れて「今日はね、雨がね、降るね」と区切れます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-102",
@@ -462,7 +462,7 @@
       "4つ"
     ],
     "explanation": "白い／犬／が／走る の4単語です。「が」も1つの単語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-103",
@@ -480,7 +480,7 @@
     ],
     "answer": "花が／きれいに／咲いた",
     "explanation": "「花がね、きれいにね、咲いたね」と区切れるので、3文節です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-104",
@@ -498,7 +498,7 @@
     ],
     "answer": "文章→段落→文→文節→単語",
     "explanation": "いちばん大きいのが文章、いちばん小さいのが単語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-unit-105",
@@ -513,7 +513,7 @@
       "5つ"
     ],
     "explanation": "ぼく／は／本／を／読む の5単語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-101",
@@ -531,7 +531,7 @@
     ],
     "answer": "だから",
     "explanation": "雨が降った（原因）→中止になった（結果）なので、順接の「だから」が入ります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-102",
@@ -549,7 +549,7 @@
     ],
     "answer": "しかし",
     "explanation": "「つらかった」のに「続けた」と、予想と反対のことが続くので、逆接の「しかし」が入ります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-103",
@@ -567,7 +567,7 @@
     ],
     "answer": "なぜなら",
     "explanation": "あとの文が「〜からだ」と理由を説明しているので、「なぜなら」が入ります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-104",
@@ -585,7 +585,7 @@
     ],
     "answer": "強く確信している",
     "explanation": "「〜にちがいない」は、そうだと強く思っていることを表す文末表現です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read2-105",
@@ -603,7 +603,7 @@
     ],
     "answer": "人から聞いたことを伝える",
     "explanation": "「降るそうだ」は、天気予報など人から聞いたことを伝える言い方（伝聞）です。「降りそうだ」なら、見たようすから考える言い方（様態）になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-101",
@@ -621,7 +621,7 @@
     ],
     "answer": "赤い着物の童子",
     "explanation": "赤衣（あかい着物）の童子が手紙を届け、それを読んだ象たちが助けに向かいました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-102",
@@ -639,7 +639,7 @@
     ],
     "answer": "仕事をおもしろがり、楽しそうにしていた",
     "explanation": "はじめのうち白象は、働くことを「愉快だ」と言って楽しんでいました。そのすなおさにオツベルがつけこみます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-103",
@@ -657,7 +657,7 @@
     ],
     "answer": "象たちにおしつぶされてしまった",
     "explanation": "象たちは塀をこえてなだれこみ、オツベルはくしゃくしゃにつぶれてしまいました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-104",
@@ -675,7 +675,7 @@
     ],
     "answer": "グララアガア",
     "explanation": "「グララアガア」という独特のオノマトペで、象たちのいきおいと怒りを表しています。「のんのんのんのん」は稲こき機械の音です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-105",
@@ -693,7 +693,7 @@
     ],
     "answer": "白象を利用してもうけようとする、ずるい人物",
     "explanation": "オツベルはうまい言葉で白象をだまし、自分の得のために働かせ続けました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-106",
@@ -711,7 +711,7 @@
     ],
     "answer": "聞き手に話しかけるような口調で語っている",
     "explanation": "牛飼いが、目の前の聞き手に話して聞かせるような語り口になっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-ozb-107",
@@ -729,7 +729,7 @@
     ],
     "answer": "森じゅうの象が怒って、いっせいにかけ出した",
     "explanation": "手紙を読んだ象たちは、「グララアガア」とさけびながら、あらしのようにオツベルの屋敷へ向かいました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-101",
@@ -747,7 +747,7 @@
     ],
     "answer": "にげ場のない状態で、全力で取り組むこと",
     "explanation": "川を背にして陣をしき、退けない状態で戦わせた話から生まれた言葉です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-102",
@@ -765,7 +765,7 @@
     ],
     "answer": "昔のことを学び、そこから新しい知識を得る",
     "explanation": "「故きを温ねて新しきを知る」という孔子の言葉から生まれました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-103",
@@ -783,7 +783,7 @@
     ],
     "answer": "する必要のない心配をすること",
     "explanation": "杞の国の人が、天が落ちてこないかと心配して、ねむれなくなった話から生まれました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-104",
@@ -801,7 +801,7 @@
     ],
     "answer": "人生の幸せと不幸は、予測できない",
     "explanation": "馬がにげた不幸が、のちに幸せにつながり、その幸せがまた不幸に…と変わっていく老人の話から生まれました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-105",
@@ -819,7 +819,7 @@
     ],
     "answer": "周りが敵ばかりで、助けがないこと",
     "explanation": "周りの敵軍から故郷・楚の歌が聞こえ、味方まで敵に降ったと思って嘆いた話から生まれました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-106",
@@ -837,7 +837,7 @@
     ],
     "answer": "仲の悪い者どうしが、同じ場所にいること",
     "explanation": "仲の悪かった呉の国と越の国の人が同じ舟に乗り合わせ、嵐のときには助け合ったという話から。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-koji-107",
@@ -855,7 +855,7 @@
     ],
     "answer": "苦労して勉強し、成果をあげること",
     "explanation": "貧しくて灯りの油が買えず、蛍の光や雪明かりで勉強した人たちの話から生まれました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-101",
@@ -873,7 +873,7 @@
     ],
     "answer": "本屋（ほんや）",
     "explanation": "本（ホン＝音）＋屋（や＝訓）で重箱読み。夕刊は湯桶読み、森林は音＋音、雨雲は訓＋訓です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-102",
@@ -891,7 +891,7 @@
     ],
     "answer": "合図（あいず）",
     "explanation": "合（あい＝訓）＋図（ズ＝音）で湯桶読み。毎朝は重箱読み、天気は音＋音、草花は訓＋訓です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-103",
@@ -909,7 +909,7 @@
     ],
     "answer": "訓＋訓",
     "explanation": "市（いち＝訓）＋場（ば＝訓）。「しじょう」と読むと音＋音になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-104",
@@ -927,7 +927,7 @@
     ],
     "answer": "カ",
     "explanation": "「下」の音読みは カ・ゲ。「した」「さげる」「くだる」は訓読みです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-105",
@@ -945,7 +945,7 @@
     ],
     "answer": "明日（あす）",
     "explanation": "「あす」は二字まとめて当てた特別な読み方（熟字訓）。「みょうにち」は音＋音です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-106",
@@ -963,7 +963,7 @@
     ],
     "answer": "漢字の意味に合う日本語を当てた読み方",
     "explanation": "訓読みは、漢字の意味に日本語を当てた読み方なので、聞いただけで意味がわかることが多いです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-kan-107",
@@ -981,7 +981,7 @@
     ],
     "answer": "訓＋訓",
     "explanation": "草（くさ＝訓）＋原（はら＝訓）。「そうげん」と読むと音＋音です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-101",
@@ -999,7 +999,7 @@
     ],
     "answer": "直喩",
     "explanation": "「ように」を使ってたとえているので直喩（明喩）です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-102",
@@ -1017,7 +1017,7 @@
     ],
     "answer": "隠喩",
     "explanation": "「ような」を使わずに、「君＝太陽」とたとえているので隠喩（暗喩）です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-103",
@@ -1035,7 +1035,7 @@
     ],
     "answer": "擬人法",
     "explanation": "人ではない木々を、人のように「おしゃべりをする」と表しているので擬人法です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-104",
@@ -1053,7 +1053,7 @@
     ],
     "answer": "倒置",
     "explanation": "ふつうは「この夕焼けはきれいだな」となるところを、順番を入れかえているので倒置です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-105",
@@ -1071,7 +1071,7 @@
     ],
     "answer": "体言止め",
     "explanation": "行の終わりを名詞（体言）の「一番星」で止めているので体言止めです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-106",
@@ -1089,7 +1089,7 @@
     ],
     "answer": "対句",
     "explanation": "「山は青く」「川は清い」と、形のよく似た言葉を並べているので対句です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-poem-107",
@@ -1107,7 +1107,7 @@
     ],
     "answer": "文語定型詩",
     "explanation": "文語＝昔の書き言葉、定型＝音数に決まりがある、という意味です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read-101",
@@ -1125,7 +1125,7 @@
     ],
     "answer": "前の内容について、具体的な例をあげる",
     "explanation": "「助け合っている」という内容の具体例として、背の高い木が若い木を守る話をあげています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read-102",
@@ -1143,7 +1143,7 @@
     ],
     "answer": "前の例に、別の例を付け加える",
     "explanation": "「背の高い木」の例に、「落ち葉」の例を付け加えています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read-103",
@@ -1161,7 +1161,7 @@
     ],
     "answer": "それまでの例をまとめて、筆者の考えを示す",
     "explanation": "「このように」は、前に書いた例をまとめる言葉です。そのあとに筆者の考えが書かれています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read-104",
@@ -1179,7 +1179,7 @@
     ],
     "answer": "森の木は、まわりとつながりながら生きている",
     "explanation": "最後の「このように」で始まる文に、筆者の考えがまとめられています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-read-105",
@@ -1197,7 +1197,7 @@
     ],
     "answer": "小さな生き物に分解され、木の栄養になる",
     "explanation": "「落ち葉は土の中の小さな生き物に分解され、木の栄養になる」と書かれています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-101",
@@ -1215,7 +1215,7 @@
     ],
     "answer": "弱いものを応援する気持ち",
     "explanation": "やせた弱そうな蛙に「負けるな、一茶がここについているぞ」と声をかけています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-102",
@@ -1233,7 +1233,7 @@
     ],
     "answer": "夏",
     "explanation": "「蝉」は夏の季語です。静かな山寺で、岩にしみこむように聞こえる蝉の声をよんでいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-103",
@@ -1251,7 +1251,7 @@
     ],
     "answer": "一日中",
     "explanation": "「ひねもす」は「一日中」という意味です。春の海が一日中ゆったりと波打つ様子をよんでいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-104",
@@ -1269,7 +1269,7 @@
     ],
     "answer": "けり",
     "explanation": "「けり」は切れ字で、感動を表します。病気で寝たきりだった子規が、外の雪の深さを何度も家族にたずねた様子をよんでいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-105",
@@ -1287,7 +1287,7 @@
     ],
     "answer": "雀の子・春",
     "explanation": "「雀の子」は春の季語です。春に生まれた子すずめに、お馬が通るからどきなさいと呼びかけています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-101",
@@ -1305,7 +1305,7 @@
     ],
     "answer": "連体詞",
     "explanation": "「この」は活用せず、いつも名詞（本）をくわしくするので連体詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-102",
@@ -1323,7 +1323,7 @@
     ],
     "answer": "副詞",
     "explanation": "「ゆっくり」は活用せず、動詞「歩く」をくわしくしているので副詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-103",
@@ -1341,7 +1341,7 @@
     ],
     "answer": "形容詞",
     "explanation": "活用する自立語で、言い切りの形が「い」で終わるので形容詞です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-101",
@@ -1359,7 +1359,7 @@
     ],
     "answer": "負けたくやしさで、胸がいっぱいの気持ち",
     "explanation": "試合に負けた帰り道に、一言もしゃべらないことから、くやしさや落ちこみが読み取れます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-102",
@@ -1377,7 +1377,7 @@
     ],
     "answer": "ユウが周りに気が向かないほど、落ちこんでいることを表す",
     "explanation": "周りの音が遠く感じるのは、ユウの心が負けたことでいっぱいだからです。景色や音で気持ちを表す、情景描写の一つです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-103",
@@ -1395,7 +1395,7 @@
     ],
     "answer": "次こそはがんばろうと、気持ちを新たにしている",
     "explanation": "コーチの「次はきっと入る」という言葉を受けて、次への決意が生まれたことが、行動から読み取れます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-104",
@@ -1413,7 +1413,7 @@
     ],
     "answer": "いつもならうるさいセミの声が、今日は遠くに聞こえる",
     "explanation": "情景描写は、景色や音などを描いて人物の気持ちを表すものです。セミの声の部分がそれにあたります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-105",
@@ -1431,7 +1431,7 @@
     ],
     "answer": "落ちこんでいたが、コーチの言葉で前を向き始めた",
     "explanation": "前半は負けたくやしさで落ちこみ、最後はコーチの言葉で「次こそ」という気持ちに変わっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-106",
@@ -1449,7 +1449,7 @@
     ],
     "answer": "本を読んでいるふりをして、さびしさをかくしている",
     "explanation": "本を開いているのにページが進まないのは、本に集中できていないからです。転校したばかりのさびしさや不安が読み取れます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-107",
@@ -1467,7 +1467,7 @@
     ],
     "answer": "急に話しかけられて、とまどいながらも答えた",
     "explanation": "ひとりでいたところに急に話しかけられ、とまどいながらも、うれしさから答えたことが読み取れます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-108",
@@ -1485,7 +1485,7 @@
     ],
     "answer": "ミナの心に、少し明るい気持ちが生まれたこと",
     "explanation": "雲のすき間からさす光は、ハルと話せたことで、ミナの心に明るさが差しこんだことを表しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-109",
@@ -1503,7 +1503,7 @@
     ],
     "answer": "ミナとハルが、心を通わせるきっかけになっている",
     "explanation": "同じ本が好きだというハルの言葉がきっかけで、ひとりだったミナが心を開き始めます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-110",
@@ -1521,7 +1521,7 @@
     ],
     "answer": "読者が自分で気持ちを想像し、深く味わえるから",
     "explanation": "行動や表情、情景から気持ちを読み取ることで、読者は人物の心をより深く感じられます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-111",
@@ -1539,7 +1539,7 @@
     ],
     "answer": "景色や天気を描いて、人物の気持ちを間接的に表すこと",
     "explanation": "たとえば、悲しい場面で雨を降らせるなど、景色によって気持ちを伝える書き方です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-101",
@@ -1557,7 +1557,7 @@
     ],
     "answer": "専門家のように、欠点をいくつも指摘した",
     "explanation": "エーミールは値うちを認めながらも、展翅（はねの広げ方）や足の欠けなどの欠点を次々に指摘し、「僕」はひどく傷つきました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-102",
@@ -1575,7 +1575,7 @@
     ],
     "answer": "さなぎからかえしたもの",
     "explanation": "エーミールがさなぎからかえしたという話が広まり、「僕」はどうしても見たくなりました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-103",
@@ -1593,7 +1593,7 @@
     ],
     "answer": "部屋にいなかった",
     "explanation": "エーミールは留守でした。だれもいない部屋で、「僕」はチョウを盗んでしまいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-104",
@@ -1611,7 +1611,7 @@
     ],
     "answer": "「僕」の母",
     "explanation": "「僕」が打ち明けると、母は、エーミールのところへ行って自分で話しなさいと言いました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-105",
@@ -1629,7 +1629,7 @@
     ],
     "answer": "自分のおもちゃや、チョウの収集全部",
     "explanation": "「僕」はおもちゃも、チョウの収集もすべてゆずると言いましたが、エーミールは受け取りませんでした。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-106",
@@ -1647,7 +1647,7 @@
     ],
     "answer": "古いボール紙の箱",
     "explanation": "ほかの子のようなガラスぶたの箱を持てず、古いボール紙の箱にしまっていました。そのため、仲間に見せるのを恥ずかしく思っていました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-107",
@@ -1665,6 +1665,6 @@
     ],
     "answer": "自分のチョウの収集",
     "explanation": "「私」がチョウの収集を見せたことがきっかけで、客が少年時代の思い出を語り始めます。",
-    "checked": false
+    "checked": true
   }
 ]

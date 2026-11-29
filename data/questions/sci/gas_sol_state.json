@@ -123,7 +123,7 @@
     ],
     "answer": "水に非常にとけやすく、鼻をさすにおいがある",
     "explanation": "アンモニアは水に非常にとけやすく、刺激臭があります。水溶液はアルカリ性です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-gas-008",
@@ -350,7 +350,7 @@
     ],
     "answer": "融点",
     "explanation": "固体がとけて液体になる温度が融点です。たとえば氷の融点は0℃です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-005",
@@ -368,7 +368,7 @@
     ],
     "answer": "沸点",
     "explanation": "液体が沸騰して気体になる温度が沸点です。たとえば水の沸点は100℃です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-state-006",
@@ -422,6 +422,6 @@
     ],
     "answer": "物質ごとに決まっていて、量では変わらない",
     "explanation": "融点・沸点は物質ごとに決まっているので、物質を見分ける手がかりになります。",
-    "checked": false
+    "checked": true
   }
 ]

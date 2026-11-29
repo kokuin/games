@@ -15,7 +15,7 @@
     ],
     "answer": "am reading",
     "explanation": "「今〜している」は現在進行形 be動詞 ＋ 動詞の ing形。主語 I なので am reading。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-002",
@@ -93,7 +93,7 @@
     ],
     "answer": "I'm cooking dinner.",
     "explanation": "「何をしているの？」と聞かれているので、現在進行形で「〜しています」と答えます。Yes / No では答えません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "eng-prog-007",

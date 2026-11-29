@@ -69,7 +69,7 @@
     ],
     "answer": "畜産や、さつまいも・茶の栽培",
     "explanation": "水を通しやすいシラス台地では、ぶた・肉牛・にわとりなどの畜産や、さつまいも・茶の栽培がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-005",
@@ -123,7 +123,7 @@
     ],
     "answer": "北九州工業地域",
     "explanation": "近くの筑豊炭田の石炭と、中国から輸入した鉄鉱石を使って鉄鋼業が発展しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-008",
@@ -141,7 +141,7 @@
     ],
     "answer": "工場のけむりや排水による大気汚染・水質汚濁",
     "explanation": "市民・企業・行政が協力して環境を改善し、現在はリサイクル産業などに力を入れたエコタウンになっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-009",
@@ -213,7 +213,7 @@
     ],
     "answer": "台風に備えて、石垣で囲み、かわらをしっくいで固めている",
     "explanation": "沖縄は台風がよく通るので、強い風から家を守る工夫がされています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-013",
@@ -249,7 +249,7 @@
     ],
     "answer": "さんご礁の海や、琉球王国の歴史・文化があるから",
     "explanation": "あたたかい気候と美しい自然、独自の文化を求めて、多くの観光客が訪れます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kyu-015",

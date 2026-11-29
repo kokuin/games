@@ -33,7 +33,7 @@
     ],
     "answer": "ドーム状（おわんをふせた形）",
     "explanation": "ねばりけが強いと流れにくく、盛り上がったドーム状になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-003",
@@ -51,7 +51,7 @@
     ],
     "answer": "比較的おだやかに溶岩を流し出す",
     "explanation": "ねばりけが弱いと、溶岩が流れやすく、おだやかな噴火が多くなります。溶岩の色は黒っぽいです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-vol-004",
@@ -195,7 +195,7 @@
     ],
     "answer": "マグニチュード",
     "explanation": "地震そのものの規模がマグニチュード。ある地点でのゆれの大きさが震度です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-003",
@@ -265,7 +265,7 @@
     ],
     "answer": "いくつものプレートの境界がある",
     "explanation": "日本付近では海のプレートが陸のプレートの下にしずみこみ、ひずみがたまって地震が起こります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-quake-007",
@@ -445,7 +445,7 @@
     ],
     "answer": "アンモナイト",
     "explanation": "アンモナイトは中生代の示準化石。サンゴ・シジミ・ブナは環境を示す示相化石です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-009",
@@ -499,7 +499,7 @@
     ],
     "answer": "その場所の水深がだんだん深くなった",
     "explanation": "岸から離れる（深くなる）ほど、細かい粒が積もります。粒がだんだん細かくなったのは、深くなったから。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-012",
@@ -553,7 +553,7 @@
     ],
     "answer": "とてもかたく、くぎで傷がつかない",
     "explanation": "チャートは生き物の殻（二酸化ケイ素）が積もってできた、とてもかたい岩石です。塩酸で二酸化炭素が出るのは石灰岩です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-strata-015",

@@ -15,7 +15,7 @@
     ],
     "answer": "ねじれの位置",
     "explanation": "同じ平面上にない2直線で、平行でも交わってもいないものを「ねじれの位置にある」といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-002",
@@ -223,7 +223,7 @@
     ],
     "answer": "正十二面体",
     "explanation": "正十二面体は正五角形の面が12枚。正四面体・正八面体・正二十面体の面は正三角形、正六面体（立方体）の面は正方形です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-sp-014",
@@ -255,7 +255,7 @@
       "60"
     ],
     "explanation": "直方体の体積＝縦×横×高さ。3×4×5＝60（cm³）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-vol-002",
@@ -489,7 +489,7 @@
       "11"
     ],
     "explanation": "範囲＝最大値−最小値。いちばん大きい15から、いちばん小さい4をひいて 15−4＝11。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-002",
@@ -503,7 +503,7 @@
       "10"
     ],
     "explanation": "平均値＝合計÷個数。6＋8＋10＋12＋14＝50、50÷5＝10。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-003",
@@ -559,7 +559,7 @@
       "5"
     ],
     "explanation": "階級の幅は、区間の大きいほうから小さいほうをひいて 15−10＝5（cm）。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-data-007",
@@ -659,7 +659,7 @@
       "0.62"
     ],
     "explanation": "相対度数＝その回数÷全体の回数。620÷1000＝0.62。投げる回数が多いほど、この値が起こりやすさの目安になります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "math-prob-002",
@@ -691,6 +691,6 @@
       "0.08"
     ],
     "explanation": "相対度数＝その回数÷全体の回数。40÷500＝0.08。",
-    "checked": false
+    "checked": true
   }
 ]

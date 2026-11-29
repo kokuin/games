@@ -87,7 +87,7 @@
     ],
     "answer": "秋",
     "explanation": "「柿」は秋の季語です。俳句には、ふつう季節を表す季語が1つ入っています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-haiku-006",
@@ -231,7 +231,7 @@
     ],
     "answer": "「私」が、客（友人）から少年時代の思い出話を聞く形",
     "explanation": "前半で「私」と客の場面があり、後半は客が「僕」として自分の思い出を語ります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-004",
@@ -303,7 +303,7 @@
     ],
     "answer": "どならずに、冷たく軽蔑した",
     "explanation": "エーミールは激しく怒るのではなく、冷ややかな態度で「僕」を見下しました。それが「僕」には、どなられるよりつらかったのです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-shonen-008",
@@ -321,7 +321,7 @@
     ],
     "answer": "自分のチョウの収集を、一つ一つ指でつぶした",
     "explanation": "一度起きたことは、もう償いのできないものだと悟った「僕」の気持ちが表れています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-001",
@@ -357,7 +357,7 @@
     ],
     "answer": "それだけで文節をつくれるかどうか",
     "explanation": "単独で文節をつくれるのが自立語、つくれずに自立語のあとにつくのが付属語です。「形が変わるかどうか」は活用の有無で、別の分け方です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-hinshi-003",
@@ -555,7 +555,7 @@
     ],
     "answer": "くやしさでいっぱいだったが、弟のやさしさに少し心がやわらいだ",
     "explanation": "「石をけりながら」にくやしさ、「少しだけ笑って」に心がほぐれたようすが表れています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-002",
@@ -573,7 +573,7 @@
     ],
     "answer": "くやしさや、やり場のない気持ち",
     "explanation": "小説では、気持ちが直接書かれず、行動や表情で表されることがあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "jpn-novel-003",
@@ -609,6 +609,6 @@
     ],
     "answer": "言葉にできないほど、別れがさびしい",
     "explanation": "「何も言わずに」「ぎゅっと」から、言葉にならない強い気持ちが読み取れます。",
-    "checked": false
+    "checked": true
   }
 ]

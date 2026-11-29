@@ -51,7 +51,7 @@
     ],
     "answer": "ルーペを目に近づけたまま、顔を前後に動かす",
     "explanation": "観察するものが動かせないときは、ルーペを目に近づけたまま、自分が前後に動いてピントを合わせます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-004",
@@ -69,7 +69,7 @@
     ],
     "answer": "細い線と点ではっきりかき、影はつけない",
     "explanation": "理科のスケッチは、よくけずった鉛筆で細い線と点を使い、かげはつけません。観察するものだけをかきます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-005",
@@ -87,7 +87,7 @@
     ],
     "answer": "観察するものを立体的に見られる",
     "explanation": "双眼実体顕微鏡は両目で見るので、ものを立体的に観察できます。プレパラートを作らなくてもよいのが便利な点です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-obs-006",
@@ -357,7 +357,7 @@
     ],
     "answer": "シダ植物は根・茎・葉の区別があり、コケ植物にはない",
     "explanation": "どちらも胞子でふえますが、コケ植物には根・茎・葉の区別がなく、仮根でからだを固定します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-015",
@@ -375,7 +375,7 @@
     ],
     "answer": "からだを地面などに固定する",
     "explanation": "仮根はおもにからだを固定する役目。水はからだの表面全体から吸収します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-plant-016",
@@ -483,7 +483,7 @@
     ],
     "answer": "鳥類",
     "explanation": "羽毛でおおわれているのは鳥類だけの特徴です。は虫類はうろこ、哺乳類は毛でおおわれています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-006",
@@ -501,7 +501,7 @@
     ],
     "answer": "肺で呼吸し、胎生で子を産むから",
     "explanation": "すむ場所ではなく、呼吸のしかたや生まれ方で分類します。クジラは肺呼吸・胎生なので哺乳類です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-007",
@@ -591,7 +591,7 @@
     ],
     "answer": "頭部・胸部・腹部に分かれ、あしは胸部に6本",
     "explanation": "昆虫は3つに分かれ、胸部に6本のあし。8本あしはクモのなかまです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "sci-anim-012",

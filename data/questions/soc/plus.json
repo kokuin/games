@@ -13,7 +13,7 @@
       "ぺきん"
     ],
     "explanation": "中国の首都は北京（ペキン）です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-102",
@@ -31,7 +31,7 @@
     ],
     "answer": "仏教",
     "explanation": "タイは仏教徒が多い国です。同じ東南アジアでも、インドネシアはイスラム教、フィリピンはキリスト教の人が多いです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-103",
@@ -49,7 +49,7 @@
     ],
     "answer": "沿岸部が発展し、内陸部との経済格差が大きい",
     "explanation": "経済特区などのある沿岸部が先に発展したため、内陸部との所得の差が大きくなりました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-asia-104",
@@ -66,7 +66,7 @@
       "おちゃ"
     ],
     "explanation": "インドは茶の生産量が世界有数で、アッサム地方やダージリン地方が産地として有名です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-101",
@@ -82,7 +82,7 @@
       "あるぷすさんみゃく"
     ],
     "explanation": "アルプス山脈には氷河もあり、観光地としても知られています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-102",
@@ -97,7 +97,7 @@
       "らくのう"
     ],
     "explanation": "ヨーロッパでは、すずしい北部やアルプス周辺で酪農がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-103",
@@ -115,7 +115,7 @@
     ],
     "answer": "フランス",
     "explanation": "フランスは広い平野で小麦を大規模に栽培し、「EUの穀倉」とよばれます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-eu-104",
@@ -130,7 +130,7 @@
       "こくさいかせん"
     ],
     "explanation": "ライン川やドナウ川は国際河川で、ヨーロッパの水上交通に重要な役割を果たしています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-clim-101",
@@ -146,7 +146,7 @@
       "つんどら"
     ],
     "explanation": "ツンドラ気候では木が育ちません。カナダ北部やシベリア北部などに見られます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-afr-101",
@@ -163,7 +163,7 @@
       "みなみあふりか"
     ],
     "explanation": "南アフリカ共和国は、アフリカで最も工業が発展している国の一つです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-afr-102",
@@ -181,7 +181,7 @@
     ],
     "answer": "かつてヨーロッパの国々の植民地だったから",
     "explanation": "植民地時代の支配国の言語が、独立後も公用語として使われています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-afr-103",
@@ -199,7 +199,7 @@
     ],
     "answer": "イスラム教",
     "explanation": "サハラ砂漠より北のアフリカでは、アラビア語を話し、イスラム教を信仰する人が多いです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-afr-104",
@@ -217,7 +217,7 @@
     ],
     "answer": "茶",
     "explanation": "ケニアは茶の輸出がさかんで、ばらなどの花の輸出も増えています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-afr-105",
@@ -235,7 +235,7 @@
     ],
     "answer": "人口が急に増え、スラムができている",
     "explanation": "農村から仕事を求めて都市に人が集まり、住宅や上下水道が整わないスラムが生まれています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-afr-106",
@@ -253,7 +253,7 @@
     ],
     "answer": "熱帯雨林",
     "explanation": "赤道付近は一年中暑く雨が多いため、熱帯雨林が広がっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-afr-107",
@@ -268,7 +268,7 @@
       "アフリカ連合"
     ],
     "explanation": "AU（アフリカ連合）には、アフリカのほぼすべての国・地域が加盟しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-afr-108",
@@ -286,7 +286,7 @@
     ],
     "answer": "輸出する作物や産業の種類を増やす",
     "explanation": "特定の産物にたよると、天候や価格の変動で収入が不安定になるため、産業の多様化が進められています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-oce-101",
@@ -301,7 +301,7 @@
       "きゃんべら"
     ],
     "explanation": "オーストラリアの首都はキャンベラです。最大の都市シドニーとまちがえやすいので注意。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-oce-102",
@@ -319,7 +319,7 @@
     ],
     "answer": "乾燥帯",
     "explanation": "オーストラリアの内陸部は雨が少なく、砂漠や草原が広がる乾燥帯です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-oce-103",
@@ -337,7 +337,7 @@
     ],
     "answer": "羊",
     "explanation": "オーストラリアやニュージーランドでは、羊毛をとるための羊の飼育がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-oce-104",
@@ -352,7 +352,7 @@
       "せきたん"
     ],
     "explanation": "オーストラリアの東部では石炭、北西部では鉄鉱石が多くとれ、どちらも日本の重要な輸入相手です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-oce-105",
@@ -370,7 +370,7 @@
     ],
     "answer": "さまざまな文化を認め合う多文化社会",
     "explanation": "白豪主義をやめたあと、アジアなどからの移民も増え、多様な文化を尊重する多文化社会をめざしています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-oce-106",
@@ -388,7 +388,7 @@
     ],
     "answer": "ポリネシア",
     "explanation": "ポリネシア＝多くの島々、ミクロネシア＝小さな島々、メラネシア＝黒い島々という意味です。インドネシアはアジアの国です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-oce-107",
@@ -406,7 +406,7 @@
     ],
     "answer": "かつてイギリスの植民地だったから",
     "explanation": "どちらもかつてイギリスの植民地で、今もイギリスとのつながりが深い国です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-oce-108",
@@ -424,7 +424,7 @@
     ],
     "answer": "冬",
     "explanation": "北半球と南半球では季節が逆になります。オーストラリアでは、12月ごろが夏です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-nam-101",
@@ -439,7 +439,7 @@
       "ごだいこ"
     ],
     "explanation": "五大湖の周辺は、鉄鋼業や自動車工業などで早くから発展しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-nam-102",
@@ -456,7 +456,7 @@
       "みししっぴがわ"
     ],
     "explanation": "ミシシッピ川の流域には広い農業地帯が広がっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-nam-103",
@@ -474,7 +474,7 @@
     ],
     "answer": "小麦やとうもろこし",
     "explanation": "中部の大平原は世界有数の穀倉地帯で、小麦やとうもろこし、大豆が大量に生産されています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-nam-104",
@@ -492,7 +492,7 @@
     ],
     "answer": "デトロイト",
     "explanation": "デトロイトは、アメリカの自動車工業の中心として発展しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-nam-105",
@@ -510,7 +510,7 @@
     ],
     "answer": "世界の多くの国に、工場や会社を持つ企業",
     "explanation": "アメリカには、世界中に拠点を持つ多国籍企業が多くあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-nam-106",
@@ -525,7 +525,7 @@
       "ふぃーどろっと"
     ],
     "explanation": "フィードロットで育てた牛を出荷するなど、効率を重視した企業的な農業が行われています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-nam-107",
@@ -543,7 +543,7 @@
     ],
     "answer": "英語とフランス語",
     "explanation": "カナダでは英語とフランス語が公用語です。ケベック州ではフランス語を話す人が多くいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-nam-108",
@@ -560,7 +560,7 @@
       "わしんとん"
     ],
     "explanation": "首都はワシントンD.C.です。最大の都市ニューヨークとまちがえやすいので注意。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-sam-101",
@@ -575,7 +575,7 @@
       "すぺいんご"
     ],
     "explanation": "かつてスペインの植民地だった国が多いため、スペイン語が広く使われています。ブラジルはポルトガル語です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-sam-102",
@@ -590,7 +590,7 @@
       "ぱんぱ"
     ],
     "explanation": "パンパは、温暖で土が肥えた大草原です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-sam-103",
@@ -608,7 +608,7 @@
     ],
     "answer": "20世紀初めから、日本から多くの人が移住したから",
     "explanation": "1908年から多くの日本人がブラジルに移住し、コーヒー農園などで働きました。今も多くの日系人が暮らしています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-sam-104",
@@ -626,7 +626,7 @@
     ],
     "answer": "コーヒー",
     "explanation": "ブラジルはコーヒー豆の生産量が世界一です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-sam-105",
@@ -644,7 +644,7 @@
     ],
     "answer": "リャマやアルパカ",
     "explanation": "高地では、リャマやアルパカが荷物運びや毛をとるために飼われています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-sam-106",
@@ -661,7 +661,7 @@
       "めすちそ"
     ],
     "explanation": "南アメリカには、先住民、ヨーロッパ系、アフリカ系、アジア系、メスチソなど、さまざまな人々が暮らしています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-sam-107",
@@ -679,7 +679,7 @@
     ],
     "answer": "赤道",
     "explanation": "赤道（緯度0度）は、ブラジルの北部などを通っています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-sam-108",
@@ -697,7 +697,7 @@
     ],
     "answer": "鉄鉱石",
     "explanation": "ブラジルは鉄鉱石の産出が多く、オーストラリアとならぶ日本の重要な輸入相手です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-res-101",
@@ -714,7 +714,7 @@
       "がっこう"
     ],
     "explanation": "「文」は小・中学校を表します。高等学校は「文」を丸で囲んだ記号です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-res-102",
@@ -729,7 +729,7 @@
       "ゆうびんきょく"
     ],
     "explanation": "「〒」は郵便局です。地図記号は、ものの形や関係のある記号をもとに作られています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-res-103",
@@ -747,7 +747,7 @@
     ],
     "answer": "昔の火消しの道具（さすまた）",
     "explanation": "江戸時代に火消しが使った「さすまた」という道具の形がもとになっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-res-104",
@@ -763,7 +763,7 @@
       "1.5km"
     ],
     "explanation": "3cm×50000＝150000cm＝1500m です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-res-105",
@@ -781,7 +781,7 @@
     ],
     "answer": "傾きがゆるやかな土地",
     "explanation": "等高線の間隔が広いほど傾きはゆるやかで、せまいほど急です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-res-106",
@@ -799,7 +799,7 @@
     ],
     "answer": "北",
     "explanation": "地形図はふつう上が北です。方位記号がある場合は、その向きにしたがいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-res-107",
@@ -817,7 +817,7 @@
     ],
     "answer": "資料の出典を書き、レポートやポスターにまとめる",
     "explanation": "使った資料や写真は出典（どこから引用したか）を明らかにし、わかりやすくまとめて発表します。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-101",
@@ -835,7 +835,7 @@
     ],
     "answer": "一年中雨が少なく、温暖",
     "explanation": "瀬戸内は中国山地と四国山地にはさまれ、季節風がさえぎられるため、一年中雨が少なく温暖です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-102",
@@ -853,7 +853,7 @@
     ],
     "answer": "雨が少なく、農業用の水が不足しやすいから",
     "explanation": "雨が少ない瀬戸内では、昔から農業用水を確保するために多くのため池がつくられてきました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-103",
@@ -871,7 +871,7 @@
     ],
     "answer": "暖流の影響で温暖で、夏に雨が多い",
     "explanation": "南四国は沖を流れる暖流（黒潮）と南東の季節風の影響で、温暖で夏の雨が多い気候です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-104",
@@ -887,7 +887,7 @@
       "げんばくどーむ"
     ],
     "explanation": "原爆ドームは、核兵器の悲惨さと平和の大切さを伝える建物として世界遺産に登録されています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-105",
@@ -905,7 +905,7 @@
     ],
     "answer": "本州と四国の行き来が便利になり、時間が短くなった",
     "explanation": "橋で結ばれて移動時間が短くなった一方、フェリーの航路が減るなどの変化もありました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-106",
@@ -923,7 +923,7 @@
     ],
     "answer": "みかん",
     "explanation": "愛媛県は、みかんなどのかんきつ類の栽培がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-107",
@@ -938,7 +938,7 @@
       "とっとりさきゅう"
     ],
     "explanation": "鳥取砂丘は観光地として知られ、周辺ではらっきょうなどの栽培も行われています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-108",
@@ -956,7 +956,7 @@
     ],
     "answer": "特産品や観光を生かして、地域を元気にする",
     "explanation": "ゆずなどの特産品のブランド化や観光、移住の呼びかけなどで「地域おこし（町おこし）」が行われています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-109",
@@ -972,7 +972,7 @@
       "牡蠣"
     ],
     "explanation": "広島県は、かきの養殖で全国一の生産量をほこります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-101",
@@ -988,7 +988,7 @@
       "にほんあるぷす"
     ],
     "explanation": "3000m級の山々が連なり、「日本の屋根」ともよばれます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-102",
@@ -1004,7 +1004,7 @@
       "電照ぎく"
     ],
     "explanation": "開花の時期をずらして、菊の値段が高くなる時期に出荷しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-103",
@@ -1022,7 +1022,7 @@
     ],
     "answer": "茶",
     "explanation": "水はけのよい台地と温暖な気候を生かして、茶の栽培がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-104",
@@ -1040,7 +1040,7 @@
     ],
     "answer": "楽器やオートバイ",
     "explanation": "浜松市を中心とする東海工業地域では、楽器やオートバイの生産がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-105",
@@ -1055,7 +1055,7 @@
       "しなのがわ"
     ],
     "explanation": "信濃川の下流の越後平野は、日本有数の米どころです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-106",
@@ -1073,7 +1073,7 @@
     ],
     "answer": "輪島塗",
     "explanation": "輪島塗は漆器です。南部鉄器は岩手県、西陣織は京都府、有田焼は佐賀県の伝統的工芸品です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-107",
@@ -1089,7 +1089,7 @@
       "なごやだいとしけん"
     ],
     "explanation": "東京・大阪とならぶ三大都市圏の一つです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-108",
@@ -1104,7 +1104,7 @@
       "わじゅう"
     ],
     "explanation": "木曽川・長良川・揖斐川が集まる低い土地で、昔から輪中がつくられてきました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-109",
@@ -1122,7 +1122,7 @@
     ],
     "answer": "夏と冬の気温差が大きく、雨が少ない",
     "explanation": "内陸にある中央高地は、海から遠いため気温差が大きく、雨が少ない気候です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-101",
@@ -1140,7 +1140,7 @@
     ],
     "answer": "京都や大阪などの生活用水に使われるから",
     "explanation": "琵琶湖から流れ出る川の水は、京都や大阪などの多くの人々の生活を支えています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-102",
@@ -1158,7 +1158,7 @@
     ],
     "answer": "りんをふくむ合成洗剤",
     "explanation": "合成洗剤にふくまれるりんが原因で赤潮が発生したため、住民が石けんを使う運動を進めました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-103",
@@ -1176,7 +1176,7 @@
     ],
     "answer": "中小企業の町工場",
     "explanation": "東大阪市などには、高い技術を持つ中小企業の工場が多く集まっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-104",
@@ -1191,7 +1191,7 @@
       "こと"
     ],
     "explanation": "古都には歴史的な寺院や神社が多く、多くの観光客が訪れます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-105",
@@ -1209,7 +1209,7 @@
     ],
     "answer": "うめ",
     "explanation": "和歌山県は、うめやみかん、かきの生産がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-106",
@@ -1227,7 +1227,7 @@
     ],
     "answer": "住民の高齢化や、建物の老朽化",
     "explanation": "同じ時期に同じ世代が入居したため、住民の高齢化や建物の老朽化が進んでいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-107",
@@ -1242,7 +1242,7 @@
       "あかしかいきょうおおはし"
     ],
     "explanation": "明石海峡大橋は、世界有数の長さのつり橋です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-108",
@@ -1258,7 +1258,7 @@
       "かんさいこくさいくうこう"
     ],
     "explanation": "関西国際空港は、海上の人工島につくられたので、夜間も利用できます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-109",
@@ -1276,7 +1276,7 @@
     ],
     "answer": "真珠",
     "explanation": "志摩半島の英虞湾は、真珠の養殖で知られています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-101",
@@ -1291,7 +1291,7 @@
       "とねがわ"
     ],
     "explanation": "利根川は「坂東太郎」ともよばれます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-102",
@@ -1309,7 +1309,7 @@
     ],
     "answer": "京浜工業地帯",
     "explanation": "京浜工業地帯は、東京と横浜の頭文字から名づけられました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-103",
@@ -1327,7 +1327,7 @@
     ],
     "answer": "情報や人が集まり、出版社が多いから",
     "explanation": "東京には情報が集まり、新聞社や出版社が多いため、印刷業がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-104",
@@ -1345,7 +1345,7 @@
     ],
     "answer": "国会議事堂や中央省庁などの国の機関",
     "explanation": "東京には国の政治の中心となる機関や、大企業の本社などが集中しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-105",
@@ -1361,7 +1361,7 @@
       "よこはまこう"
     ],
     "explanation": "横浜港は、開港以来、外国との貿易の窓口として発展しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-106",
@@ -1376,7 +1376,7 @@
       "ふくとしん"
     ],
     "explanation": "都心に集中する会社や商業施設を分散させるため、副都心が発展しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-107",
@@ -1391,7 +1391,7 @@
       "よくせいさいばい"
     ],
     "explanation": "夏でもすずしい高原では、キャベツなどを夏に栽培して出荷しています。暖かい地域で早く出荷するのは促成栽培です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-108",
@@ -1407,7 +1407,7 @@
       "空っ風"
     ],
     "explanation": "日本海側に雪を降らせたあとの乾いた風が、山をこえて関東地方にふき下ろします。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-109",
@@ -1425,7 +1425,7 @@
     ],
     "answer": "約3分の1",
     "explanation": "関東地方には、日本の人口のおよそ3分の1が集中しています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-101",
@@ -1440,7 +1440,7 @@
       "ヤマセ"
     ],
     "explanation": "やませがふくと、日照不足と低温で農作物が育ちにくくなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-102",
@@ -1458,7 +1458,7 @@
     ],
     "answer": "冷害",
     "explanation": "夏の気温が上がらず、稲などの農作物が十分に育たない被害を冷害といいます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-103",
@@ -1476,7 +1476,7 @@
     ],
     "answer": "インターチェンジ付近に、電子部品などの工場が進出した",
     "explanation": "高速道路のインターチェンジ付近に工業団地がつくられ、電子部品や自動車部品の工場が進出しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-104",
@@ -1491,7 +1491,7 @@
       "しらかみさんち"
     ],
     "explanation": "白神山地には、人の手がほとんど入っていないぶなの原生林が広がっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-105",
@@ -1509,7 +1509,7 @@
     ],
     "answer": "冬に雪が多く、農作業ができない間の副業だったから",
     "explanation": "冬の農作業ができない時期の副業として、地元の材料を生かした工芸品づくりが発達しました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-106",
@@ -1527,7 +1527,7 @@
     ],
     "answer": "庄内平野",
     "explanation": "庄内平野（山形県）は、最上川の流域に広がる日本有数の米どころです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-107",
@@ -1545,7 +1545,7 @@
     ],
     "answer": "住宅の高台への移転や、防潮堤の整備",
     "explanation": "高台移転や防潮堤の整備のほか、震災の記憶を伝え、避難訓練を続ける取り組みも行われています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-108",
@@ -1563,7 +1563,7 @@
     ],
     "answer": "北西の季節風の影響で、雪が多い",
     "explanation": "冬の北西の季節風が日本海で水分をふくみ、山地にぶつかって多くの雪を降らせます。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-109",
@@ -1579,7 +1579,7 @@
       "とうほくしんかんせん"
     ],
     "explanation": "東北新幹線の開通で、首都圏との行き来が短い時間でできるようになりました。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-101",
@@ -1596,7 +1596,7 @@
       "さっぽろし"
     ],
     "explanation": "札幌市は、北海道の政治・経済の中心で、人口も最も多い都市です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-102",
@@ -1614,7 +1614,7 @@
     ],
     "answer": "冬の寒さが厳しく、梅雨がほとんどない",
     "explanation": "北海道は冷帯（亜寒帯）の気候で、冬の寒さが厳しく、はっきりした梅雨がありません。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-103",
@@ -1629,7 +1629,7 @@
       "りゅうひょう"
     ],
     "explanation": "流氷は観光資源にもなっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-104",
@@ -1647,7 +1647,7 @@
     ],
     "answer": "寒流の上を、しめった風がふくから",
     "explanation": "南東の季節風が、冷たい寒流（親潮）の上で冷やされて霧が発生します。そのため夏もすずしくなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-105",
@@ -1662,7 +1662,7 @@
       "さいばいぎょぎょう"
     ],
     "explanation": "北海道ではさけの栽培漁業などが行われています。いけすなどで育てて出荷するのは養殖業です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-106",
@@ -1680,7 +1680,7 @@
     ],
     "answer": "雄大な自然や雪を生かした観光がさかん",
     "explanation": "雪まつりやスキー、知床などの豊かな自然を生かした観光がさかんです。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-107",
@@ -1698,7 +1698,7 @@
     ],
     "answer": "「〜ない」「〜べつ」がつく地名",
     "explanation": "稚内（わっかない）や登別（のぼりべつ）など、アイヌ語の「川」を意味する言葉がもとになった地名が多くあります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-108",
@@ -1716,7 +1716,7 @@
     ],
     "answer": "じゃがいも・てんさい",
     "explanation": "北海道は、じゃがいも・てんさい・小麦などの生産量が全国一です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-hk-109",
@@ -1731,6 +1731,6 @@
       "えこつーりずむ"
     ],
     "explanation": "知床などでは、自然を守るためのルールを決めて、エコツーリズムが行われています。",
-    "checked": false
+    "checked": true
   }
 ]

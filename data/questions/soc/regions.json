@@ -51,7 +51,7 @@
     ],
     "answer": "石油化学コンビナート",
     "explanation": "原料の輸入に便利な海沿いに、関連する工場がパイプでつながって集まっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cs-004",
@@ -159,7 +159,7 @@
     ],
     "answer": "建物の高さやデザイン、看板などを条例で制限する",
     "explanation": "歴史的な景観を守るため、景観条例などで建物や看板の決まりをつくっています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kk-004",
@@ -303,7 +303,7 @@
     ],
     "answer": "冬は雪のため、1年に1回米だけをつくる水田単作が多い",
     "explanation": "北陸は日本有数の米どころ。冬は雪で農業がしにくいため、水田単作が中心です。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-cb-006",
@@ -357,7 +357,7 @@
     ],
     "answer": "周りの県から通勤・通学で多くの人が集まるから",
     "explanation": "会社や学校が都心に集中しているため、昼間人口が多くなります。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-kt-003",
@@ -501,7 +501,7 @@
     ],
     "answer": "わかめやかきの養殖",
     "explanation": "波がおだやかな入り江は、養殖に向いています。",
-    "checked": false
+    "checked": true
   },
   {
     "id": "soc-th-005",
