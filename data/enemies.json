@@ -16,7 +16,8 @@
     "bgm": "戦闘中のBGM",
     "recLv": "推奨Lv（基礎力）。足りないと受けるダメージが増え、与えるダメージが減る（balance.json の takenPerLv など）。書かなければLv差なし",
     "allLink": "true なら、仲間全員といっしょに戦う最終決戦。どの系統で攻撃しても連携になる（data/partners.json の「全員」）",
-    "healRate": "ボス戦で受けたダメージの何倍回復するか（書かなければ balance.json の bossHealRate）"
+    "healRate": "ボス戦で受けたダメージの何倍回復するか（書かなければ balance.json の bossHealRate）",
+    "barrier": "ボス戦の結界（balance.json の barrier）を、この敵だけ変える。false なら結界なし。{ \"every\": 4, \"turns\": 2, \"system\": \"math\" } のように書くと、間隔・長さ・通る系統を決められる（system を書かなければ自動）"
   },
   "enemies": [
     {

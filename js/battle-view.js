@@ -12,6 +12,7 @@ export function setup(enemy, st, g) {
     `<div class="bt-top"><span class="bt-ename">${escapeHtml(enemy.name)}${enemy.boss ? '<small>BOSS</small>' : ''}</span>` +
     `<div class="bt-hp enemy"><i id="bt-ehp"></i></div></div>` +
     `<div class="bt-stage">${sprite(enemy)}` +
+    `<div id="bt-barrier" class="bt-barrier"></div>` +
     `<div id="bt-kanpa" class="bt-kanpa">看破</div><div id="bt-float" class="bt-float"></div></div>` +
     `<div id="bt-msg" class="bt-msg"><div class="bt-speaker"></div><div class="bt-text"></div><div class="bt-next">▼</div></div>` +
     `<div class="bt-me"><div class="bt-me-head"><span>${escapeHtml(fullName(g, 'hero'))}</span><span id="bt-php-num"></span></div>` +
@@ -20,7 +21,7 @@ export function setup(enemy, st, g) {
     `<div class="bt-chips" id="bt-chips">${SYSTEM_KEYS.map((k) =>
       `<span class="bt-chip c-${k}" data-s="${k}">${SYSTEMS[k].name}<b></b></span>`).join('')}</div></div>` +
     `<div id="bt-cmd" class="bt-cmd"></div>`;
-  for (const id of ['bt-ehp', 'bt-php', 'bt-php-num', 'bt-combo', 'bt-sprite', 'bt-kanpa', 'bt-float', 'bt-msg', 'bt-cmd', 'bt-chips']) {
+  for (const id of ['bt-ehp', 'bt-php', 'bt-php-num', 'bt-combo', 'bt-sprite', 'bt-barrier', 'bt-kanpa', 'bt-float', 'bt-msg', 'bt-cmd', 'bt-chips']) {
     el[id] = document.getElementById(id);
   }
   update(st, g);
@@ -42,10 +43,16 @@ export function update(st, g) {
   el['bt-php'].classList.toggle('low', st.php / st.pmax < 0.3);
   $('#screen-battle').classList.toggle('danger', st.php > 0 && st.php / st.pmax < 0.3);
   el['bt-php-num'].textContent = `HP ${st.php} / ${st.pmax}`;
-  const max = st.comboMax || 5;
-  el['bt-combo'].innerHTML = '<span>コンボ</span>' +
-    Array.from({ length: max }, (_, i) => `<i class="${i < st.combo ? 'on' : ''}"></i>`).join('') +
-    (st.combo >= max ? '<em>奥義</em>' : '');
+  // 五芒：正解した系統の紋が、その系統の色で光る
+  el['bt-combo'].innerHTML = '<span>五芒</span>' +
+    (st.usable || []).map((k) => `<i class="c-${k}${st.gobou.has(k) ? ' on' : ''}" title="${SYSTEMS[k].name}"></i>`).join('') +
+    (st.gobou.size >= st.need ? '<em>奥義</em>' : '');
+  // 結界
+  const bar = el['bt-barrier'];
+  if (bar) {
+    bar.className = 'bt-barrier' + (st.barrier ? ` show c-${st.barrier.s}` : '');
+    bar.innerHTML = st.barrier ? `<span>${SYSTEMS[st.barrier.s].name}の結界</span>` : '';
+  }
   el['bt-chips'].querySelectorAll('.bt-chip').forEach((c) => {
     const k = c.dataset.s;
     c.querySelector('b').textContent = ' Lv' + g.stats[k].lv;
@@ -77,19 +84,29 @@ export function say(text, speaker = '') {
 }
 
 /** 攻撃に使う系統を選ぶ。系統のキーか 'ougi' を返す */
-export function command(st, g, usable, comboMax) {
+export function command(st, g, usable) {
   const cmd = el['bt-cmd'];
   el['bt-msg'].querySelector('.bt-speaker').textContent = '';
-  el['bt-msg'].querySelector('.bt-text').textContent = 'どの術で攻める？';
+  el['bt-msg'].querySelector('.bt-text').textContent = st.barrier
+    ? `結界：${SYSTEMS[st.barrier.s].name}でなければ通らない`
+    : 'どの術で攻める？';
   el['bt-msg'].classList.add('narr');
-  const ougi = st.combo >= comboMax;
-  cmd.innerHTML = (ougi ? `<button class="btn primary bt-ougi" data-c="ougi">領域奥義を放つ</button>` : '') +
+  const ougi = st.gobou.size >= st.need;
+  cmd.innerHTML = (ougi ? `<button class="btn primary bt-ougi" data-c="ougi">領域奥義を放つ${st.barrier ? '（結界ごと貫く）' : ''}</button>` : '') +
     `<div class="bt-sys">${SYSTEM_KEYS.map((k) => {
       const can = usable.includes(k);
       const weak = st.weakKnown && st.weak === k;
       const link = (st.partnerSystems || []).includes(k);
-      return `<button class="btn c-${k}${link ? ' link' : ''}" data-c="${k}" ${can ? '' : 'disabled'}>` +
-        `<span>${SYSTEMS[k].name}${g.tokui === k ? '（特異）' : ''}</span><small>Lv${g.stats[k].lv}・問題${st.diffLabel ? st.diffLabel(k) : ''}${weak ? '・弱点' : ''}${link ? '・連携' : ''}${can ? '' : '（問題なし）'}</small></button>`;
+      const mr = st.mikiriRate ? st.mikiriRate(k) : 1;
+      const tags = [
+        st.barrier ? (st.barrier.s === k ? '<b class="tag-break">結界破り</b>' : '<b class="tag-block">弾かれる</b>') : '',
+        mr < 1 ? `<b class="tag-mikiri">見切られ${Math.round(mr * 100)}％</b>` : '',
+        weak ? '弱点' : '',
+        link ? '連携' : '',
+      ].filter(Boolean);
+      return `<button class="btn c-${k}${link ? ' link' : ''}${st.barrier && st.barrier.s !== k ? ' blocked' : ''}" data-c="${k}" ${can ? '' : 'disabled'}>` +
+        `<span>${SYSTEMS[k].name}${g.tokui === k ? '（特異）' : ''}</span>` +
+        `<small>Lv${g.stats[k].lv}・問題${st.diffLabel ? st.diffLabel(k) : ''}${tags.length ? '・' + tags.join('・') : ''}${can ? '' : '（問題なし）'}</small></button>`;
     }).join('')}</div>`;
   return new Promise((resolve) => {
     const ready = armAfter(500);

@@ -84,6 +84,12 @@
     "_相棒の説明": "相棒（data/partners.json）の得意な系統で攻撃すると「連携」になり、ダメージが partnerRate 倍になる。",
     "partnerRate": 1.2,
     "_ボス回復の説明": "ボス戦で、防御をまちがえて受けたダメージ × bossHealRate だけ、ボスの体力が回復する（0 にすると回復しない）。",
-    "bossHealRate": 1
+    "bossHealRate": 1,
+    "_見切りの説明": "同じ系統で攻撃を当てるたびに、敵がその術に慣れて、ダメージが perUse ずつ下がる（いちばん下がっても min 倍まで）。ほかの系統で当てると、慣れが recover 回分ずつもどる。奥義は見切られない。",
+    "mikiri": { "perUse": 0.15, "min": 0.5, "recover": 1 },
+    "_五芒の説明": "奥義（ougiRate 倍）は、ちがう系統で comboMax 回正解すると放てる（攻撃でも防御でも、正解した系統の紋が光る）。出せる系統が少ないときは、その数でよい。resetOnWrong を true にすると、まちがえたとき光がすべて消える。",
+    "gobou": { "resetOnWrong": false },
+    "_結界の説明": "ボス戦で、ボスは every ターンごとに結界をはる。結界は turns ターンのあいだ続き、そのあいだは指定された系統の攻撃しか通らない（ほかの系統は blockRate 倍。0 なら弾かれる）。指定の系統で当てると結界が破れ、ダメージが breakRate 倍になる。指定の系統は、特異以外で、まだ五芒の紋が光っていない系統から選ばれる。敵ごとに enemies.json の barrier で変えられる（false なら結界なし）。",
+    "barrier": { "every": 3, "turns": 2, "blockRate": 0, "breakRate": 1.5 }
   }
 }

@@ -3,7 +3,7 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = '5b18113fcd';
+const VERSION = '9457a55121';
 const FILES = [
   "./",
   "./assets/characters/haibara.webp",
@@ -166,6 +166,7 @@ const FILES = [
   "./data/scenario/index.json",
   "./data/taunts/chimeikui.json",
   "./data/taunts/chinmoku.json",
+  "./data/taunts/common.json",
   "./data/taunts/fuukyou.json",
   "./data/taunts/haibara.json",
   "./data/taunts/hakushi.json",

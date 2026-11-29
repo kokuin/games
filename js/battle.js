@@ -21,6 +21,12 @@ export async function loadAll() {
   } catch (e) {
     console.warn('data/partners.json が読めません', e);
   }
+  try {
+    taunts._common = await fetchJson('data/taunts/common.json'); // どの敵にも使う共通のセリフ
+  } catch (e) {
+    console.warn('data/taunts/common.json が読めません', e);
+    taunts._common = {};
+  }
   const data = await fetchJson('data/enemies.json');
   for (const e of data.enemies) enemies[e.id] = e;
   const names = [...new Set(data.enemies.map((e) => e.taunts).filter(Boolean))];
@@ -99,7 +105,7 @@ function partnerLine(p, key) {
 // ----- 煽りセリフ -----
 function line(set, key, vars, index = null) {
   const t = taunts[set] || {};
-  let list = t[key];
+  let list = t[key] ?? (taunts._common || {})[key];
   if (list && !Array.isArray(list)) list = list[vars.s] || list.any;
   if (!list || !list.length) return '';
   const s = index == null ? list[Math.floor(Math.random() * list.length)] : list[Math.min(index, list.length - 1)];
@@ -148,10 +154,23 @@ export async function run(id, opts = {}) {
     ehp: enemy.hp,
     php: maxHp(g),
     pmax: maxHp(g),
-    combo: 0,
     streak: 0, // 防御で続けて外した回数（煽りのエスカレート用）
-    comboMax: B().comboMax,
+    // 五芒：正解した系統の紋が光る。ちがう系統で need 個そろうと奥義
+    usable,
+    gobou: new Set(),
+    need: Math.min(B().comboMax || 5, usable.length),
+    // 見切り：同じ系統で当てた回数（ほかの系統で当てると減る）
+    mikiri: Object.fromEntries(SYSTEM_KEYS.map((k) => [k, 0])),
+    mikiriSaid: new Set(),
+    // 結界：{ s: 通る系統, left: 残りターン }
+    barrier: null,
+    sinceBarrier: 0,
   };
+  const MK = B().mikiri || { perUse: 0, min: 1, recover: 1 };
+  st.mikiriRate = (k) => Math.max(MK.min ?? 0.5, 1 - (MK.perUse || 0) * st.mikiri[k]);
+  // ボス戦の結界（balance.json の barrier。敵ごとに enemies.json の barrier で上書き、false なら無し）
+  const BAR = enemy.boss && enemy.barrier !== false && B().barrier
+    ? { ...B().barrier, ...(typeof enemy.barrier === 'object' ? enemy.barrier : {}) } : null;
   const partner = activePartner(g, { ...opts, allLink: !!enemy.allLink });
   st.partnerSystems = partner ? partner.systems || [] : [];
   let linked = 0;
@@ -206,14 +225,41 @@ export async function run(id, opts = {}) {
     return lo === hi ? '★'.repeat(lo) : '★'.repeat(lo) + '〜' + '★'.repeat(hi);
   };
 
+  // 五芒の紋をひとつ光らせる。そろった瞬間は知らせる
+  const lightGobou = async (k) => {
+    const before = st.gobou.size >= st.need;
+    st.gobou.add(k);
+    view.update(st, g);
+    if (!before && st.gobou.size >= st.need) {
+      sound.se('awaken');
+      const t = line(enemy.taunts, 'gobou', {});
+      if (t) await say(t);
+      await say('五つの紋が光った！　領域奥義が放てる', '');
+    }
+  };
+
   for (;;) {
+    // ===== 結界（ボス戦） =====
+    if (BAR && !st.barrier && BAR.every > 0 && ++st.sinceBarrier >= BAR.every) {
+      const bs = pickBarrier(g, st, BAR);
+      if (bs) {
+        st.barrier = { s: bs, left: BAR.turns || 2 };
+        st.sinceBarrier = 0;
+        sound.se('barrier');
+        view.update(st, g);
+        await say(line(enemy.taunts, 'barrier', { s: bs }));
+        await say(`${enemy.name}が「${SYSTEMS[bs].name}の結界」をはった！\n${SYSTEMS[bs].name}でなければ、攻撃が通らない`, '');
+      }
+    }
+
     // ===== 攻撃ターン =====
     view.update(st, g);
-    const choice = await view.command(st, g, usable, B().comboMax);
+    const choice = await view.command(st, g, usable);
     const ougi = choice === 'ougi';
     const s = ougi ? (g.tokui && pools[g.tokui].list.length ? g.tokui : strongest(g, usable)) : choice;
     const q = pickQuestion(pools[s], lvFor(s));
     const ok = await ask1(q, (ougi ? '奥義：' : '攻撃：') + SYSTEMS[s].name, 'c-' + s);
+    if (ougi) st.gobou.clear();
     if (ok) {
       // 難しい問題ほど、強い術になる
       let dmg = attackPower(g, s) * levelRate(q);
@@ -223,22 +269,60 @@ export async function run(id, opts = {}) {
       if (ougi) dmg *= B().ougiRate;
       const link = !!partner && st.partnerSystems.includes(s);
       if (link) dmg *= B().partnerRate || 1.2;
-      dmg = Math.max(B().minDamage, Math.round(dmg * dealtRate));
+      // 見切り：同じ系統ばかりだと効きが落ちる（奥義は見切られない）
+      const mRate = ougi ? 1 : st.mikiriRate(s);
+      dmg *= mRate;
+      // 結界：指定の系統（または奥義）なら破れる。ほかの系統は弾かれる
+      const bar = st.barrier;
+      const breaks = !!bar && (ougi || s === bar.s);
+      const blocked = !!bar && !breaks;
+      if (breaks) dmg *= BAR.breakRate || 1;
+      if (blocked) dmg *= BAR.blockRate || 0;
+      dmg = blocked && !(BAR.blockRate > 0) ? 0 : Math.max(B().minDamage, Math.round(dmg * dealtRate));
       st.ehp = Math.max(0, st.ehp - dmg);
-      st.combo = ougi ? 0 : Math.min(B().comboMax, st.combo + 1);
+      if (!ougi) {
+        for (const k of SYSTEM_KEYS) if (k !== s) st.mikiri[k] = Math.max(0, st.mikiri[k] - (MK.recover ?? 1));
+        st.mikiri[s]++;
+      }
+      if (breaks) st.barrier = null;
       if (ougi) { effects.fx('kokuin'); sound.se('awaken'); await sleep(500); }
-      sound.se('impact');
-      view.hitEnemy(dmg, weakHit);
+      if (dmg > 0) {
+        sound.se('impact');
+        view.hitEnemy(dmg, weakHit);
+      }
       view.update(st, g);
-      if (weakHit) st.weakKnown = true;
-      if (link && (linked++ === 0 || Math.random() < 0.4)) await say(partnerLine(partner, 'link'), partner.name);
-      await say(`${link ? '連携！　' : ''}${ougi ? '領域奥義・' : ''}${SYSTEMS[s].name}${stars(q)}が命中！　${dmg}のダメージ${weakHit ? '　――弱点を突いた！' : ''}`, '');
+      if (weakHit && !blocked) st.weakKnown = true;
+      if (blocked) {
+        await say(`${SYSTEMS[s].name}${stars(q)}は、結界に弾かれた！\n${SYSTEMS[bar.s].name}でなければ通らない……`, '');
+      } else {
+        if (link && (linked++ === 0 || Math.random() < 0.4)) await say(partnerLine(partner, 'link'), partner.name);
+        await say(`${link ? '連携！　' : ''}${ougi ? '領域奥義・' : ''}${SYSTEMS[s].name}${stars(q)}が命中！　${dmg}のダメージ` +
+          `${weakHit ? '　――弱点を突いた！' : ''}${mRate < 1 ? `\n（見切られて、威力は${Math.round(mRate * 100)}％）` : ''}`, '');
+        if (breaks) {
+          effects.fx('shake');
+          await say(line(enemy.taunts, 'barrierBreak', { s }));
+          await say('結界を破った！', '');
+        }
+      }
+      if (!ougi) await lightGobou(s);
+      // 同じ術を何度も当てると、敵が見切ったと告げる（その戦いで系統ごとに1回）
+      if (!ougi && st.mikiri[s] >= 2 && !st.mikiriSaid.has(s) && st.ehp > 0) {
+        st.mikiriSaid.add(s);
+        await say(line(enemy.taunts, 'mikiri', { s }));
+        await say(`${SYSTEMS[s].name}が見切られはじめた。ほかの術を当てると、見切りはうすれていく`, '');
+      }
     } else {
-      st.combo = 0;
+      if ((B().gobou || {}).resetOnWrong) st.gobou.clear();
       view.update(st, g);
       await say('術は不発に終わった……', '');
     }
     if (st.ehp <= 0) return finish('win');
+    // 結界は、破られなければ turns ターンで消える
+    if (st.barrier && --st.barrier.left <= 0) {
+      st.barrier = null;
+      view.update(st, g);
+      await say('結界が、ゆらいで消えた。', '');
+    }
 
     // ===== 防御ターン（看破） =====
     const target = weakestUsable(g, usable);
@@ -258,7 +342,6 @@ export async function run(id, opts = {}) {
     view.clearKanpa();
     if (dok) {
       st.streak = 0;
-      st.combo = Math.min(B().comboMax, st.combo + 1);
       const counter = Math.max(B().minDamage, Math.round(attackPower(g, target) * levelRate(dq) * B().counterRate * dealtRate));
       st.ehp = Math.max(0, st.ehp - counter);
       sound.se('impact');
@@ -267,8 +350,9 @@ export async function run(id, opts = {}) {
       await say(line(enemy.taunts, 'correct', { s: target }) || 'な……何だと！？');
       await say(`攻撃を防いだ！　反撃で ${counter} のダメージ`, '');
       if (st.ehp <= 0) return finish('win');
+      await lightGobou(target);
     } else {
-      st.combo = 0;
+      if ((B().gobou || {}).resetOnWrong) st.gobou.clear();
       const dmg = Math.round(Math.max(B().minDamage, enemy.atk - defense(g)) * B().wrongDefenseRate * takenRate);
       const wasSafe = st.php / st.pmax >= 0.3;
       st.php = Math.max(0, st.php - dmg);
@@ -317,6 +401,17 @@ export async function run(id, opts = {}) {
 /** いちばん弱い系統（出せる問題があるものの中で）。看破で狙われる */
 function weakestUsable(g, usable) {
   return [...usable].sort((a, b) => g.stats[a].lv - g.stats[b].lv || g.stats[a].exp - g.stats[b].exp)[0];
+}
+/**
+ * 結界で通る系統を決める。敵に barrier.system があればそれ。
+ * なければ、特異以外で、まだ五芒の紋が光っていない系統から選ぶ（苦手な術も使う場面をつくる）。
+ */
+function pickBarrier(g, st, bar) {
+  if (bar.system && st.usable.includes(bar.system)) return bar.system;
+  let list = st.usable.filter((k) => k !== g.tokui && !st.gobou.has(k));
+  if (!list.length) list = st.usable.filter((k) => k !== g.tokui);
+  if (!list.length) return null;
+  return list[Math.floor(Math.random() * list.length)];
 }
 function strongest(g, usable) {
   return [...usable].sort((a, b) => g.stats[b].lv - g.stats[a].lv)[0];
