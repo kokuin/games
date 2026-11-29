@@ -329,7 +329,7 @@ function showText(c, my) {
     toast('未読の文章で止まりました');
   }
 
-  portrait.show(c.speaker); // 話している人物の絵（data/characters.json）
+  portrait.show(c.speaker, c.text, c.face); // 話している人物の絵と表情（data/characters.json）
   el.name.textContent = name;
   el.text.className = 'msg-text' + (c.system ? ' system' : name ? '' : ' narr');
   el.text.textContent = '';

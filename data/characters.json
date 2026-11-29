@@ -1,11 +1,54 @@
 {
-  "_説明": "人物の絵。portraits は「物語ファイルの話者の名前」と「絵」の組み合わせで、その人物が話しているあいだ、メッセージ枠の上に絵が出る。ライバルは {ライバル} と書く。hero は主人公の絵（修行の画面に出す）。絵は assets/characters/ に置く（依頼者が生成AIで作った画像を軽くしたもの）。 タイトル画面の絵（assets/characters/title.webp）と、名前入力の画面の絵（hero_awaken.webp）は css/screens.css の .key-art で指定している。",
+  "_説明": "人物の絵。portraits は「物語ファイルの話者の名前」ごとに、表情の名前と絵の組み合わせを書く。その人物が話しているあいだ、メッセージ枠の上に絵が出る。ライバルは {ライバル} と書く。絵は assets/characters/ に置く（依頼者が生成AIで作った画像を軽くしたもの）。",
+  "_表情の決まり方": "① 物語ファイルで「レイ＠笑顔：本文」のように ＠表情 と書いたら、その表情。② 書いていなければ、セリフの中の言葉で rules の上から順に決める（words のどれかが入っていれば、その face）。③ どれにも合わなければ「通常」。その人物にない表情は使わない。",
+  "_その他": "hero は主人公の絵（修行の画面に出す）。タイトル画面の絵（title.webp）と名前入力の画面の絵（hero_awaken.webp）は css/screens.css の .key-art で指定している。",
   "portraits": {
-    "レイ": "assets/characters/rei.webp",
-    "九条カナメ": "assets/characters/kaname.webp",
-    "白石シオリ": "assets/characters/shiori.webp",
-    "{ライバル}": "assets/characters/rival.webp",
-    "灰原": "assets/characters/haibara.webp"
+    "レイ": {
+      "通常": "assets/characters/rei_normal.webp",
+      "笑顔": "assets/characters/rei_smile.webp",
+      "困り": "assets/characters/rei_trouble.webp",
+      "真剣": "assets/characters/rei_serious.webp",
+      "考える": "assets/characters/rei_think.webp",
+      "術": "assets/characters/rei.webp"
+    },
+    "九条カナメ": {
+      "通常": "assets/characters/kaname_normal.webp",
+      "笑顔": "assets/characters/kaname_smile.webp",
+      "真剣": "assets/characters/kaname_serious.webp",
+      "考える": "assets/characters/kaname_think.webp",
+      "去る": "assets/characters/kaname_leave.webp",
+      "術": "assets/characters/kaname.webp"
+    },
+    "白石シオリ": {
+      "通常": "assets/characters/shiori_normal.webp",
+      "笑顔": "assets/characters/shiori_smile.webp",
+      "困り": "assets/characters/shiori_trouble.webp",
+      "驚き": "assets/characters/shiori_surprise.webp",
+      "考える": "assets/characters/shiori_think.webp",
+      "去る": "assets/characters/shiori_leave.webp",
+      "術": "assets/characters/shiori.webp"
+    },
+    "{ライバル}": {
+      "通常": "assets/characters/jin_normal.webp",
+      "笑顔": "assets/characters/jin_smile.webp",
+      "驚き": "assets/characters/jin_surprise.webp",
+      "真剣": "assets/characters/rival.webp"
+    },
+    "灰原": {
+      "通常": "assets/characters/haibara.webp",
+      "真剣": "assets/characters/haibara_serious.webp",
+      "術": "assets/characters/haibara_magic.webp",
+      "考える": "assets/characters/haibara_book.webp",
+      "去る": "assets/characters/haibara_leave.webp",
+      "誘い": "assets/characters/haibara_tempt.webp"
+    }
   },
+  "rules": [
+    { "face": "驚き", "words": ["！？", "なっ", "まさか", "え……", "えっ"] },
+    { "face": "困り", "words": ["ごめん", "すまない", "こわい", "怖い", "さびし", "つらい", "泣", "できなかった", "逃げ", "迷った"] },
+    { "face": "笑顔", "words": ["ありがとう", "よかった", "ふふ", "うれし", "楽しみ", "おかえり", "ただいま", "約束", "いっしょに", "心強い"] },
+    { "face": "真剣", "words": ["来るぞ", "来るわ", "行くぞ", "いくぞ", "いくわよ", "撃て", "行け", "下がって", "気をつけ", "だめ", "ふり向", "！"] },
+    { "face": "考える", "words": ["記録", "計算", "かもしれない", "考え", "……？", "調べ"] }
+  ],
   "hero": "assets/characters/hero.webp"
 }

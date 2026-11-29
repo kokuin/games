@@ -111,15 +111,19 @@ export function parse(text, file) {
     if (!cur) { err(ln, '@scene より前に文章があります'); continue; }
 
     // セリフ「話者：本文」／ナレーション
-    const mm = line.match(/^([^：]{1,14})：(.*)$/);
+    // 「レイ＠笑顔：本文」のように ＠ のあとに表情を書くと、その表情の絵を出す（data/characters.json）
+    const mm = line.match(/^([^：]{1,20})：(.*)$/);
     let speaker = '';
     let body = line;
+    let face = null;
     if (mm) {
       speaker = mm[1].trim();
       body = mm[2].trim();
+      const fm = speaker.match(/^(.+?)[＠@](.+)$/);
+      if (fm) { speaker = fm[1].trim(); face = fm[2].trim(); }
       if (speaker === 'ナレーション' || speaker === 'ナレ') speaker = '';
     }
-    cur.cmds.push({ type: 'text', speaker, text: body, ln });
+    cur.cmds.push({ type: 'text', speaker, text: body, face, ln });
   }
 }
 
