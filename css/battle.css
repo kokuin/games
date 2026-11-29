@@ -158,6 +158,13 @@
 .bt-sys .btn span { font-family: var(--serif); font-size: 16px; }
 .bt-sys .btn small { font-size: 11px; color: var(--muted); letter-spacing: 0; }
 .bt-sys .btn:last-child:nth-child(odd) { grid-column: 1 / -1; }
+/* 術式（難易度の組み合わせ）を選ぶ */
+.bt-sets { display: flex; flex-direction: column; gap: 6px; }
+.bt-set { flex-direction: row; justify-content: space-between; align-items: center; min-height: 48px; padding: 6px 12px; border-left: 3px solid currentColor; }
+.bt-stars { display: flex; gap: 14px; font-size: 15px; letter-spacing: 0; color: var(--gold); }
+.bt-stars i { font-style: normal; min-width: 3.2em; text-align: left; }
+.bt-set small { font-size: 12px; color: var(--muted); letter-spacing: 0; }
+.bt-back { align-self: center; width: auto; min-height: 44px; padding: 0 18px; font-size: 13px; }
 .bt-sys .btn small b { font-weight: normal; }
 .bt-sys .btn .tag-break { color: #ffe08a; }
 .bt-sys .btn .tag-block { color: #ff7a8e; }

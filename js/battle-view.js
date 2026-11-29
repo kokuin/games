@@ -119,6 +119,40 @@ export function command(st, g, usable) {
   });
 }
 
+/**
+ * 術式（難易度の組み合わせ）を選ぶ。選んだ番号か、'back'（系統を選びなおす。攻撃のときだけ）を返す。
+ * 「威力の目安」は、難易度ごとの倍率（levelRate）の合計で、3つの中の大・中・小を出す。
+ */
+export function chooseSet(sets, { s, mode, rates }) {
+  const cmd = el['bt-cmd'];
+  const name = SYSTEMS[s].name;
+  el['bt-msg'].querySelector('.bt-speaker').textContent = '';
+  el['bt-msg'].querySelector('.bt-text').textContent = mode === 'defense'
+    ? `${name}の紋が狙われている。どの術式で受ける？\n（難しいほど、防いだときの反撃が強い）`
+    : mode === 'ougi'
+      ? `領域奥義・${name}。どの術式で放つ？`
+      : `${name}で攻める。どの術式にする？\n（難しいほど、当たったときの威力が大きい）`;
+  el['bt-msg'].classList.add('narr');
+  const power = sets.map((set) => set.reduce((a, l) => a + (rates[l - 1] || 1), 0));
+  const lo = Math.min(...power);
+  const hi = Math.max(...power);
+  const size = (p) => (lo === hi ? '中' : p === hi ? '大' : p === lo ? '小' : '中');
+  cmd.innerHTML = `<div class="bt-sets">${sets.map((set, i) =>
+    `<button class="btn c-${s} bt-set" data-i="${i}">` +
+    `<span class="bt-stars">${set.map((l) => `<i>${'★'.repeat(l)}</i>`).join('')}</span>` +
+    `<small>${mode === 'defense' ? '反撃' : '威力'}の目安：${size(power[i])}</small></button>`).join('')}</div>` +
+    (mode === 'defense' ? '' : '<button class="btn small bt-back" data-i="back">系統を選びなおす</button>');
+  return new Promise((resolve) => {
+    const ready = armAfter(500);
+    cmd.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
+      if (!ready()) return;
+      sound.se('select');
+      cmd.innerHTML = '';
+      resolve(b.dataset.i === 'back' ? 'back' : Number(b.dataset.i));
+    }));
+  });
+}
+
 /** 看破：敵の目が光り、「看破」の文字、狙われた系統の紋にひびが入る */
 export async function kanpa(target) {
   sound.se('kanpa');
