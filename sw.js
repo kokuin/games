@@ -3,7 +3,7 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = '177b2e4754';
+const VERSION = '4c4f1edae7';
 const FILES = [
   "./",
   "./assets/characters/haibara.webp",

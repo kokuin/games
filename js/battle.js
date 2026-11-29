@@ -210,6 +210,7 @@ export async function run(id, opts = {}) {
   // 制限時間（ふつうはなし。カンで答えずに、よく考えられるように）
   const time = enemy.timeLimit || B().bossTime || 0;
   const SCALE = B().damageScale ?? 1; // 1ターン3問なので、1問あたりのダメージの倍率
+  const TAKEN = B().takenScale ?? SCALE; // 防御でまちがえたときに受けるダメージの倍率
   const say = (text, speaker = enemy.name) => view.say(text, speaker);
 
   if (enemy.bgm) sound.bgm(enemy.bgm);
@@ -307,64 +308,65 @@ export async function run(id, opts = {}) {
     }
     const link = !!partner && st.partnerSystems.includes(s);
     const mRate = ougi ? 1 : st.mikiriRate(s); // 見切り：同じ系統ばかりだと効きが落ちる（奥義は見切られない）
+    // 3問すべて答えてから、まとめてダメージを出す（1問だけで倒しきれないように）
+    const marks = [];
     let hits = 0;
-    let total = 0;
+    let sum = 0;
     for (let i = 0; i < lvls.length; i++) {
       const q = pickAt(pools[s], lvls[i]);
       const ok = await ask1(q, `${ougi ? '奥義' : '攻撃'} ${i + 1}/${lvls.length}：${SYSTEMS[s].name}`, 'c-' + s);
-      if (!ok) {
-        view.update(st, g);
-        await say(`${i + 1}問目――術は不発に終わった……`, '');
-        continue;
-      }
+      marks.push(ok ? '○' : '×');
+      if (!ok) continue;
       hits++;
       // 難しい問題ほど、強い術になる
       let dmg = attackPower(g, s) * levelRate(q) * SCALE;
-      const weakHit = s === st.weak;
-      if (weakHit) dmg *= B().weakRate;
+      if (s === st.weak) dmg *= B().weakRate;
       if (s === g.tokui) dmg *= B().tokuiRate;
       if (ougi) dmg *= B().ougiRate;
       if (link) dmg *= B().partnerRate || 1.2;
-      dmg *= mRate;
-      // 結界：指定の系統（または奥義）なら破れる。ほかの系統は弾かれる
-      const bar = st.barrier;
-      const breaks = !!bar && (ougi || s === bar.s);
-      const blocked = !!bar && !breaks;
-      if (breaks) dmg *= BAR.breakRate || 1;
-      if (blocked) dmg *= BAR.blockRate || 0;
-      dmg = blocked && !(BAR.blockRate > 0) ? 0 : Math.max(B().minDamage, Math.round(dmg * dealtRate));
-      st.ehp = Math.max(0, st.ehp - dmg);
-      total += dmg;
-      if (breaks) st.barrier = null;
-      if (dmg > 0) {
-        sound.se('impact');
-        view.hitEnemy(dmg, weakHit);
-      }
-      view.update(st, g);
-      if (weakHit && !blocked) st.weakKnown = true;
-      if (blocked) {
-        await say(`${SYSTEMS[s].name}${stars(q)}は、結界に弾かれた！\n${SYSTEMS[bar.s].name}でなければ通らない……`, '');
-      } else {
-        if (link && (linked++ === 0 || Math.random() < 0.3)) await say(partnerLine(partner, 'link'), partner.name);
-        await say(`${link ? '連携！　' : ''}${ougi ? '領域奥義・' : ''}${SYSTEMS[s].name}${stars(q)}が命中！　${dmg}のダメージ` +
-          `${weakHit ? '　――弱点を突いた！' : ''}${mRate < 1 && hits === 1 ? `\n（見切られて、威力は${Math.round(mRate * 100)}％）` : ''}`, '');
-        if (breaks) {
-          effects.fx('shake');
-          await say(line(enemy.taunts, 'barrierBreak', { s }));
-          await say('結界を破った！', '');
-        }
-      }
-      if (st.ehp <= 0) return finish('win');
+      sum += dmg * mRate;
+    }
+    // 結界：指定の系統（または奥義）なら破れる。ほかの系統は弾かれる
+    const bar = st.barrier;
+    const passes = !bar || ougi || s === bar.s;
+    let total = 0;
+    if (hits > 0) {
+      let d = sum;
+      if (bar && passes) d *= BAR.breakRate || 1;
+      if (!passes) d *= BAR.blockRate || 0;
+      total = !passes && !(BAR.blockRate > 0) ? 0 : Math.max(B().minDamage, Math.round(d * dealtRate));
     }
     // 三連：全問正解なら、そのターンのダメージに追撃
-    if (hits === lvls.length && total > 0 && (B().allCorrectRate || 1) > 1) {
-      const bonus = Math.max(1, Math.round(total * (B().allCorrectRate - 1)));
-      st.ehp = Math.max(0, st.ehp - bonus);
-      sound.se('impact');
-      effects.fx('shake');
-      view.hitEnemy(bonus, false);
+    const triple = hits === lvls.length && total > 0 && (B().allCorrectRate || 1) > 1
+      ? Math.max(1, Math.round(total * (B().allCorrectRate - 1))) : 0;
+    const weakHit = hits > 0 && passes && s === st.weak;
+    if (weakHit) st.weakKnown = true;
+    const head = `${ougi ? '領域奥義・' : ''}${SYSTEMS[s].name}　${marks.join('')}`;
+    if (hits === 0) {
       view.update(st, g);
-      await say(`三連！　すべての術が決まった。追撃で ${bonus} のダメージ`, '');
+      await say(`${head}\n術は不発に終わった……`, '');
+    } else if (!passes) {
+      view.update(st, g);
+      await say(`${head}\n${total > 0 ? `結界にはばまれ、${total}のダメージしか通らない……` : '術は、結界に弾かれた！'}\n${SYSTEMS[bar.s].name}でなければ通らない`, '');
+      if (total > 0) { st.ehp = Math.max(0, st.ehp - total); view.hitEnemy(total, false); view.update(st, g); }
+      if (st.ehp <= 0) return finish('win');
+    } else {
+      const all = total + triple;
+      st.ehp = Math.max(0, st.ehp - all);
+      if (bar) st.barrier = null;
+      sound.se('impact');
+      if (triple) effects.fx('shake');
+      view.hitEnemy(all, weakHit);
+      view.update(st, g);
+      if (link && (linked++ === 0 || Math.random() < 0.3)) await say(partnerLine(partner, 'link'), partner.name);
+      await say(`${link ? '連携！　' : ''}${head}　${hits}問命中！\n合計 ${all} のダメージ` +
+        `${triple ? `（三連の追撃 ＋${triple}）` : ''}${weakHit ? '　――弱点を突いた！' : ''}` +
+        `${mRate < 1 ? `\n（見切られて、威力は${Math.round(mRate * 100)}％）` : ''}`, '');
+      if (bar) {
+        effects.fx('shake');
+        await say(line(enemy.taunts, 'barrierBreak', { s }));
+        await say('結界を破った！', '');
+      }
       if (st.ehp <= 0) return finish('win');
     }
     if (hits > 0 && !ougi) {
@@ -403,45 +405,59 @@ export async function run(id, opts = {}) {
       : line(enemy.taunts, 'kanpa', { s: target }) || `${SYSTEMS[target].name}が狙われている！`);
     const dsets = makeSets(pools[target], lvFor(target));
     const dl = dsets[await view.chooseSet(dsets, { s: target, mode: 'defense', rates: B().levelRate || [1, 1, 1] })];
+    // 3問すべて答えてから、まとめて結果を出す（受けたダメージ → 反撃の順）
+    const dmarks = [];
     let guarded = 0;
+    let wrongs = 0;
+    let counterSum = 0;
+    let takenSum = 0;
     for (let i = 0; i < dl.length; i++) {
       const dq = pickAt(pools[target], dl[i]);
       const dok = await ask1(dq, `防御 ${i + 1}/${dl.length}：${SYSTEMS[target].name}`, 'c-' + target);
+      dmarks.push(dok ? '○' : '×');
       if (dok) {
         guarded++;
-        const counter = Math.max(B().minDamage, Math.round(attackPower(g, target) * levelRate(dq) * B().counterRate * dealtRate * SCALE));
-        st.ehp = Math.max(0, st.ehp - counter);
-        sound.se('impact');
-        view.hitEnemy(counter, false);
-        view.update(st, g);
-        await say(`${i + 1}問目――攻撃を防いだ！　反撃で ${counter} のダメージ`, '');
-        if (st.ehp <= 0) { view.clearKanpa(); return finish('win'); }
+        counterSum += attackPower(g, target) * levelRate(dq) * B().counterRate * SCALE;
       } else {
-        const dmg = Math.max(B().minDamage, Math.round(Math.max(B().minDamage, enemy.atk - defense(g)) * B().wrongDefenseRate * takenRate * SCALE));
-        const wasSafe = st.php / st.pmax >= 0.3;
-        st.php = Math.max(0, st.php - dmg);
-        // HPが3割を切ったら、心臓の音（画面のふちが赤く脈打つのは battle-view）
-        if (wasSafe && st.php > 0 && st.php / st.pmax < 0.3) setTimeout(() => sound.se('heartbeat'), 400);
-        sound.se('impact');
-        effects.fx('redflash');
-        effects.fx('shake');
-        view.hitPlayer(dmg);
-        view.update(st, g);
-        await say(`${i + 1}問目――${SYSTEMS[target].name}の紋が砕かれた！　${dmg}のダメージ`, '');
-        if (st.php <= 0) { view.clearKanpa(); return finish('lose'); }
-        // ボスは、砕いた紋の力を喰らって、受けさせたダメージの分だけ体力を回復する（balance.json の bossHealRate）
-        // 敵ごとに healRate を書けば、その敵だけ回復の倍率を変えられる
-        const rate = enemy.healRate ?? B().bossHealRate ?? 0;
-        const heal = enemy.boss ? Math.min(enemy.hp - st.ehp, Math.round(dmg * rate)) : 0;
-        if (heal > 0) {
-          st.ehp += heal;
-          view.healEnemy(heal);
-          view.update(st, g);
-          await say(`${enemy.name}は、砕いた紋の力を喰らった……　体力が ${heal} 回復した`, '');
-        }
+        wrongs++;
+        takenSum += Math.max(B().minDamage, enemy.atk - defense(g)) * B().wrongDefenseRate * takenRate * TAKEN;
       }
     }
     view.clearKanpa();
+    const dhead = `防御・${SYSTEMS[target].name}　${dmarks.join('')}`;
+    if (wrongs > 0) {
+      const dmg = Math.max(B().minDamage, Math.round(takenSum));
+      const wasSafe = st.php / st.pmax >= 0.3;
+      st.php = Math.max(0, st.php - dmg);
+      // HPが3割を切ったら、心臓の音（画面のふちが赤く脈打つのは battle-view）
+      if (wasSafe && st.php > 0 && st.php / st.pmax < 0.3) setTimeout(() => sound.se('heartbeat'), 400);
+      sound.se('impact');
+      effects.fx('redflash');
+      effects.fx('shake');
+      view.hitPlayer(dmg);
+      view.update(st, g);
+      await say(`${dhead}\n${wrongs}問まちがえた――${SYSTEMS[target].name}の紋が砕かれた！　${dmg}のダメージ`, '');
+      if (st.php <= 0) return finish('lose');
+      // ボスは、砕いた紋の力を喰らって、受けさせたダメージの分だけ体力を回復する（balance.json の bossHealRate）
+      // 敵ごとに healRate を書けば、その敵だけ回復の倍率を変えられる
+      const rate = enemy.healRate ?? B().bossHealRate ?? 0;
+      const heal = enemy.boss ? Math.min(enemy.hp - st.ehp, Math.round(dmg * rate)) : 0;
+      if (heal > 0) {
+        st.ehp += heal;
+        view.healEnemy(heal);
+        view.update(st, g);
+        await say(`${enemy.name}は、砕いた紋の力を喰らった……　体力が ${heal} 回復した`, '');
+      }
+    }
+    if (guarded > 0) {
+      const counter = Math.max(B().minDamage, Math.round(counterSum * dealtRate));
+      st.ehp = Math.max(0, st.ehp - counter);
+      sound.se('impact');
+      view.hitEnemy(counter, false);
+      view.update(st, g);
+      await say(`${wrongs ? '' : dhead + '\n'}${guarded}問防いだ！　反撃で ${counter} のダメージ`, '');
+      if (st.ehp <= 0) return finish('win');
+    }
     if (guarded === dl.length) {
       st.streak = 0;
       await say(line(enemy.taunts, 'correct', { s: target }) || 'な……何だと！？');
