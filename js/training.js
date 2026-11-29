@@ -12,6 +12,7 @@ import { ask } from './quiz.js';
 import * as daily from './daily.js';
 import * as titles from './titles.js';
 import * as mastery from './mastery.js';
+import * as tests from './tests.js';
 import { $, showScreen, openOverlay, closeOverlay, escapeHtml, toast, armAfter, dialog } from './ui.js';
 
 let ctx = null; // { onExit, autosave } 修行に入ったときの情報
@@ -61,19 +62,29 @@ function home() {
   const ds = daily.status();
   const mu = mastery.masteredUnits(g);
   const tname = titles.selectedName();
+  // テスト対策（data/tests.json の current）
+  const test = tests.current();
+  const testBtn = test ? (() => {
+    const sm = tests.summary(test);
+    const left = tests.daysLeft(test);
+    return `<button class="btn tr-test" data-k="test"><span>${escapeHtml(test.name)}対策</span>` +
+      `<small>${left != null ? (left === 0 ? '今日がテスト！　' : `テストまであと ${left} 日　`) : ''}範囲 ${sm.units} 単元・覚えた ${sm.qMastered} / ${sm.qTotal} 問</small></button>`;
+  })() : '';
   view().innerHTML =
     (portrait.heroImage() ? `<div class="tr-hero-art" style="background-image:url('${portrait.heroImage()}')"></div>` : '') +
     `<h2 class="screen-head">修行</h2>` +
     `<p class="tr-sub">${tname ? `<span class="tr-title-tag">〔${escapeHtml(tname)}〕</span>` : ''}${escapeHtml(fullName(g, 'hero'))}の刻印　｜　基礎力 Lv ${base}</p>` +
     `<button class="btn tr-daily${ds.doneToday ? ' done' : ''}" data-k="daily">` +
     `<span>今日の試練${ds.doneToday ? '　―　達成！' : ''}</span>` +
-    `<small>${ds.streak ? `連続 ${ds.streak} 日` : 'きょうから連続記録を始めよう'}${ds.best > 1 ? `（最高 ${ds.best} 日）` : ''}</small></button>` +
+    `<small>${ds.streak ? `連続 ${ds.streak} 日` : 'きょうから連続記録を始めよう'}${ds.best > 1 ? `（最高 ${ds.best} 日）` : ''}` +
+    `${tests.dailyTest() ? '　｜　テスト範囲から出題中' : ''}</small></button>` +
+    testBtn +
     `<div class="tr-list">${rows}</div>` +
     `<p class="tr-master">単元マスター ${mu.mastered} / ${mu.total}　<small>（系統を選ぶと、単元ごとに見られます）</small></p>` +
     `<button class="btn tr-curse" data-k="curse" ${curses.length ? '' : 'disabled'}>` +
     `忘却の呪いを解く（${curses.length}）</button>` +
     `<div class="row-btns tr-mock"><button class="btn" data-k="mock">模擬戦</button>` +
-    `<button class="btn" data-k="mockboss">試練（制限時間）</button></div>` +
+    `<button class="btn" data-k="mockboss">試練（ボス戦）</button></div>` +
     `<button class="btn" data-k="rival">${escapeHtml(g.names.rival || 'ライバル')}と手合わせ</button>` +
     `<button class="btn" data-k="titles">称号（${titles.all().filter((t) => titles.has(t.id)).length} / ${titles.all().length}）</button>` +
     `<p class="tr-hint">★は特異系統（経験値1.5倍）。系統を選ぶと単元を選べます。</p>` +
@@ -88,6 +99,8 @@ function home() {
   view().querySelector('[data-k="mockboss"]').onclick = () => { sound.se('select'); mock('training_shade_boss'); };
   view().querySelector('[data-k="rival"]').onclick = () => { sound.se('select'); mock('rival_spar'); };
   view().querySelector('[data-k="titles"]').onclick = () => { sound.se('select'); titlesView(); };
+  const tb = view().querySelector('[data-k="test"]');
+  if (tb) tb.onclick = () => { sound.se('select'); testView(test); };
   view().querySelector('[data-k="daily"]').onclick = () => {
     sound.se('select');
     const list = daily.todaysQuestions(g);
@@ -203,9 +216,10 @@ function pick(pool, n, curseMode) {
 // 単元の問題はどれも同じ系統なので、先頭の問題の系統を使う
 const q0 = (list) => list[0];
 
-async function run(pool, { title, subject, curseMode = false, dailyMode = false }) {
+async function run(pool, { title, subject, curseMode = false, dailyMode = false, remake = null }) {
   const g = S.game;
-  const list = dailyMode ? pool : pick(pool, count, curseMode);
+  // remake があるとき（テスト対策）は、選び方をその関数にまかせる
+  const list = dailyMode ? pool : remake ? remake() : pick(pool, count, curseMode);
   if (!list.length) return;
   const res = answer.newTally();
 
@@ -228,7 +242,7 @@ async function run(pool, { title, subject, curseMode = false, dailyMode = false 
     if (saved && !dr) toast('修行の成果を記録しました');
   }
   titles.check(g);
-  result(res, { title, subject, curseMode, dailyMode, pool, dr });
+  result(res, { title, subject, curseMode, dailyMode, pool, dr, remake });
 }
 
 function result(res, again) {
@@ -253,7 +267,7 @@ function result(res, again) {
     if (!ready()) return;
     sound.se('select');
     const pool = again.curseMode ? cursedPool() : again.pool;
-    if (!pool.length) { toast('呪いはすべて解けました'); home(); return; }
+    if (!pool.length && !again.remake) { toast('呪いはすべて解けました'); home(); return; }
     run(pool, again);
   };
   view().querySelector('[data-k="home"]').onclick = () => {
@@ -261,6 +275,51 @@ function result(res, again) {
     sound.se('select');
     home();
   };
+}
+
+// ----- テスト対策：範囲の単元の成績を見て、範囲から5教科まぜて解く -----
+function testView(t) {
+  const g = S.game;
+  const left = tests.daysLeft(t);
+  const sm = tests.summary(t);
+  const blocks = tests.rangeUnits(t).map(({ subject, units: us }) =>
+    `<p class="tr-part c-${subject}">${sysName(subject)}（${SYSTEMS[subject].subject}）</p>` +
+    us.map((u) => {
+      const ms = mastery.unitStats(g, subject, u);
+      const info = `覚えた ${ms.mastered}/${ms.total}` + (ms.rate == null ? '' : `・正答率 ${ms.rate}%`);
+      return `<div class="tr-unit tr-test-unit${ms.done ? ' mastered' : ''}">` +
+        `<span>${ms.done ? '<em class="tr-badge">マスター</em>' : ''}${escapeHtml(u)}</span><small>${info}</small></div>`;
+    }).join('')).join('');
+  const weak = tests.weakUnits(t);
+  view().innerHTML =
+    `<h2 class="screen-head">${escapeHtml(t.name)}対策</h2>` +
+    `<p class="tr-sub">${left != null ? (left === 0 ? '今日がテスト本番！<br>' : `テストまで あと <b>${left}</b> 日<br>`) : ''}` +
+    `範囲 ${sm.units} 単元（マスター ${sm.mastered}）・覚えた ${sm.qMastered} / ${sm.qTotal} 問<br>` +
+    `<small>範囲の単元から、5教科まぜて出題します。まだ覚えていない問題と、忘却の呪いを優先します。</small></p>` +
+    `<p class="tr-sub">問題の数</p>` +
+    `<div class="seg tr-count">${growth.balance.training.counts.map((c) =>
+      `<button data-c="${c}" class="${c === count ? 'on' : ''}">${c}問</button>`).join('')}</div>` +
+    `<button class="btn primary" data-k="mix" ${sm.qTotal ? '' : 'disabled'}>範囲からまぜて解く</button>` +
+    `<button class="btn" data-k="weak" ${weak.length ? '' : 'disabled'}>苦手な単元をねらう` +
+    `${weak.length ? `<small>（${weak.map((w) => escapeHtml(w.unit)).join('・')}）</small>` : '<small>（全部マスター！）</small>'}</button>` +
+    `<div class="tr-list">${blocks}</div>` +
+    `<button class="btn" data-k="back">修行の入口へ</button>`;
+  view().querySelectorAll('.tr-count button').forEach((b) => b.addEventListener('click', () => {
+    sound.se('select');
+    count = Number(b.dataset.c);
+    testView(t);
+  }));
+  view().querySelector('[data-k="mix"]').onclick = () => {
+    sound.se('select');
+    run([], { title: `${t.name}対策（範囲からまぜて）`, subject: null, remake: () => tests.pickMixed(tests.pool(t), count) });
+  };
+  view().querySelector('[data-k="weak"]').onclick = () => {
+    sound.se('select');
+    const ws = tests.weakUnits(t);
+    const inWeak = (q) => ws.some((w) => w.subject === q.subject && w.unit === q.unit);
+    run([], { title: `${t.name}対策（苦手な単元）`, subject: null, remake: () => tests.pickMixed(tests.pool(t).filter(inWeak), count) });
+  };
+  bindBack(home);
 }
 
 // ----- 称号の一覧：手に入れた称号を選ぶと、名前の横に付く -----

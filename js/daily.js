@@ -3,6 +3,7 @@
 import * as profile from './profile.js';
 import * as growth from './growth.js';
 import * as Q from './questions.js';
+import * as tests from './tests.js';
 
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -39,6 +40,16 @@ export function todaysQuestions(g) {
     const chosen = [];
     const add = (q) => { if (q && !chosen.includes(q)) chosen.push(q); };
     const checked = Q.filter().filter((q) => q.part > 0);
+    // テストの直前（data/tests.json の dailyDays）は、テスト範囲から出す
+    const test = tests.dailyTest();
+    const range = test ? tests.pool(test) : [];
+    if (test && range.length >= c.count) {
+      Q.shuffle((g.curses || []).map((id) => Q.bank.byId[id]).filter((q) => q && q.checked && tests.inRange(test, q))).slice(0, c.curse).forEach(add);
+      tests.pickMixed(range.filter((q) => !chosen.includes(q)), c.count - chosen.length).forEach(add);
+      Object.assign(d, { date: today(), ids: Q.shuffle(chosen).map((q) => q.id), done: false, score: 0 });
+      profile.save();
+      return d.ids.map((id) => Q.bank.byId[id]).filter(Boolean);
+    }
     // 1. 忘却の呪い
     Q.shuffle((g.curses || []).map((id) => Q.bank.byId[id]).filter((q) => q && q.checked)).slice(0, c.curse).forEach(add);
     // 2. しばらく解いていない問題（正解したことがあり、最後の正解から何日もたっている）

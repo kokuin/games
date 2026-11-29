@@ -129,6 +129,8 @@
   pointer-events: none;
 }
 .training-view > *:not(.tr-hero-art) { position: relative; z-index: 1; }
+/* 中身が長いときに、問題数の切りかえ（.seg）などがつぶれないように */
+.training-view > * { flex-shrink: 0; }
 .training-view { position: relative; }
 
 /* 今日の試練 */
@@ -145,6 +147,20 @@
 .tr-daily small { font-size: 12px; color: var(--muted); }
 .tr-daily.done { animation: none; border-color: rgba(120, 220, 170, 0.5); color: #b8f0d4; background: rgba(20, 60, 40, 0.3); }
 @keyframes dailyGlow { 50% { box-shadow: 0 0 24px rgba(240, 180, 90, 0.5); } }
+
+/* テスト対策 */
+.tr-test {
+  flex-direction: column;
+  min-height: 60px;
+  border: 1px solid rgba(120, 170, 255, 0.65);
+  background: linear-gradient(90deg, rgba(20, 50, 110, 0.4), rgba(40, 20, 70, 0.35));
+  color: #cfe0ff;
+}
+.tr-test span { font-family: var(--serif); font-size: 18px; letter-spacing: 0.12em; }
+.tr-test small { font-size: 12px; color: var(--muted); }
+.training-view [data-k="weak"] { flex-direction: column; }
+.training-view [data-k="weak"] small { font-size: 12px; color: var(--muted); letter-spacing: 0; }
+.tr-test-unit { cursor: default; }
 
 /* 単元マスターと称号 */
 .tr-master { text-align: center; font-size: 14px; color: var(--muted); }

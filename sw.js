@@ -3,7 +3,7 @@
 // 下の VERSION と FILES は tools/build_sw.py が自動で書きかえる（手で直さない）。
 
 // BUILD:START
-const VERSION = 'f97cd2122e';
+const VERSION = '177b2e4754';
 const FILES = [
   "./",
   "./assets/characters/haibara.webp",
@@ -196,6 +196,7 @@ const FILES = [
   "./data/taunts/uro.json",
   "./data/taunts/utsushimi.json",
   "./data/taunts/uzu.json",
+  "./data/tests.json",
   "./data/titles.json",
   "./index.html",
   "./js/answer.js",
@@ -222,6 +223,7 @@ const FILES = [
   "./js/sound.js",
   "./js/state.js",
   "./js/storage.js",
+  "./js/tests.js",
   "./js/title.js",
   "./js/titles.js",
   "./js/training.js",
