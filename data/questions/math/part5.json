@@ -9,13 +9,13 @@
     "question": "空間で、平行でなく、交わりもしない2直線の位置関係を何という？",
     "choices": [
       "ねじれの位置",
-      "垂直",
-      "平行",
-      "一致"
+      "垂直の関係",
+      "平行の関係",
+      "対称の位置"
     ],
     "answer": "ねじれの位置",
     "explanation": "同じ平面上にない2直線で、平行でも交わってもいないものを「ねじれの位置にある」といいます。",
-    "checked": true
+    "checked": false
   },
   {
     "id": "math-sp-002",
@@ -214,16 +214,16 @@
     "part": 5,
     "level": 2,
     "type": "choice",
-    "question": "正多面体は全部で何種類ある？",
+    "question": "正多面体のうち、面の形が正五角形のものはどれ？",
     "choices": [
-      "5種類",
-      "3種類",
-      "6種類",
-      "無数にある"
+      "正十二面体",
+      "正二十面体",
+      "正八面体",
+      "正六面体"
     ],
-    "answer": "5種類",
-    "explanation": "正四面体・正六面体・正八面体・正十二面体・正二十面体の5種類だけです。",
-    "checked": true
+    "answer": "正十二面体",
+    "explanation": "正十二面体は正五角形の面が12枚。正四面体・正八面体・正二十面体の面は正三角形、正六面体（立方体）の面は正方形です。",
+    "checked": false
   },
   {
     "id": "math-sp-014",
@@ -254,8 +254,8 @@
     "answer": [
       "60"
     ],
-    "explanation": "3×4×5＝60（cm³）。",
-    "checked": true
+    "explanation": "直方体の体積＝縦×横×高さ。3×4×5＝60（cm³）。",
+    "checked": false
   },
   {
     "id": "math-vol-002",
@@ -488,8 +488,8 @@
     "answer": [
       "11"
     ],
-    "explanation": "15−4＝11。",
-    "checked": true
+    "explanation": "範囲＝最大値−最小値。いちばん大きい15から、いちばん小さい4をひいて 15−4＝11。",
+    "checked": false
   },
   {
     "id": "math-data-002",
@@ -502,8 +502,8 @@
     "answer": [
       "10"
     ],
-    "explanation": "合計50÷5個＝10。",
-    "checked": true
+    "explanation": "平均値＝合計÷個数。6＋8＋10＋12＋14＝50、50÷5＝10。",
+    "checked": false
   },
   {
     "id": "math-data-003",
@@ -558,8 +558,8 @@
     "answer": [
       "5"
     ],
-    "explanation": "15−10＝5（cm）。",
-    "checked": true
+    "explanation": "階級の幅は、区間の大きいほうから小さいほうをひいて 15−10＝5（cm）。",
+    "checked": false
   },
   {
     "id": "math-data-007",
@@ -658,8 +658,8 @@
     "answer": [
       "0.62"
     ],
-    "explanation": "620÷1000＝0.62。",
-    "checked": true
+    "explanation": "相対度数＝その回数÷全体の回数。620÷1000＝0.62。投げる回数が多いほど、この値が起こりやすさの目安になります。",
+    "checked": false
   },
   {
     "id": "math-prob-002",
@@ -690,7 +690,7 @@
     "answer": [
       "0.08"
     ],
-    "explanation": "40÷500＝0.08。",
-    "checked": true
+    "explanation": "相対度数＝その回数÷全体の回数。40÷500＝0.08。",
+    "checked": false
   }
 ]

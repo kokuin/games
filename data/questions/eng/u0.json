@@ -104,12 +104,12 @@
     "question": "「Nice to meet you.」（はじめまして）と言われたときの返事として、最も自然なものはどれ？",
     "choices": [
       "Nice to meet you, too.",
-      "Good night.",
-      "See you.",
-      "I'm fine."
+      "Thank you very much.",
+      "See you tomorrow, too.",
+      "I'm fine, thank you."
     ],
     "answer": "Nice to meet you, too.",
     "explanation": "「こちらこそ、はじめまして」は Nice to meet you, too. too は「〜も」の意味です。",
-    "checked": true
+    "checked": false
   }
 ]

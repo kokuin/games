@@ -1,0 +1,946 @@
+[
+  {
+    "id": "math-pm-mul-101",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "計算しよう。\n(−3)×(−4)×(−5)",
+    "answer": [
+      "-60",
+      "−60",
+      "－60"
+    ],
+    "explanation": "負の数が3つ（奇数個）なので答えは負。3×4×5＝60 で、−60。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-mul-102",
+    "subject": "math",
+    "unit": "正負の数（乗法）",
+    "part": 1,
+    "level": 2,
+    "type": "input",
+    "question": "計算しよう。\n(−2)³",
+    "answer": [
+      "-8",
+      "−8",
+      "－8"
+    ],
+    "explanation": "(−2)³＝(−2)×(−2)×(−2)。負の数を3回かけるので負になり、−8。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-sign-101",
+    "subject": "math",
+    "unit": "正負の数（符号・大小）",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "次の数のうち、いちばん小さい数はどれ？",
+    "choices": [
+      "−3",
+      "−0.5",
+      "0",
+      "＋2"
+    ],
+    "answer": "−3",
+    "explanation": "負の数は、絶対値が大きいほど小さくなります。−3 は −0.5 より小さい数です。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-sign-102",
+    "subject": "math",
+    "unit": "正負の数（符号・大小）",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "絶対値が4である数をすべて選んだものはどれ？",
+    "choices": [
+      "＋4と−4",
+      "＋4だけ",
+      "−4だけ",
+      "0と4"
+    ],
+    "answer": "＋4と−4",
+    "explanation": "絶対値は、数直線上で0からの距離です。0から4はなれた数は ＋4 と −4 の2つです。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-sign-103",
+    "subject": "math",
+    "unit": "正負の数（符号・大小）",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "−5℃より3℃高い温度は何℃？（数字だけ）",
+    "answer": [
+      "-2",
+      "−2",
+      "－2",
+      "-2℃",
+      "−2℃",
+      "－2℃"
+    ],
+    "explanation": "−5＋3＝−2 なので −2℃です。",
+    "checked": false
+  },
+  {
+    "id": "math-pm-sign-104",
+    "subject": "math",
+    "unit": "正負の数（符号・大小）",
+    "part": 1,
+    "level": 3,
+    "type": "input",
+    "question": "絶対値が3より小さい整数は、全部で何個ある？",
+    "answer": [
+      "5",
+      "5個"
+    ],
+    "explanation": "−2、−1、0、1、2 の5個です。0もふくむこと、3はふくまないことに注意。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-101",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 1,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\nx−6＝−2",
+    "answer": [
+      "4",
+      "x=4",
+      "x＝4"
+    ],
+    "explanation": "両辺に6をたすと、x＝−2＋6＝4。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-102",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "方程式を解こう。x の値を答えよう。\n4x−3＝2x＋9",
+    "answer": [
+      "6",
+      "x=6",
+      "x＝6"
+    ],
+    "explanation": "2x を左辺に、−3 を右辺に移項すると 4x−2x＝9＋3、2x＝12、x＝6。",
+    "checked": false
+  },
+  {
+    "id": "math-eq-103",
+    "subject": "math",
+    "unit": "方程式",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "方程式 x−4＝10 を解くとき、「両辺に4をたす」のは、等式のどの性質を使っている？",
+    "choices": [
+      "両辺に同じ数をたしても、等式は成り立つ",
+      "両辺から同じ数をひいても、等式は成り立つ",
+      "両辺に同じ数をかけても、等式は成り立つ",
+      "両辺を同じ数でわっても、等式は成り立つ"
+    ],
+    "answer": "両辺に同じ数をたしても、等式は成り立つ",
+    "explanation": "x−4＋4＝10＋4 として x＝14。両辺に同じ数をたしても等式は成り立ちます。",
+    "checked": false
+  },
+  {
+    "id": "math-div-101",
+    "subject": "math",
+    "unit": "正負の数（除法・四則・利用）",
+    "part": 2,
+    "level": 1,
+    "type": "input",
+    "question": "計算しよう。\n(−24)÷(−6)",
+    "answer": [
+      "4",
+      "+4",
+      "＋4"
+    ],
+    "explanation": "同じ符号どうしのわり算なので答えは正。24÷6＝4 で ＋4。",
+    "checked": false
+  },
+  {
+    "id": "math-div-102",
+    "subject": "math",
+    "unit": "正負の数（除法・四則・利用）",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "計算しよう。\n8−(−3)×4",
+    "answer": [
+      "20",
+      "+20",
+      "＋20"
+    ],
+    "explanation": "かけ算を先に計算します。(−3)×4＝−12、8−(−12)＝8＋12＝20。",
+    "checked": false
+  },
+  {
+    "id": "math-div-103",
+    "subject": "math",
+    "unit": "正負の数（除法・四則・利用）",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "整数どうしで計算するとき、答えがいつも整数になる計算の組み合わせはどれ？",
+    "choices": [
+      "加法・減法・乗法",
+      "加法・減法・乗法・除法",
+      "加法と乗法だけ",
+      "加法だけ"
+    ],
+    "answer": "加法・減法・乗法",
+    "explanation": "整数どうしのたし算・ひき算・かけ算の答えは、いつも整数です。わり算は 1÷2＝0.5 のように整数にならないことがあります。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-101",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "a×a×a×b を、文字式の表し方にしたがって書いたものはどれ？",
+    "choices": [
+      "a³b",
+      "3ab",
+      "a³×b",
+      "ab³"
+    ],
+    "answer": "a³b",
+    "explanation": "同じ文字のかけ算は累乗の指数を使って a³、×は省きます。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-102",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "1個 x 円のパンを3個買って、1000円出したときのおつりを表す式はどれ？",
+    "choices": [
+      "1000−3x（円）",
+      "3x−1000（円）",
+      "1000−x＋3（円）",
+      "1000x−3（円）"
+    ],
+    "answer": "1000−3x（円）",
+    "explanation": "代金は 3x 円。おつり＝出したお金−代金なので 1000−3x（円）です。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-103",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "「1冊 a 円のノート5冊の代金は、1000円より安い」を不等式で表したものはどれ？",
+    "choices": [
+      "5a＜1000",
+      "5a＞1000",
+      "5a≦1000",
+      "a＋5＜1000"
+    ],
+    "answer": "5a＜1000",
+    "explanation": "代金は 5a 円。「1000円より安い」は1000円をふくまないので、＜ を使います。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-104",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "「x の2倍に3を加えた数は、y 以上である」を不等式で表したものはどれ？",
+    "choices": [
+      "2x＋3≧y",
+      "2x＋3≦y",
+      "2x＋3＞y",
+      "2(x＋3)≧y"
+    ],
+    "answer": "2x＋3≧y",
+    "explanation": "「以上」は等しい場合もふくむので ≧。「x の2倍に3を加えた数」は 2x＋3 です。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-105",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "3x＋5−x＋2 を計算したものはどれ？",
+    "choices": [
+      "2x＋7",
+      "4x＋7",
+      "2x＋3",
+      "4x＋3"
+    ],
+    "answer": "2x＋7",
+    "explanation": "文字の項どうし 3x−x＝2x、数の項どうし 5＋2＝7 をまとめて 2x＋7。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-106",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 3,
+    "type": "choice",
+    "question": "4(2x−3)−2(x−5) を計算したものはどれ？",
+    "choices": [
+      "6x−2",
+      "6x−22",
+      "10x−2",
+      "6x＋2"
+    ],
+    "answer": "6x−2",
+    "explanation": "8x−12−2x＋10＝6x−2。−2 をかっこの中の −5 にかけると ＋10 になることに注意。",
+    "checked": false
+  },
+  {
+    "id": "math-expr-107",
+    "subject": "math",
+    "unit": "文字と式",
+    "part": 2,
+    "level": 2,
+    "type": "input",
+    "question": "x＝−3 のとき、x² の値を求めよう。",
+    "answer": [
+      "9",
+      "+9",
+      "＋9"
+    ],
+    "explanation": "x²＝(−3)²＝(−3)×(−3)＝9。−3² （＝−9）とまちがえないように、かっこをつけて代入します。",
+    "checked": false
+  },
+  {
+    "id": "math-app-101",
+    "subject": "math",
+    "unit": "1次方程式の利用",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "ある数を3倍して5をひくと、ある数に7を加えた数と等しくなる。ある数を求めよう。",
+    "answer": [
+      "6"
+    ],
+    "explanation": "ある数を x とすると 3x−5＝x＋7。2x＝12、x＝6。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-101",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 1,
+    "type": "input",
+    "question": "比例式を解こう。x の値を答えよう。\nx：12＝3：4",
+    "answer": [
+      "9",
+      "x=9",
+      "x＝9"
+    ],
+    "explanation": "a：b＝c：d ならば ad＝bc。4x＝12×3＝36、x＝9。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-102",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 1,
+    "type": "input",
+    "question": "比例式を解こう。x の値を答えよう。\n6：x＝3：7",
+    "answer": [
+      "14",
+      "x=14",
+      "x＝14"
+    ],
+    "explanation": "3x＝6×7＝42、x＝14。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-103",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 3,
+    "type": "input",
+    "question": "比例式を解こう。x の値を答えよう。\n(x＋2)：5＝4：2",
+    "answer": [
+      "8",
+      "x=8",
+      "x＝8"
+    ],
+    "explanation": "2(x＋2)＝5×4＝20、x＋2＝10、x＝8。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-104",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 1,
+    "type": "input",
+    "question": "比例式を解こう。x の値を答えよう。\n2：3＝x：15",
+    "answer": [
+      "10",
+      "x=10",
+      "x＝10"
+    ],
+    "explanation": "3x＝2×15＝30、x＝10。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-105",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "砂糖と小麦粉を 3：8 の割合で混ぜる。小麦粉を400g使うとき、砂糖は何g？（数字だけ）",
+    "answer": [
+      "150",
+      "150g"
+    ],
+    "explanation": "砂糖を x g とすると 3：8＝x：400。8x＝1200、x＝150。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-106",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 2,
+    "type": "input",
+    "question": "姉と妹の持っているお金の比は 5：3 で、姉は1500円持っている。妹は何円持っている？（数字だけ）",
+    "answer": [
+      "900",
+      "900円"
+    ],
+    "explanation": "妹を x 円とすると 5：3＝1500：x。5x＝4500、x＝900。",
+    "checked": false
+  },
+  {
+    "id": "math-ratio-107",
+    "subject": "math",
+    "unit": "比例式",
+    "part": 3,
+    "level": 1,
+    "type": "choice",
+    "question": "a：b＝c：d のとき、必ず成り立つ式はどれ？",
+    "choices": [
+      "ad＝bc",
+      "ac＝bd",
+      "ab＝cd",
+      "a＋d＝b＋c"
+    ],
+    "answer": "ad＝bc",
+    "explanation": "比例式では、外側どうしの積と内側どうしの積が等しくなります（ad＝bc）。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-101",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "六角柱の辺の数はいくつ？",
+    "answer": [
+      "18",
+      "18本"
+    ],
+    "explanation": "上の底面に6本、下の底面に6本、側面の辺が6本で、6×3＝18本です。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-102",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "五角錐の面の数はいくつ？",
+    "answer": [
+      "6",
+      "6つ"
+    ],
+    "explanation": "底面が1つ、側面の三角形が5つで、合わせて6つです。",
+    "checked": false
+  },
+  {
+    "id": "math-solid-103",
+    "subject": "math",
+    "unit": "いろいろな立体",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "底面が円で、側面が曲面になっていて、先がとがった立体はどれ？",
+    "choices": [
+      "円錐",
+      "円柱",
+      "球",
+      "三角錐"
+    ],
+    "answer": "円錐",
+    "explanation": "円錐は、底面が円で、頂点に向かってとがった立体です。円柱は底面が2つあります。",
+    "checked": false
+  },
+  {
+    "id": "math-cons-101",
+    "subject": "math",
+    "unit": "基本の作図",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "線分ABの中点を作図で求める方法として正しいものはどれ？",
+    "choices": [
+      "線分ABの垂直二等分線をひき、ABとの交点をとる",
+      "線分ABの長さを、ものさしで測って半分にする",
+      "点Aを中心に、線分ABを半径とする円をかく",
+      "角の二等分線をひき、ABとの交点をとる"
+    ],
+    "answer": "線分ABの垂直二等分線をひき、ABとの交点をとる",
+    "explanation": "垂直二等分線は線分のちょうど真ん中を通るので、ABとの交点が中点です。作図では、ものさしの目もりは使いません。",
+    "checked": false
+  },
+  {
+    "id": "math-cons-102",
+    "subject": "math",
+    "unit": "基本の作図",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "角の二等分線上の点には、どんな性質がある？",
+    "choices": [
+      "角の2辺までの距離が等しい",
+      "角の頂点からの距離が等しい",
+      "角の2辺の長さが等しい",
+      "角の2辺とそれぞれ平行になる"
+    ],
+    "answer": "角の2辺までの距離が等しい",
+    "explanation": "角の二等分線上のどの点も、角をつくる2つの辺までの距離が等しくなります。",
+    "checked": false
+  },
+  {
+    "id": "math-cons-103",
+    "subject": "math",
+    "unit": "基本の作図",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "線分の垂直二等分線上の点には、どんな性質がある？",
+    "choices": [
+      "線分の両端からの距離が等しい",
+      "線分の中点からの距離が等しい",
+      "線分と平行な直線上にある",
+      "線分の片方の端に近い"
+    ],
+    "answer": "線分の両端からの距離が等しい",
+    "explanation": "垂直二等分線上のどの点も、線分の両端（2点）からの距離が等しくなります。",
+    "checked": false
+  },
+  {
+    "id": "math-cons-104",
+    "subject": "math",
+    "unit": "基本の作図",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "線分ABの垂直二等分線を作図するとき、最初にすることはどれ？",
+    "choices": [
+      "点A、Bを中心として、等しい半径の円をかく",
+      "点Aを中心に、半径の決まった円を1つだけかく",
+      "線分ABの真ん中を、ものさしで測って決める",
+      "点Aを通る直線を、分度器で90°にひく"
+    ],
+    "answer": "点A、Bを中心として、等しい半径の円をかく",
+    "explanation": "A、Bを中心に同じ半径の円（弧）をかき、その2つの交点を結ぶと垂直二等分線になります。",
+    "checked": false
+  },
+  {
+    "id": "math-cons-105",
+    "subject": "math",
+    "unit": "基本の作図",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "円Oの周上の点Pを通る接線は、どんな直線？",
+    "choices": [
+      "半径OPに垂直な直線",
+      "半径OPと平行な直線",
+      "点Pと中心Oを通る直線",
+      "半径OPと45°で交わる直線"
+    ],
+    "answer": "半径OPに垂直な直線",
+    "explanation": "円の接線は、接点を通る半径に垂直です。だから、OPを延長して点Pで垂線をひけば接線になります。",
+    "checked": false
+  },
+  {
+    "id": "math-cons-106",
+    "subject": "math",
+    "unit": "基本の作図",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "45°の角を作図する方法として正しいものはどれ？",
+    "choices": [
+      "90°の角を作図し、その角の二等分線をひく",
+      "60°の角を作図し、その角の二等分線をひく",
+      "正三角形の1つの角を、そのまま使う",
+      "180°の角を作図し、それを3等分する"
+    ],
+    "answer": "90°の角を作図し、その角の二等分線をひく",
+    "explanation": "垂線で90°をつくり、それを二等分すると45°になります。60°を二等分すると30°です。",
+    "checked": false
+  },
+  {
+    "id": "math-cons-107",
+    "subject": "math",
+    "unit": "基本の作図",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "直線ℓ上にない点Pを通る、ℓの垂線を作図するとき、最初にすることはどれ？",
+    "choices": [
+      "点Pを中心とする円をかき、ℓとの交点を2つつくる",
+      "点Pからℓへ、分度器で90°の線をひく",
+      "ℓ上の好きな点を中心に、円を1つだけかく",
+      "点Pを通り、ℓと平行な直線をひく"
+    ],
+    "answer": "点Pを中心とする円をかき、ℓとの交点を2つつくる",
+    "explanation": "Pを中心とする円とℓの2つの交点から、等しい半径の円をかき、その交点とPを結ぶと垂線になります。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-101",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "ペットボトルのキャップを1000回投げたら、表向きが380回だった。表向きになる相対度数を求めよう。",
+    "answer": [
+      "0.38"
+    ],
+    "explanation": "相対度数＝その回数÷全体の回数。380÷1000＝0.38。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-102",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "相対度数がとる値の範囲として正しいものはどれ？",
+    "choices": [
+      "0以上1以下",
+      "0より大きく1より小さい",
+      "1以上100以下",
+      "−1以上1以下"
+    ],
+    "answer": "0以上1以下",
+    "explanation": "一度も起こらなければ0、毎回起これば1。だから相対度数は0以上1以下です。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-103",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "同じ実験の回数をどんどん増やしていくと、相対度数はどうなる？",
+    "choices": [
+      "ある一定の値に近づいていく",
+      "どんどん大きくなっていく",
+      "どんどん小さくなっていく",
+      "毎回まったく同じ値になる"
+    ],
+    "answer": "ある一定の値に近づいていく",
+    "explanation": "回数を多くすると、相対度数のばらつきが小さくなり、一定の値に近づきます。この値を起こりやすさの目安にします。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-104",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "あることがらの起こりやすさ（相対度数）が0.35であるとき、2000回行うと、およそ何回起こると考えられる？（数字だけ）",
+    "answer": [
+      "700",
+      "700回"
+    ],
+    "explanation": "全体の回数×相対度数 で考えます。2000×0.35＝700（回）。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-105",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "ボタンを1200回投げたら、表が420回出た。表が出る相対度数を求めよう。",
+    "answer": [
+      "0.35"
+    ],
+    "explanation": "相対度数＝表が出た回数÷全体の回数。420÷1200＝0.35。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-106",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "「必ず起こることがら」の起こりやすさを数で表すと、どれになる？",
+    "choices": [
+      "1",
+      "0",
+      "0.5",
+      "100"
+    ],
+    "answer": "1",
+    "explanation": "毎回必ず起こるので、相対度数は 回数÷回数＝1 になります。決して起こらないことがらは0です。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-107",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "あるびんのふたを投げると、上向きになる相対度数は0.6だった。下向きになる相対度数を求めよう。（上向きか下向きのどちらかになるものとする）",
+    "answer": [
+      "0.4"
+    ],
+    "explanation": "上向きと下向きの相対度数の合計は1なので、1−0.6＝0.4。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-108",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "くじAは200回引いて当たりが50回、くじBは300回引いて当たりが72回だった。当たりやすいと考えられるのはどちら？",
+    "choices": [
+      "くじA",
+      "くじB",
+      "どちらも同じ",
+      "回数がちがうので比べられない"
+    ],
+    "answer": "くじA",
+    "explanation": "回数がちがうときは相対度数で比べます。Aは50÷200＝0.25、Bは72÷300＝0.24 なので、Aのほうが当たりやすいと考えられます。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-109",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 3,
+    "type": "choice",
+    "question": "画びょうを投げる実験で、上向きの相対度数は100回で0.42、1000回で0.381、2000回で0.378だった。上向きになる起こりやすさの目安として、最も適切なものはどれ？",
+    "choices": [
+      "2000回のときの0.378",
+      "100回のときの0.42",
+      "3つの中で最大の0.42",
+      "3つの値の平均の0.393"
+    ],
+    "answer": "2000回のときの0.378",
+    "explanation": "回数が多いほど、相対度数は安定した値に近づきます。いちばん回数の多い結果を目安にします。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-110",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "あるコインを1000回投げると、表が出る相対度数は0.47だった。表は何回出た？（数字だけ）",
+    "answer": [
+      "470",
+      "470回"
+    ],
+    "explanation": "回数＝全体の回数×相対度数。1000×0.47＝470（回）。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-111",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "相対度数を求める式として正しいものはどれ？",
+    "choices": [
+      "ことがらの起こった回数÷全体の回数",
+      "全体の回数÷ことがらの起こった回数",
+      "ことがらの起こった回数−全体の回数",
+      "全体の回数×ことがらの起こった回数"
+    ],
+    "answer": "ことがらの起こった回数÷全体の回数",
+    "explanation": "相対度数は、全体のうちどれだけの割合で起こったかを表す値です。",
+    "checked": false
+  },
+  {
+    "id": "math-prob-112",
+    "subject": "math",
+    "unit": "ことがらの起こりやすさ",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "ある工場で、不良品ができる相対度数は0.02である。この工場で3000個つくると、不良品はおよそ何個できると考えられる？（数字だけ）",
+    "answer": [
+      "60",
+      "60個"
+    ],
+    "explanation": "3000×0.02＝60（個）。",
+    "checked": false
+  },
+  {
+    "id": "math-data-101",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "データ：3, 5, 8, 10, 14, 15\n中央値を求めよう。",
+    "answer": [
+      "9"
+    ],
+    "explanation": "データが6個（偶数個）なので、真ん中の2つ（8と10）の平均。(8＋10)÷2＝9。",
+    "checked": false
+  },
+  {
+    "id": "math-data-102",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 1,
+    "type": "input",
+    "question": "データ：1, 2, 2, 3, 3, 3, 4\n最頻値を求めよう。",
+    "answer": [
+      "3"
+    ],
+    "explanation": "いちばん多く出てくる値が最頻値です。3が3回でいちばん多いので、最頻値は3。",
+    "checked": false
+  },
+  {
+    "id": "math-data-103",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "「10cm以上15cm未満」の階級の階級値を求めよう。（数字だけ）",
+    "answer": [
+      "12.5",
+      "12.5cm"
+    ],
+    "explanation": "階級値は階級の真ん中の値。(10＋15)÷2＝12.5（cm）。",
+    "checked": false
+  },
+  {
+    "id": "math-data-104",
+    "subject": "math",
+    "unit": "データの活用",
+    "part": 5,
+    "level": 2,
+    "type": "choice",
+    "question": "「累積相対度数」の説明として正しいものはどれ？",
+    "choices": [
+      "最小の階級から、その階級までの相対度数の合計",
+      "その階級の度数を、全体の度数でわった値",
+      "最大の階級から、その階級までの度数の合計",
+      "その階級の、ちょうど真ん中の値"
+    ],
+    "answer": "最小の階級から、その階級までの相対度数の合計",
+    "explanation": "累積相対度数は、小さいほうの階級から順に相対度数をたしていった値です。最後の階級では1になります。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-101",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "半径3cmの球の体積を求めよう。（π を使って答えよう）",
+    "answer": [
+      "36π",
+      "36パイ",
+      "36pi",
+      "36πcm3",
+      "36πcm³",
+      "36パイcm3",
+      "36パイcm³",
+      "36picm3",
+      "36picm³"
+    ],
+    "explanation": "球の体積＝4/3×π×半径³。4/3×π×3³＝36π（cm³）。",
+    "checked": false
+  },
+  {
+    "id": "math-vol-102",
+    "subject": "math",
+    "unit": "立体の表面積と体積",
+    "part": 5,
+    "level": 2,
+    "type": "input",
+    "question": "半径5cmの球の表面積を求めよう。（π を使って答えよう）",
+    "answer": [
+      "100π",
+      "100パイ",
+      "100pi",
+      "100πcm2",
+      "100πcm²",
+      "100パイcm2",
+      "100パイcm²",
+      "100picm2",
+      "100picm²"
+    ],
+    "explanation": "球の表面積＝4×π×半径²。4×π×5²＝100π（cm²）。",
+    "checked": false
+  },
+  {
+    "id": "math-sp-101",
+    "subject": "math",
+    "unit": "立体の見方と調べ方",
+    "part": 5,
+    "level": 1,
+    "type": "choice",
+    "question": "投影図で、立面図が長方形、平面図が円になる立体はどれ？",
+    "choices": [
+      "円柱",
+      "円錐",
+      "球",
+      "四角柱"
+    ],
+    "answer": "円柱",
+    "explanation": "正面から見ると長方形、真上から見ると円に見えるのは円柱です。円錐の立面図は三角形です。",
+    "checked": false
+  }
+]

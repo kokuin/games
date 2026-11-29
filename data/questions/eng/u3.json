@@ -50,8 +50,8 @@
       "When"
     ],
     "answer": "Who",
-    "explanation": "「だれ」を聞くので Who。",
-    "checked": true
+    "explanation": "「あの男の人はだれですか」と人を聞くので Who。答えの He's my uncle.（おじです）もヒントになります。",
+    "checked": false
   },
   {
     "id": "eng-u3-004",
@@ -211,12 +211,12 @@
     "question": "What do you want to be?\n― (　)",
     "choices": [
       "I want to be a doctor.",
-      "I'm a doctor.",
-      "I want a doctor.",
-      "Yes, I do."
+      "I want to see a doctor.",
+      "I'm a doctor now.",
+      "Yes, I want to be."
     ],
     "answer": "I want to be a doctor.",
-    "explanation": "「何になりたいか」と聞かれているので、want to be 〜（〜になりたい）で答えます。",
-    "checked": true
+    "explanation": "「何になりたいか」と聞かれているので、want to be 〜（〜になりたい）で答えます。want to see a doctor は「医者にみてもらいたい」という意味です。",
+    "checked": false
   }
 ]

@@ -8,14 +8,14 @@
     "type": "choice",
     "question": "音を出している物体を何という？",
     "choices": [
-      "音源（発音体）",
+      "音源",
       "光源",
       "焦点",
       "振幅"
     ],
-    "answer": "音源（発音体）",
+    "answer": "音源",
     "explanation": "たいこやギターの弦のように、振動して音を出しているものを音源（発音体）といいます。",
-    "checked": true
+    "checked": false
   },
   {
     "id": "sci-sound-002",

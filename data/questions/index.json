@@ -58,6 +58,11 @@
     "math/part5.json",
     "sci/earth.json",
     "soc/regions.json",
-    "jpn/part5.json"
+    "jpn/part5.json",
+    "jpn/plus.json",
+    "math/plus.json",
+    "sci/plus.json",
+    "soc/plus.json",
+    "eng/plus.json"
   ]
 }

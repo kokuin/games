@@ -1,0 +1,440 @@
+[
+  {
+    "id": "eng-u0-101",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "input",
+    "question": "アルファベットで、G の次の文字を大文字で書こう。",
+    "answer": [
+      "H"
+    ],
+    "explanation": "A B C D E F G H …… の順です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-102",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "大文字「D」の小文字はどれ？",
+    "choices": [
+      "d",
+      "b",
+      "p",
+      "q"
+    ],
+    "answer": "d",
+    "explanation": "b と d、p と q は形がにているので注意。D の小文字は d です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-103",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "ふつうの英文の終わりにつける記号はどれ？",
+    "choices": [
+      "ピリオド（.）",
+      "コンマ（,）",
+      "クエスチョンマーク（?）",
+      "アポストロフィ（'）"
+    ],
+    "answer": "ピリオド（.）",
+    "explanation": "ふつうの文の終わりにはピリオド、たずねる文の終わりにはクエスチョンマークをつけます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-104",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「How are you」のあとにつける記号はどれ？",
+    "choices": [
+      "?",
+      ".",
+      ",",
+      "!"
+    ],
+    "answer": "?",
+    "explanation": "たずねる文（疑問文）の終わりには、クエスチョンマーク（?）をつけます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-105",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "英文を書くとき、単語と単語の間はどうする？",
+    "choices": [
+      "小文字1文字分くらいあける",
+      "まったくあけずに続けて書く",
+      "大きく5文字分くらいあける",
+      "1行ずつ改行して書く"
+    ],
+    "answer": "小文字1文字分くらいあける",
+    "explanation": "単語と単語の間は、小文字1文字分くらいのすきまをあけて書きます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-106",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "夜、寝る前や別れるときのあいさつとして正しいものはどれ？",
+    "choices": [
+      "Good night.",
+      "Good morning.",
+      "Good afternoon.",
+      "Good evening."
+    ],
+    "answer": "Good night.",
+    "explanation": "Good night. は「おやすみなさい」。Good evening. は夜に会ったときの「こんばんは」です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-107",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 2,
+    "type": "choice",
+    "question": "文の途中でも、いつも大文字で書く単語はどれ？",
+    "choices": [
+      "I（私は）",
+      "you（あなたは）",
+      "he（彼は）",
+      "she（彼女は）"
+    ],
+    "answer": "I（私は）",
+    "explanation": "「私は」を表す I は、文のどこにあっても大文字で書きます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u0-108",
+    "subject": "eng",
+    "unit": "Unit 0 アルファベット・英文の書き方",
+    "part": 1,
+    "level": 1,
+    "type": "choice",
+    "question": "「Thank you.」と言われたときの返事として、最も自然なものはどれ？",
+    "choices": [
+      "You're welcome.",
+      "I'm so sorry.",
+      "See you later.",
+      "Me, too. Thanks."
+    ],
+    "answer": "You're welcome.",
+    "explanation": "You're welcome. は「どういたしまして」という意味です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-101",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入る語はどれ？\n(　) do you go to school? ― By bike.",
+    "choices": [
+      "How",
+      "What",
+      "Where",
+      "When"
+    ],
+    "answer": "How",
+    "explanation": "「どうやって」と方法をたずねるときは How を使います。By bike.（自転車で）と答えています。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-102",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入る語はどれ？\n(　) is your birthday? ― It's May 5.",
+    "choices": [
+      "When",
+      "Where",
+      "Who",
+      "How"
+    ],
+    "answer": "When",
+    "explanation": "「いつ」をたずねるときは When を使います。",
+    "checked": false
+  },
+  {
+    "id": "eng-u3-103",
+    "subject": "eng",
+    "unit": "Unit 3 疑問詞・I want to",
+    "part": 2,
+    "level": 2,
+    "type": "order",
+    "question": "「私はピアノをひきたい。」となるように並べよう。",
+    "choices": [
+      "I",
+      "want",
+      "to",
+      "play",
+      "the",
+      "piano"
+    ],
+    "answer": [
+      "I",
+      "want",
+      "to",
+      "play",
+      "the",
+      "piano"
+    ],
+    "explanation": "「〜したい」は want to ＋ 動詞の原形。楽器をひくときは play the ＋ 楽器名です。",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-101",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nHow many (　) do you have?",
+    "choices": [
+      "pens",
+      "pen",
+      "a pen",
+      "pen's"
+    ],
+    "answer": "pens",
+    "explanation": "How many のあとの名詞は、複数形にします。",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-102",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "「ここで走ってはいけません。」を正しく表した英文はどれ？",
+    "choices": [
+      "Don't run here.",
+      "Not run here.",
+      "You don't run here.",
+      "Doesn't run here."
+    ],
+    "answer": "Don't run here.",
+    "explanation": "「〜してはいけません」は Don't ＋ 動詞の原形 で始めます。",
+    "checked": false
+  },
+  {
+    "id": "eng-u4-103",
+    "subject": "eng",
+    "unit": "Unit 4 How many・命令文・名詞の複数形",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\n(　) do you like? ― I like green.",
+    "choices": [
+      "What color",
+      "What sport",
+      "How many",
+      "Which is"
+    ],
+    "answer": "What color",
+    "explanation": "「何色が好き？」とたずねているので What color。What ＋ 名詞で「何の〜」になります。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-101",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nMy sister (　) tennis every day.",
+    "choices": [
+      "plays",
+      "play",
+      "playing",
+      "is play"
+    ],
+    "answer": "plays",
+    "explanation": "主語が My sister（三人称単数）で現在の文なので、動詞に s をつけて plays。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-102",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 2,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nI enjoy (　) books.",
+    "choices": [
+      "reading",
+      "read",
+      "to reading",
+      "reads"
+    ],
+    "answer": "reading",
+    "explanation": "enjoy のあとは動詞の ing形（動名詞）を使います。enjoy reading で「読むのを楽しむ」。",
+    "checked": false
+  },
+  {
+    "id": "eng-u5-103",
+    "subject": "eng",
+    "unit": "Unit 5 三人称単数現在形・動名詞・前置詞",
+    "part": 2,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nI go to bed (　) ten.",
+    "choices": [
+      "at",
+      "on",
+      "in",
+      "for"
+    ],
+    "answer": "at",
+    "explanation": "時刻の前には at を使います。曜日には on、月や年には in を使います。",
+    "checked": false
+  },
+  {
+    "id": "eng-prog-101",
+    "subject": "eng",
+    "unit": "現在進行形（復習）",
+    "part": 4,
+    "level": 2,
+    "type": "input",
+    "question": "get の ing形を書こう。",
+    "answer": [
+      "getting"
+    ],
+    "explanation": "「短い母音＋子音字」で終わる語は、最後の文字を重ねて ing。get → getting。",
+    "checked": false
+  },
+  {
+    "id": "eng-prog-102",
+    "subject": "eng",
+    "unit": "現在進行形（復習）",
+    "part": 4,
+    "level": 1,
+    "type": "input",
+    "question": "come の ing形を書こう。",
+    "answer": [
+      "coming"
+    ],
+    "explanation": "e で終わる語は、e をとって ing。come → coming。",
+    "checked": false
+  },
+  {
+    "id": "eng-prog-103",
+    "subject": "eng",
+    "unit": "現在進行形（復習）",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入るものはどれ？\nLook! The birds (　) in the sky.",
+    "choices": [
+      "are flying",
+      "is flying",
+      "fly",
+      "flying"
+    ],
+    "answer": "are flying",
+    "explanation": "Look!（見て！）があるので「今〜している」の現在進行形。主語が複数なので are flying。",
+    "checked": false
+  },
+  {
+    "id": "eng-prog-104",
+    "subject": "eng",
+    "unit": "現在進行形（復習）",
+    "part": 4,
+    "level": 2,
+    "type": "choice",
+    "question": "Is Ken studying now? に「いいえ」で答える文として正しいものはどれ？",
+    "choices": [
+      "No, he isn't.",
+      "No, he doesn't.",
+      "No, he isn't study.",
+      "No, Ken not."
+    ],
+    "answer": "No, he isn't.",
+    "explanation": "Is 〜? の疑問文には、is を使って答えます。Ken は he に置きかえて No, he isn't.",
+    "checked": false
+  },
+  {
+    "id": "eng-prog-105",
+    "subject": "eng",
+    "unit": "現在進行形（復習）",
+    "part": 4,
+    "level": 3,
+    "type": "order",
+    "question": "「彼女は今、テレビを見ていません。」となるように並べよう。",
+    "choices": [
+      "She",
+      "is",
+      "not",
+      "watching",
+      "TV",
+      "now"
+    ],
+    "answer": [
+      "She",
+      "is",
+      "not",
+      "watching",
+      "TV",
+      "now"
+    ],
+    "explanation": "現在進行形の否定文は be動詞のあとに not。She is not watching TV now.",
+    "checked": false
+  },
+  {
+    "id": "eng-prog-106",
+    "subject": "eng",
+    "unit": "現在進行形（復習）",
+    "part": 4,
+    "level": 3,
+    "type": "choice",
+    "question": "「私は犬が好きです。」を正しく表した英文はどれ？",
+    "choices": [
+      "I like dogs.",
+      "I'm liking dogs.",
+      "I am like dogs.",
+      "I liking dogs."
+    ],
+    "answer": "I like dogs.",
+    "explanation": "like（好きだ）は状態を表す動詞なので、ふつう進行形にしません。be動詞と一般動詞も、いっしょには使いません。",
+    "checked": false
+  },
+  {
+    "id": "eng-prog-107",
+    "subject": "eng",
+    "unit": "現在進行形（復習）",
+    "part": 4,
+    "level": 1,
+    "type": "choice",
+    "question": "（　）に入る語はどれ？\n(　) are you cooking? ― Curry.",
+    "choices": [
+      "What",
+      "Where",
+      "Who",
+      "When"
+    ],
+    "answer": "What",
+    "explanation": "「何を料理しているの？」とたずねているので What。Curry.（カレー）と答えています。",
+    "checked": false
+  }
+]

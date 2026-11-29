@@ -498,13 +498,13 @@
     "question": "I usually walk to school, but today I (　) the bus.",
     "choices": [
       "am taking",
-      "take",
-      "takes",
-      "taking"
+      "is taking",
+      "am take",
+      "takes"
     ],
     "answer": "am taking",
     "explanation": "usually（ふだん）は現在形、today（今日だけ・今）は現在進行形で表します。",
-    "checked": true
+    "checked": false
   },
   {
     "id": "eng-u7-012",
@@ -622,7 +622,7 @@
     "part": 3,
     "level": 3,
     "type": "choice",
-    "question": "正しい英文はどれ？",
+    "question": "「私の兄は今、昼ごはんを食べています。」を正しく表した英文はどれ？",
     "choices": [
       "My brother is having lunch now.",
       "My brother is have lunch now.",
@@ -631,6 +631,6 @@
     ],
     "answer": "My brother is having lunch now.",
     "explanation": "have は「持っている」の意味では進行形にしませんが、「食べる」の意味なら is having lunch とできます。",
-    "checked": true
+    "checked": false
   }
 ]

@@ -150,7 +150,7 @@
     "part": 1,
     "level": 2,
     "type": "choice",
-    "question": "正しい英文はどれ？",
+    "question": "正しい英文はどれ？（be動詞と一般動詞の使い分け）",
     "choices": [
       "I am from Tokyo.",
       "I am like cats.",
@@ -159,7 +159,7 @@
     ],
     "answer": "I am from Tokyo.",
     "explanation": "be動詞（am）と一般動詞（like・play）は、ふつう1つの文にいっしょに使いません。「忙しくない」は I'm not busy. です。",
-    "checked": true
+    "checked": false
   },
   {
     "id": "eng-u1-010",

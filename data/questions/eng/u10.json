@@ -243,7 +243,7 @@
     "part": 5,
     "level": 3,
     "type": "choice",
-    "question": "正しい英文はどれ？",
+    "question": "「私たちは10時に眠っていませんでした。」を正しく表した英文はどれ？",
     "choices": [
       "We weren't sleeping at ten.",
       "We didn't sleeping at ten.",
@@ -252,7 +252,7 @@
     ],
     "answer": "We weren't sleeping at ten.",
     "explanation": "過去進行形の否定文は was / were ＋ not ＋ 〜ing。主語 We なので weren't。",
-    "checked": true
+    "checked": false
   },
   {
     "id": "eng-u10-015",
@@ -444,12 +444,12 @@
     "part": 5,
     "level": 2,
     "type": "input",
-    "question": "see の過去形を書こう。",
+    "question": "speak の過去形を書こう。",
     "answer": [
-      "saw"
+      "spoke"
     ],
-    "explanation": "see（見る）は不規則動詞。過去形は saw。",
-    "checked": true
+    "explanation": "speak（話す）は不規則動詞。過去形は spoke。ed はつけません。",
+    "checked": false
   },
   {
     "id": "eng-u10-026",
@@ -458,12 +458,12 @@
     "part": 5,
     "level": 2,
     "type": "input",
-    "question": "make の過去形を書こう。",
+    "question": "run の過去形を書こう。",
     "answer": [
-      "made"
+      "ran"
     ],
-    "explanation": "make（作る）の過去形は made。",
-    "checked": true
+    "explanation": "run（走る）は不規則動詞。過去形は ran。runned とはしません。",
+    "checked": false
   },
   {
     "id": "eng-u10-027",
@@ -472,12 +472,12 @@
     "part": 5,
     "level": 3,
     "type": "input",
-    "question": "study の過去形を書こう。",
+    "question": "try の過去形を書こう。",
     "answer": [
-      "studied"
+      "tried"
     ],
-    "explanation": "「子音字 ＋ y」で終わる動詞は、y を i にかえて ed。study → studied。",
-    "checked": true
+    "explanation": "「子音字 ＋ y」で終わる動詞は、y を i にかえて ed。try → tried。",
+    "checked": false
   },
   {
     "id": "eng-u10-028",
@@ -637,7 +637,7 @@
     "part": 5,
     "level": 3,
     "type": "choice",
-    "question": "正しい英文はどれ？",
+    "question": "「私は来年14歳になります。」を正しく表した英文はどれ？",
     "choices": [
       "I will be fourteen next year.",
       "I will am fourteen next year.",
@@ -646,6 +646,6 @@
     ],
     "answer": "I will be fourteen next year.",
     "explanation": "will のあとの be動詞は原形 be。「来年14歳になります」。",
-    "checked": true
+    "checked": false
   }
 ]

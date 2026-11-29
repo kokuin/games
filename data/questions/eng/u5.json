@@ -192,7 +192,7 @@
     "part": 2,
     "level": 3,
     "type": "choice",
-    "question": "正しい英文はどれ？",
+    "question": "「私の父はコーヒーを飲みません。」を正しく表した英文はどれ？",
     "choices": [
       "My father doesn't drink coffee.",
       "My father don't drink coffee.",
@@ -201,6 +201,6 @@
     ],
     "answer": "My father doesn't drink coffee.",
     "explanation": "三人称単数の否定文は doesn't ＋ 動詞の原形。doesn't のあとに drinks としないよう注意。",
-    "checked": true
+    "checked": false
   }
 ]
